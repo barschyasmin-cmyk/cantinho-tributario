@@ -1,12 +1,12 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-11-30T12:32:01+00:00",
-  "lastSuccessfulRun": "2026-11-30T12:32:01+00:00",
+  "checkedAt": "2026-12-01T13:29:17+00:00",
+  "lastSuccessfulRun": "2026-12-01T13:29:17+00:00",
   "sources": [
     {
       "org": "Receita Federal",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "org": "STJ",
@@ -21,10 +21,318 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 9
+      "items": 7
     }
   ],
   "entries": [
+    {
+      "id": "auto-49688df172857048",
+      "automated": true,
+      "title": "Pessoas com epilepsia poderão ter programa nacional de atenção no SUS",
+      "date": "2026-12-01",
+      "published": "2026-12-01",
+      "checked": "2026-12-01",
+      "addedAt": "2026-12-01T13:17:18+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado vai analisar um projeto de lei que cria o Programa Nacional de Atenção Integral às Pessoas com Epilepsia no âmbito do Sistema Único de Saúde (SUS). O objetivo do programa é garantir atendimento integral de qualidade às pessoas com epilepsia, de modo a reduzir as manifestações clínicas da doença e a ocorrência de sequelas. O combate ao preconceito também é foco da iniciativa. Aprovado na Câmara em outubro, o texto (PL 5.538/2019) agora será distribuído para análise das comissões temáticas do Senado. De autoria do deputado Ruy Carneiro (Podemos-PB), o projeto prevê acesso da pessoa com epilepsia aos serviços de atenção primária especializada e hospitalar, bem como aos medicamentos incorporados pelo SUS e aos procedimentos terapêuticos e cirúrgicos indicados clinicamente e disponibilizados pelo sistema de saúde. O projeto também det",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/01/pessoas-com-epilepsia-poderao-ter-programa-nacional-de-atencao-no-sus",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-01.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Pessoas com epilepsia poderão ter programa nacional de atenção no SUS. O Senado vai analisar um projeto de lei que cria o Programa Nacional de Atenção Integral às Pessoas com Epilepsia no âmbito do Sistema Único de Saúde (SUS). O objetivo do programa é garantir atendimento integral de qualidade às pessoas com epilepsia, de modo a reduzir as manifestações clínicas da doença e a ocorrência de sequelas. O combate ao preconceito também é foco da iniciativa. Aprovado na Câmara em outubro, o texto (PL 5.538/2019) agora será distribuído para análise das comissões temáticas do Senado. De autoria do deputado Ruy Carneiro (Podemos-PB), o projeto prevê acesso da pessoa com epilepsia aos serviços de atenção primária especializada e hospitalar, bem como aos medicamentos incorporados pelo SUS e aos procedimentos terapêuticos e cirúrgicos indicados clinicamente e disponibilizados pelo sistema de saúde. O projeto também det",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-01",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-ea275ed1835b6e8e",
+      "automated": true,
+      "title": "Áudio: Comissão de Assuntos Sociais analisa plano contra doença pulmonar crônica",
+      "date": "2026-12-01",
+      "published": "2026-12-01",
+      "checked": "2026-12-01",
+      "addedAt": "2026-12-01T11:26:03+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Está pronto para votação na Comissão de Assuntos Sociais (CAS) um projeto da deputada Flávia Morais (PDT-GO), que cria um plano nacional de atenção à doença pulmonar obstrutiva crônica (DPOC). A DPOC causa falta de ar, cansaço e tosse persistente. A proposta (PL 949/2024) estabelece medidas de prevenção, diagnóstico precoce, tratamento e acompanhamento dos pacientes. O texto recebeu relatório favorável do senador Wilder Morais (PL-GO).",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-assuntos-sociais-analisa-plano-contra-doenca-pulmonar-cronica",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-01.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Comissão de Assuntos Sociais analisa plano contra doença pulmonar crônica. Está pronto para votação na Comissão de Assuntos Sociais (CAS) um projeto da deputada Flávia Morais (PDT-GO), que cria um plano nacional de atenção à doença pulmonar obstrutiva crônica (DPOC). A DPOC causa falta de ar, cansaço e tosse persistente. A proposta (PL 949/2024) estabelece medidas de prevenção, diagnóstico precoce, tratamento e acompanhamento dos pacientes. O texto recebeu relatório favorável do senador Wilder Morais (PL-GO).",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-01",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-602814d95c2d38a6",
+      "automated": true,
+      "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-01",
+      "addedAt": "2026-11-30T23:31:31+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva nesta segunda-feira (30). O novo ministério começa a funcionar em 2027. Alcolumbre salientou que a criação da pasta é uma consequência da proposta de emenda à Constituição (PEC) 18/2025, conhecida como PEC da Segurança Pública. A matéria foi aprovada no início de novembro pelo Congresso Nacional e aguarda promulgação. Leia a íntegra da nota: Nota Cumprimento o vice-presidente da República, Geraldo Alckmin, pelo convite do presidente Lula para comandar o futuro Ministério da Segurança Pública, cuja criação sucede à aprovação da PEC da Segurança Pública pelo Congresso Nacional. Desejo ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública. O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva nesta segunda-feira (30). O novo ministério começa a funcionar em 2027. Alcolumbre salientou que a criação da pasta é uma consequência da proposta de emenda à Constituição (PEC) 18/2025, conhecida como PEC da Segurança Pública. A matéria foi aprovada no início de novembro pelo Congresso Nacional e aguarda promulgação. Leia a íntegra da nota: Nota Cumprimento o vice-presidente da República, Geraldo Alckmin, pelo convite do presidente Lula para comandar o futuro Ministério da Segurança Pública, cuja criação sucede à aprovação da PEC da Segurança Pública pelo Congresso Nacional. Desejo ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-0f1b97430c9755c3",
+      "automated": true,
+      "title": "Novo marco legal para sistema de pagamentos está na pauta da CCJ",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-01",
+      "addedAt": "2026-11-30T21:07:25+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferência de fundos, valores mobiliários e outros ativos financeiros. O objetivo do PL 2.926/2023 é modernizar o sistema, aumentar a segurança das transações e ampliar o poder de regulação e fiscalização do Banco Central e da Comissão de Valores Mobiliários (CVM), em linha com as exigências internacionais. A proposta redefine as regras de funcionamento, fiscalização e gerenciamento de riscos no SPB e deixa mais claras as responsabilidades dos órgãos reguladores. A complexidade das operações financeiras e a necessidade de eficiência, rapidez e confiabilidade exigem que os sistemas das infr",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Novo marco legal para sistema de pagamentos está na pauta da CCJ. A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferência de fundos, valores mobiliários e outros ativos financeiros. O objetivo do PL 2.926/2023 é modernizar o sistema, aumentar a segurança das transações e ampliar o poder de regulação e fiscalização do Banco Central e da Comissão de Valores Mobiliários (CVM), em linha com as exigências internacionais. A proposta redefine as regras de funcionamento, fiscalização e gerenciamento de riscos no SPB e deixa mais claras as responsabilidades dos órgãos reguladores. A complexidade das operações financeiras e a necessidade de eficiência, rapidez e confiabilidade exigem que os sistemas das infr",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-cbc835754a5fc895",
+      "automated": true,
+      "title": "Senado pode votar aumento de punição para uso de celular em presídios",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-01",
+      "addedAt": "2026-11-30T20:56:53+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Entre os itens que podem ir a votação no Plenário do Senado na quinta (3), em sessão que começa às 11h, está uma proposta que dificulta o uso de celulares por facções criminosas nas prisões. É o PL 2.905/2022, projeto de lei que aumenta as punições para: quem levar esses aparelhos aos presídios, o detento em regime fechado que for flagrado com celular e o agente público que não impedir o acesso dos presos a tais equipamentos. O texto também prevê o cadastramento biométrico obrigatório dos presos; a inspeção de visitantes por escâneres e detectores; e investimentos em infraestrutura para a chamada \"revista invertida\", na qual o detento é revistado antes e depois de receber visitas. A proposta autoriza os diretores de presídios a destruir os celulares apreendidos — desde que haja aval da Justiça — e determina que as operadoras de telecomuni",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Senado pode votar aumento de punição para uso de celular em presídios. Entre os itens que podem ir a votação no Plenário do Senado na quinta (3), em sessão que começa às 11h, está uma proposta que dificulta o uso de celulares por facções criminosas nas prisões. É o PL 2.905/2022, projeto de lei que aumenta as punições para: quem levar esses aparelhos aos presídios, o detento em regime fechado que for flagrado com celular e o agente público que não impedir o acesso dos presos a tais equipamentos. O texto também prevê o cadastramento biométrico obrigatório dos presos; a inspeção de visitantes por escâneres e detectores; e investimentos em infraestrutura para a chamada \"revista invertida\", na qual o detento é revistado antes e depois de receber visitas. A proposta autoriza os diretores de presídios a destruir os celulares apreendidos — desde que haja aval da Justiça — e determina que as operadoras de telecomuni",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-fe3c4f746c73c8bc",
+      "automated": true,
+      "title": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-01",
+      "addedAt": "2026-11-30T20:09:23+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Proposta de Emenda à Constituição (PEC) 1/2025 prevê que os valores sejam atualizados pela variação da receita corrente líquida da União e busca dar mais autonomia ao governo distrital na organização e manutenção das polícias civil, penal e militar e do Corpo de Bombeiros. O primeiro signatário da PEC é o senador Izalci Lucas (PL-DF). Segundo ele, a estrutura atual ainda reflete distorções do modelo anterior à eleição direta para governador do Distrito Federal. Izalci argumenta que o modelo dificulta a autonomia administrativa e atrasa decisões essenciais, como a abertura de concursos e a e",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta. O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Proposta de Emenda à Constituição (PEC) 1/2025 prevê que os valores sejam atualizados pela variação da receita corrente líquida da União e busca dar mais autonomia ao governo distrital na organização e manutenção das polícias civil, penal e militar e do Corpo de Bombeiros. O primeiro signatário da PEC é o senador Izalci Lucas (PL-DF). Segundo ele, a estrutura atual ainda reflete distorções do modelo anterior à eleição direta para governador do Distrito Federal. Izalci argumenta que o modelo dificulta a autonomia administrativa e atrasa decisões essenciais, como a abertura de concursos e a e",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-322135d21b374910",
+      "automated": true,
+      "title": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-01",
+      "addedAt": "2026-11-30T19:49:44+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade sem ter sido votada. Os atos foram publicados no Diário Oficial da União desta segunda-feira (30). As duas medidas fazem parte do conjunto de MPs editadas pelo governo para conter os efeitos da alta internacional do petróleo sobre os preços dos combustíveis. A prorrogação da MP 1.395/2026 foi formalizada pela Mesa do Congresso. Publicada em 9 de outubro, a medida abre crédito extraordinário em favor do Ministério de Minas e Energia (MME) para o pagamento de subvenções econômicas a produtores e importadores de combustíveis. Do total, R$ 6,17 bilhões são destinados ao diesel rodoviário ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: MP que subsidia diesel é prorrogada; medida anterior perde a validade. O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade sem ter sido votada. Os atos foram publicados no Diário Oficial da União desta segunda-feira (30). As duas medidas fazem parte do conjunto de MPs editadas pelo governo para conter os efeitos da alta internacional do petróleo sobre os preços dos combustíveis. A prorrogação da MP 1.395/2026 foi formalizada pela Mesa do Congresso. Publicada em 9 de outubro, a medida abre crédito extraordinário em favor do Ministério de Minas e Energia (MME) para o pagamento de subvenções econômicas a produtores e importadores de combustíveis. Do total, R$ 6,17 bilhões são destinados ao diesel rodoviário ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-82f764d0ee324253",
       "automated": true,
@@ -10712,314 +11020,6 @@
       "timeline": [
         [
           "2026-11-06",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2ddac29a34307295",
-      "automated": true,
-      "title": "Vídeo: Senado Aprova: PEC da Segurança Pública",
-      "date": "2026-11-06",
-      "published": "2026-11-06",
-      "checked": "2026-11-09",
-      "addedAt": "2026-11-06T16:47:04+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado aprovou na terça-feira (3) a PEC 18/2025, conhecida como PEC da Segurança Pública, que visa ampliar a integração entre os órgãos de segurança e fortalecer o combate ao crime organizado. A PEC também amplia a participação do governo federal no setor e traz medidas mais rigorosas contra integrantes de facções criminosas e milícias, proteção às vítimas e mais recursos para a segurança pública. Emendas que tratavam da redução da maioridade penal foram desmembradas do texto e passarão a tramitar como proposta autônoma. A PEC foi aprovada por unanimidade. Com isso, a emenda constitucional será promulgada. A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) aprovou na quarta-feira (4) projeto que garante ligações gratuitas, de telefones fixos ou celulares, para registrar reclamações e outras manifestações sobre serviços públ",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/senado-aprova-pec-da-seguranca-publica-1",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-06.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Senado Aprova: PEC da Segurança Pública. O Senado aprovou na terça-feira (3) a PEC 18/2025, conhecida como PEC da Segurança Pública, que visa ampliar a integração entre os órgãos de segurança e fortalecer o combate ao crime organizado. A PEC também amplia a participação do governo federal no setor e traz medidas mais rigorosas contra integrantes de facções criminosas e milícias, proteção às vítimas e mais recursos para a segurança pública. Emendas que tratavam da redução da maioridade penal foram desmembradas do texto e passarão a tramitar como proposta autônoma. A PEC foi aprovada por unanimidade. Com isso, a emenda constitucional será promulgada. A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) aprovou na quarta-feira (4) projeto que garante ligações gratuitas, de telefones fixos ou celulares, para registrar reclamações e outras manifestações sobre serviços públ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-06",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-fd6baa08ee8e2ed9",
-      "automated": true,
-      "title": "Áudio: CCT vai debater desenvolvimento do mercado de drones no Brasil",
-      "date": "2026-11-06",
-      "published": "2026-11-06",
-      "checked": "2026-11-09",
-      "addedAt": "2026-11-06T15:50:20+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Ciência e Tecnologia (CCT) aprovou a realização de uma audiência pública sobre o Programa Nacional de Drones. O debate, previsto no REQ 96/2026 - CCT do senador Astronauta Marcos Pontes (PL-SP), vai reunir representantes de empresas e entidades do setor para discutir oportunidades e desafios do desenvolvimento dessa tecnologia no Brasil. A data ainda não foi marcada.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cct-vai-debater-desenvolvimento-do-mercado-de-drones-no-brasil",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-06.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CCT vai debater desenvolvimento do mercado de drones no Brasil. A Comissão de Ciência e Tecnologia (CCT) aprovou a realização de uma audiência pública sobre o Programa Nacional de Drones. O debate, previsto no REQ 96/2026 - CCT do senador Astronauta Marcos Pontes (PL-SP), vai reunir representantes de empresas e entidades do setor para discutir oportunidades e desafios do desenvolvimento dessa tecnologia no Brasil. A data ainda não foi marcada.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-06",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-64116831b92f238f",
-      "automated": true,
-      "title": "Vídeo: Avança MP do Plano Brasil Soberano, contra tarifaço",
-      "date": "2026-11-06",
-      "published": "2026-11-06",
-      "checked": "2026-11-06",
-      "addedAt": "2026-11-06T11:50:09+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A medida provisória que liberou financiamento para produtores afetados por tarifas estrangeiras foi discutida e aprovada em comissão especial nesta quinta-feira (5). Agora, o texto segue para análise nos Plenários da Câmara e do Senado. A proposta foi batizada como Plano Brasil Soberano 3.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/avanca-mp-do-plano-brasil-soberano-contra-tarifaco",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-06.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Avança MP do Plano Brasil Soberano, contra tarifaço. A medida provisória que liberou financiamento para produtores afetados por tarifas estrangeiras foi discutida e aprovada em comissão especial nesta quinta-feira (5). Agora, o texto segue para análise nos Plenários da Câmara e do Senado. A proposta foi batizada como Plano Brasil Soberano 3.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-06",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-79a068e29fb765e5",
-      "automated": true,
-      "title": "Áudio: CCJ analisa projeto sobre gestão de risco de desastres",
-      "date": "2026-11-06",
-      "published": "2026-11-06",
-      "checked": "2026-11-06",
-      "addedAt": "2026-11-06T10:21:02+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Constituição e Justiça (CCJ) analisa projeto de lei que institui a Política Nacional de Gestão Integral de Risco de Desastres. A proposta ganhou relevância na quarta-feira (4), após o senador Esperidião Amin (PP-SC) relatar danos sofridos pela população catarinense em razão de fortes chuvas em várias cidades de Santa Catarina, com tornados confirmados em Chapecó e Xanxerê.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/ccj-analisa-projeto-sobre-gestao-de-risco-de-desastres",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-06.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CCJ analisa projeto sobre gestão de risco de desastres. A Comissão de Constituição e Justiça (CCJ) analisa projeto de lei que institui a Política Nacional de Gestão Integral de Risco de Desastres. A proposta ganhou relevância na quarta-feira (4), após o senador Esperidião Amin (PP-SC) relatar danos sofridos pela população catarinense em razão de fortes chuvas em várias cidades de Santa Catarina, com tornados confirmados em Chapecó e Xanxerê.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-06",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8dab362e72ac8ca8",
-      "automated": true,
-      "title": "Tribunais debatem desafios e expectativas sobre o novo regime de relevância do STJ",
-      "date": "2026-11-05",
-      "published": "2026-11-05",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-05T20:54:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Tribunais debatem desafios e expectativas sobre o novo regime de relevância do STJ",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-Tribunais-debatem-desafios-e-expectativas-sobre-o-novo-regime-de-relevancia-do-STJ.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-05.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Tribunais debatem desafios e expectativas sobre o novo regime de relevância do STJ. Tribunais debatem desafios e expectativas sobre o novo regime de relevância do STJ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-05",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2ae655d2dc7bb6a3",
-      "automated": true,
-      "title": "STJ e CNJ assinam acordo de cooperação para compartilhamento de dados",
-      "date": "2026-11-05",
-      "published": "2026-11-05",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-05T12:49:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ e CNJ assinam acordo de cooperação para compartilhamento de dados",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-STJ-e-CNJ-assinam-acordo-de-cooperacao-para-compartilhamento-de-dados-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-05.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ e CNJ assinam acordo de cooperação para compartilhamento de dados. STJ e CNJ assinam acordo de cooperação para compartilhamento de dados",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-05",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7d8e31ff725220ef",
-      "automated": true,
-      "title": "STJ reúne tribunais para debater aplicação da relevância nos recursos especiais",
-      "date": "2026-11-05",
-      "published": "2026-11-05",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-05T12:24:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ reúne tribunais para debater aplicação da relevância nos recursos especiais",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-STJ-reune-tribunais-para-debater-aplicacao-da-relevancia-nos-recursos-especiais.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-05.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ reúne tribunais para debater aplicação da relevância nos recursos especiais. STJ reúne tribunais para debater aplicação da relevância nos recursos especiais",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-05",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
