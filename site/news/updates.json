@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-03T13:33:29+00:00",
-  "lastSuccessfulRun": "2026-12-03T13:33:29+00:00",
+  "checkedAt": "2026-12-04T12:30:15+00:00",
+  "lastSuccessfulRun": "2026-12-04T12:30:15+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -20,8 +20,8 @@
     },
     {
       "org": "Agência Senado",
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "not well-formed (invalid token): line 103, column 27"
     }
   ],
   "entries": [
