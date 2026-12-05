@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-04T12:30:15+00:00",
-  "lastSuccessfulRun": "2026-12-04T12:30:15+00:00",
+  "checkedAt": "2026-12-05T12:19:41+00:00",
+  "lastSuccessfulRun": "2026-12-05T12:19:41+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -20,11 +20,495 @@
     },
     {
       "org": "Agência Senado",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 103, column 27"
+      "ok": true,
+      "items": 11
     }
   ],
   "entries": [
+    {
+      "id": "auto-954e59e9b12d270f",
+      "automated": true,
+      "title": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T20:46:15+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localizado às margens do Lago Paranoá, o centro cultural ocupa a área do antigo Clube dos Servidores Públicos, que volta a receber a população após quase três décadas de abandono. A programação de estreia contará com a exposição inédita Senado em Movimento: 200 Anos de História, que apresenta a trajetória da instituição desde o Império até os dias atuais, por meio de peças do acervo histórico, obras de arte e recursos tecnológicos e interativos. Um dos destaques é o vitral do Palácio Monroe, antiga sede do Senado no Rio de Janeiro, que estará na entrada da mostra. A cerimônia de inauguração",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa. Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localizado às margens do Lago Paranoá, o centro cultural ocupa a área do antigo Clube dos Servidores Públicos, que volta a receber a população após quase três décadas de abandono. A programação de estreia contará com a exposição inédita Senado em Movimento: 200 Anos de História, que apresenta a trajetória da instituição desde o Império até os dias atuais, por meio de peças do acervo histórico, obras de arte e recursos tecnológicos e interativos. Um dos destaques é o vitral do Palácio Monroe, antiga sede do Senado no Rio de Janeiro, que estará na entrada da mostra. A cerimônia de inauguração",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-59d3f0cddeb74aa5",
+      "automated": true,
+      "title": "Áudio: Mês de abril pode ser dedicado à prevenção da cegueira, segundo projeto",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T20:34:32+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Chegou ao Senado uma proposta que cria o Abril Marrom, campanha que prevê a realização de um mês de atividades de conscientização sobre a importância do cuidado com a visão pelo Poder Legislativo, pelo Sistema Único de Saúde (SUS) e pelas associações de profissionais de saúde. O PL 5.626/2026 é da deputada Renata Abreu (Podemos-SP). Proposição semelhante (PL 1.873/2025) foi apresentada pelo senador Flávio Arns (PSB-PR), aprovada pela Comissão de Assuntos Sociais (CAS) em março, e enviada para análise da Câmara dos Deputados.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/mes-de-abril-pode-ser-dedicado-a-prevencao-da-cegueira-segundo-projeto",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Mês de abril pode ser dedicado à prevenção da cegueira, segundo projeto. Chegou ao Senado uma proposta que cria o Abril Marrom, campanha que prevê a realização de um mês de atividades de conscientização sobre a importância do cuidado com a visão pelo Poder Legislativo, pelo Sistema Único de Saúde (SUS) e pelas associações de profissionais de saúde. O PL 5.626/2026 é da deputada Renata Abreu (Podemos-SP). Proposição semelhante (PL 1.873/2025) foi apresentada pelo senador Flávio Arns (PSB-PR), aprovada pela Comissão de Assuntos Sociais (CAS) em março, e enviada para análise da Câmara dos Deputados.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-a89328efd6adadfb",
+      "automated": true,
+      "title": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T20:05:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerimento (RQS 826/2026). Ele destaca que a ideia surgiu após reunião com representantes da Frente Nacional de Prefeitas e Prefeitos (FNP) no dia 26 de novembro. A FNP reúne os prefeitos das capitais e dos municípios com mais de 80 mil habitantes. No requerimento, Davi ressalta que, entre as pautas consideradas prioritárias pela FNP, estão o financiamento do transporte público; o financiamento do Sistema Único de Saúde; a distribuição de recursos para a segurança pública; os efeitos da reforma tributária; e os impactos da escala de trabalho 5x2 sobre as contas municipais. O presidente do S",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Senadores e prefeitos discutem pautas prioritárias para os municípios na terça. O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerimento (RQS 826/2026). Ele destaca que a ideia surgiu após reunião com representantes da Frente Nacional de Prefeitas e Prefeitos (FNP) no dia 26 de novembro. A FNP reúne os prefeitos das capitais e dos municípios com mais de 80 mil habitantes. No requerimento, Davi ressalta que, entre as pautas consideradas prioritárias pela FNP, estão o financiamento do transporte público; o financiamento do Sistema Único de Saúde; a distribuição de recursos para a segurança pública; os efeitos da reforma tributária; e os impactos da escala de trabalho 5x2 sobre as contas municipais. O presidente do S",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-bb98fd6b76177743",
+      "automated": true,
+      "title": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T19:59:59+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Delegados de polícia defenderam nesta sexta-feira (4), em sessão especial no Senado, a garantia de autonomia profissional e o respeito às atribuições da categoria. Eles saudaram o aprimoramento da legislação, mas ressaltaram que investigar é um ato que às vezes desafia o próprio Estado, os poderosos, a economia e a própria visão de mundo dos profissionais que atuam no combate ao crime organizado. A sessão foi em homenagem ao Dia do Delegado, celebrado anualmente em 3 de dezembro. A data remonta a 3 de dezembro de 1841, quando o imperador Dom Pedro II instituiu o cargo de chefe de polícia da Corte e de cada uma das províncias imperiais. Com isso, estavam criados os cargos de delegado e subdelegado do Brasil Império. O senador Humberto Costa (PT-PE) requereu a sessão, que homenageou delegados e delegadas de polícia judiciária, das polícias ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Em sessão especial no Senado, delegados defendem autonomia para investigar. Delegados de polícia defenderam nesta sexta-feira (4), em sessão especial no Senado, a garantia de autonomia profissional e o respeito às atribuições da categoria. Eles saudaram o aprimoramento da legislação, mas ressaltaram que investigar é um ato que às vezes desafia o próprio Estado, os poderosos, a economia e a própria visão de mundo dos profissionais que atuam no combate ao crime organizado. A sessão foi em homenagem ao Dia do Delegado, celebrado anualmente em 3 de dezembro. A data remonta a 3 de dezembro de 1841, quando o imperador Dom Pedro II instituiu o cargo de chefe de polícia da Corte e de cada uma das províncias imperiais. Com isso, estavam criados os cargos de delegado e subdelegado do Brasil Império. O senador Humberto Costa (PT-PE) requereu a sessão, que homenageou delegados e delegadas de polícia judiciária, das polícias ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e09bc0e4fcbee7d7",
+      "automated": true,
+      "title": "Áudio: Regulamentação da profissão de operador de telemarketing segue para o Plenário",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T19:48:17+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Seguiu para votação do Plenário do Senado a regulamentação da profissão de operador de telemarketing e teleatendimento (PLS 447/2016). Aprovado na quarta-feira (2) na Comissão de Assunto Sociais (CAS), o texto estabelece jornada de 30 horas semanais, piso salarial nacional de R$ 2.083,00 e adicional de penosidade de 30%, entre outras regras. O relator, senador Paulo Paim (PT-RS), lembrou que a proposta foi apresentada como sugestão legislativa por entidades de classe e já foi amplamente discutida no Senado.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-operador-de-telemarketing-segue-para-o-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Regulamentação da profissão de operador de telemarketing segue para o Plenário. Seguiu para votação do Plenário do Senado a regulamentação da profissão de operador de telemarketing e teleatendimento (PLS 447/2016). Aprovado na quarta-feira (2) na Comissão de Assunto Sociais (CAS), o texto estabelece jornada de 30 horas semanais, piso salarial nacional de R$ 2.083,00 e adicional de penosidade de 30%, entre outras regras. O relator, senador Paulo Paim (PT-RS), lembrou que a proposta foi apresentada como sugestão legislativa por entidades de classe e já foi amplamente discutida no Senado.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-b6fc257e6fda7079",
+      "automated": true,
+      "title": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T19:45:25+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Reforma Tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma alíquota de 11,3%. O tema é o primeiro item da pauta da reunião. O Aviso (AVS) 1/2026 encaminha à comissão cópia do Acórdão 2.933/2026, no qual o TCU apresenta os cálculos da alíquota de referência da CBS e do redutor aplicável às compras da administração pública direta, das autarquias e das fundações públicas, inclusive importações. O valor exato calculado pelo tribunal é de 11,3468%, arredondado para 11,3%. O redutor para as compras governamentais ficou em 44,16%. O relator da matéria é o senador Eduardo Braga (MDB-AM). O tema já foi discutido em duas audiências públicas da comissão, nos",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE. A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma alíquota de 11,3%. O tema é o primeiro item da pauta da reunião. O Aviso (AVS) 1/2026 encaminha à comissão cópia do Acórdão 2.933/2026, no qual o TCU apresenta os cálculos da alíquota de referência da CBS e do redutor aplicável às compras da administração pública direta, das autarquias e das fundações públicas, inclusive importações. O valor exato calculado pelo tribunal é de 11,3468%, arredondado para 11,3%. O redutor para as compras governamentais ficou em 44,16%. O relator da matéria é o senador Eduardo Braga (MDB-AM). O tema já foi discutido em duas audiências públicas da comissão, nos",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-cefddd1323681df0",
+      "automated": true,
+      "title": "Vídeo: Senado Aprova: Estatuto do Aprendiz",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T19:22:52+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário do Senado aprovou na última quarta-feira (2) um projeto de lei (PL 6.461/2019) que institui o Estatuto do Aprendiz e reorganiza as regras da aprendizagem profissional. O novo estatuto define a aprendizagem profissional como contrato de trabalho voltado à formação técnico-profissional metódica, a qual consiste em um processo de aprendizagem que combina aulas teóricas e práticas organizadas em tarefas de complexidade progressiva. O texto prevê contratação preferencial de adolescentes de 14 a 18 anos incompletos e estabelece que pessoas com deficiência poderão ser aprendizes sem limite máximo de idade. Como foi modificado no Senado, o texto retorna para nova análise da Câmara dos Deputados. O Plenário também aprovou uma proposta de emenda à Constituição (PEC) que altera as competências da União sobre as forças de segurança do Dist",
+      "source": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-estatuto-do-aprendiz",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Vídeo: Senado Aprova: Estatuto do Aprendiz. O Plenário do Senado aprovou na última quarta-feira (2) um projeto de lei (PL 6.461/2019) que institui o Estatuto do Aprendiz e reorganiza as regras da aprendizagem profissional. O novo estatuto define a aprendizagem profissional como contrato de trabalho voltado à formação técnico-profissional metódica, a qual consiste em um processo de aprendizagem que combina aulas teóricas e práticas organizadas em tarefas de complexidade progressiva. O texto prevê contratação preferencial de adolescentes de 14 a 18 anos incompletos e estabelece que pessoas com deficiência poderão ser aprendizes sem limite máximo de idade. Como foi modificado no Senado, o texto retorna para nova análise da Câmara dos Deputados. O Plenário também aprovou uma proposta de emenda à Constituição (PEC) que altera as competências da União sobre as forças de segurança do Dist",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-c14738a7f07a8a37",
+      "automated": true,
+      "title": "Áudio: CE aprova tradições culturais de Roraima e do Rio Grande do Sul",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T16:07:45+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação e Cultura (CE) aprovou na quarta-feira (2) dois projetos que reconhecem manifestações regionais como parte da cultura nacional. O PL 1.870/2024 valoriza o Movimento Cultural Roraimeira, de Roraima. O texto segue para sanção. Já o PL 5.784/2023 reconhece a Romaria de Nossa Senhora de Lourdes, realizada em Veranópolis (RS). O projeto vai à Câmara.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-tradicoes-culturais-de-roraima-e-do-rio-grande-do-sul",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CE aprova tradições culturais de Roraima e do Rio Grande do Sul. A Comissão de Educação e Cultura (CE) aprovou na quarta-feira (2) dois projetos que reconhecem manifestações regionais como parte da cultura nacional. O PL 1.870/2024 valoriza o Movimento Cultural Roraimeira, de Roraima. O texto segue para sanção. Já o PL 5.784/2023 reconhece a Romaria de Nossa Senhora de Lourdes, realizada em Veranópolis (RS). O projeto vai à Câmara.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-6618b5a164a49a06",
+      "automated": true,
+      "title": "Áudio: Lei amplia número de servidores com direito a adicional de fronteira",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T15:31:29+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal, na Polícia Rodoviária Federal e na Receita Federal, além de auditores federais de Finanças e Controle, poderão receber adicional de fronteira quando trabalharem em localidades estratégicas previstas em lei. A Lei 15.563, de 2026, foi sancionada pelo presidente da República, Luiz Inácio Lula da Silva, na quinta-feira (3), com vetos a alguns pontos do texto aprovado pelo Senado.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Lei amplia número de servidores com direito a adicional de fronteira. Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal, na Polícia Rodoviária Federal e na Receita Federal, além de auditores federais de Finanças e Controle, poderão receber adicional de fronteira quando trabalharem em localidades estratégicas previstas em lei. A Lei 15.563, de 2026, foi sancionada pelo presidente da República, Luiz Inácio Lula da Silva, na quinta-feira (3), com vetos a alguns pontos do texto aprovado pelo Senado.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-2e8862deadba55f2",
+      "automated": true,
+      "title": "Áudio: Proposta amplia atendimento especializado para jovens com deficiência",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T15:01:21+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação (CE) aprovou a inclusão expressa do atendimento individualizado periódico entre os serviços de apoio da educação especial previstos na Lei de Diretrizes e Bases da Educação Nacional. O PL 781/2022, de autoria do senador Romário (RJ) e relatado pelo senador Izalci Lucas (PL-DF), busca fortalecer a educação inclusiva, principalmente na Educação de Jovens e Adultos (EJA). O Censo Escolar de 2025 do Ministério da Educação registrou dois milhões e quinhentas mil matrículas de estudantes com alguma deficiência. A União deverá colaborar técnica e financeiramente com estados, Distrito Federal e municípios na implementação das medidas. O texto segue para análise da Câmara dos Deputados.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-amplia-atendimento-especializado-para-jovens-com-deficiencia",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Proposta amplia atendimento especializado para jovens com deficiência. A Comissão de Educação (CE) aprovou a inclusão expressa do atendimento individualizado periódico entre os serviços de apoio da educação especial previstos na Lei de Diretrizes e Bases da Educação Nacional. O PL 781/2022, de autoria do senador Romário (RJ) e relatado pelo senador Izalci Lucas (PL-DF), busca fortalecer a educação inclusiva, principalmente na Educação de Jovens e Adultos (EJA). O Censo Escolar de 2025 do Ministério da Educação registrou dois milhões e quinhentas mil matrículas de estudantes com alguma deficiência. A União deverá colaborar técnica e financeiramente com estados, Distrito Federal e municípios na implementação das medidas. O texto segue para análise da Câmara dos Deputados.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f2ad334fdc1840de",
+      "automated": true,
+      "title": "Áudio: Comissão mantém texto original da Política Nacional de Economia Circular",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "checked": "2026-12-05",
+      "addedAt": "2026-12-04T14:20:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Constituição e Justiça (CCJ) aprovou projeto de lei que cria a Política Nacional de Economia Circular, para o melhor aproveitamento dos recursos naturais. A proposição (PL 1.874/2022) é da Comissão de Meio Ambiente (CMA) do Senado e traz diretrizes para quem desejar investir nessa forma de produção que busca a perda zero. O texto foi modificado na Câmara dos Deputados, mas houve acordo para votação do texto original no Senado. O relator, senador Jaques Wagner (PT-BA) explicou que a intenção é deixar as sugestões feitas aos deputados para uma proposta autônoma. Depois da CCJ, a proposta segue para a Comissão de Assuntos Econômicos.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-mantem-texto-original-da-politica-nacional-de-economia-circular",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-04.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Comissão mantém texto original da Política Nacional de Economia Circular. A Comissão de Constituição e Justiça (CCJ) aprovou projeto de lei que cria a Política Nacional de Economia Circular, para o melhor aproveitamento dos recursos naturais. A proposição (PL 1.874/2022) é da Comissão de Meio Ambiente (CMA) do Senado e traz diretrizes para quem desejar investir nessa forma de produção que busca a perda zero. O texto foi modificado na Câmara dos Deputados, mas houve acordo para votação do texto original no Senado. O relator, senador Jaques Wagner (PT-BA) explicou que a intenção é deixar as sugestões feitas aos deputados para uma proposta autônoma. Depois da CCJ, a proposta segue para a Comissão de Assuntos Econômicos.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-04",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-85309c5970a5fec7",
       "automated": true,
@@ -10536,490 +11020,6 @@
       "timeline": [
         [
           "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7f08df24776b2450",
-      "automated": true,
-      "title": "Relevância: STJ discute se empresa com atividade secundária de transporte de carga pode creditar ICMS sobre combustível",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-10T07:10:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Relevância: STJ discute se empresa com atividade secundária de transporte de carga pode creditar ICMS sobre combustível",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10112026-Relevancia-STJ-discute-se-empresa-com-atividade-secundaria-de-transporte-de-carga-pode-creditar-ICMS-sobre.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Relevância: STJ discute se empresa com atividade secundária de transporte de carga pode creditar ICMS sobre combustível. Relevância: STJ discute se empresa com atividade secundária de transporte de carga pode creditar ICMS sobre combustível",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-42d3dd6dce5afe00",
-      "automated": true,
-      "title": "Zequinha Marinho defende medida provisória de renegociação de dívidas rurais",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-10T23:40:21+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Zequinha Marinho (Podemos-PA), em pronunciamento no Plenário nesta terça-feira (10), defendeu a aprovação da MP 1.376/2026, medida provisória que trata da renegociação de dívidas de produtores rurais. Ele alertou para o prazo dessa MP, que se encerra nesta quarta-feira (11). A matéria foi aprovada nesta terça-feira na comissão mista (formada por senadores e deputados federais) encarregada de analisá-la. Agora o texto segue para votação nos Plenários da Câmara e do Senado. — Dos cerca de R$ 100 bilhões anunciados pela medida provisória do governo federal para atender os produtores, apenas R$ 14,34 bilhões foram efetivamente renegociados, distribuídos em pouco mais de 27 mil operações. Em outras palavras, somente 14% do resultado esperado foi alcançado. Ficam 86% em aberto — disse. Zequinha defendeu mudanças no texto, com a inclus",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/10/zequinha-marinho-defende-medida-provisoria-de-renegociacao-de-dividas-rurais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Zequinha Marinho defende medida provisória de renegociação de dívidas rurais. O senador Zequinha Marinho (Podemos-PA), em pronunciamento no Plenário nesta terça-feira (10), defendeu a aprovação da MP 1.376/2026, medida provisória que trata da renegociação de dívidas de produtores rurais. Ele alertou para o prazo dessa MP, que se encerra nesta quarta-feira (11). A matéria foi aprovada nesta terça-feira na comissão mista (formada por senadores e deputados federais) encarregada de analisá-la. Agora o texto segue para votação nos Plenários da Câmara e do Senado. — Dos cerca de R$ 100 bilhões anunciados pela medida provisória do governo federal para atender os produtores, apenas R$ 14,34 bilhões foram efetivamente renegociados, distribuídos em pouco mais de 27 mil operações. Em outras palavras, somente 14% do resultado esperado foi alcançado. Ficam 86% em aberto — disse. Zequinha defendeu mudanças no texto, com a inclus",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2460e1c440316f6c",
-      "automated": true,
-      "title": "Sérgio Petecão faz balanço de atuação no Senado",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-10T23:34:10+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Sérgio Petecão (PSD-AC), em pronunciamento no Plenário nesta terça-feira (10), apresentou um balanço de sua atuação parlamentar — incluindo os recursos destinados ao Acre ao longo de 16 anos de mandato. Ele afirmou ter destinado mais de R$ 1 bilhão em emendas aos 22 municípios do estado, com investimentos nas áreas de saúde, infraestrutura, agricultura familiar e educação (com destaque para a criação da Universidade Federal do Vale do Juruá). — Na saúde, nós investimos mais de R$ 300 milhões; na infraestrutura, mais de R$255 milhões. Ajudamos o povo da agricultura: somente na agricultura familiar, foram mais de R$ 200 milhões. Fizemos um trabalho junto à educação do meu estado, em que fizemos um investimento de mais de R$ 100 milhões, além de investimentos em outras áreas, inclusive nas ações sociais, na segurança, no turismo. E",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/10/sergio-petecao-faz-balanco-de-atuacao-no-senado",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Sérgio Petecão faz balanço de atuação no Senado. O senador Sérgio Petecão (PSD-AC), em pronunciamento no Plenário nesta terça-feira (10), apresentou um balanço de sua atuação parlamentar — incluindo os recursos destinados ao Acre ao longo de 16 anos de mandato. Ele afirmou ter destinado mais de R$ 1 bilhão em emendas aos 22 municípios do estado, com investimentos nas áreas de saúde, infraestrutura, agricultura familiar e educação (com destaque para a criação da Universidade Federal do Vale do Juruá). — Na saúde, nós investimos mais de R$ 300 milhões; na infraestrutura, mais de R$255 milhões. Ajudamos o povo da agricultura: somente na agricultura familiar, foram mais de R$ 200 milhões. Fizemos um trabalho junto à educação do meu estado, em que fizemos um investimento de mais de R$ 100 milhões, além de investimentos em outras áreas, inclusive nas ações sociais, na segurança, no turismo. E",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8240243c29ad77cb",
-      "automated": true,
-      "title": "Áudio: Vai à sanção projeto que incentiva contratação de mulheres com câncer de mama",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-10T23:17:57+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O projeto de lei que incentiva a contratação de mulheres com diagnóstico, em tratamento ou em remissão de câncer de mama (PL 5.608/2023) foi aprovado nesta terça-feira (10) pelo Senado. O texto segue para a sanção da Presidência da República. Ouça o áudio.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/vai-a-sancao-projeto-que-incentiva-contratacao-de-mulheres-com-cancer-de-mama",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Vai à sanção projeto que incentiva contratação de mulheres com câncer de mama. O projeto de lei que incentiva a contratação de mulheres com diagnóstico, em tratamento ou em remissão de câncer de mama (PL 5.608/2023) foi aprovado nesta terça-feira (10) pelo Senado. O texto segue para a sanção da Presidência da República. Ouça o áudio.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-e026036133a4ca7c",
-      "automated": true,
-      "title": "Áudio: Secretaria-Geral da Mesa do Senado completa 80 anos",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-10T23:12:46+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Uma sessão especial em Plenário celebrou, nesta terça-feira (10), os 80 anos da Secretaria-Geral da Mesa do Senado. Esse órgão atua como o principal braço técnico de apoio aos senadores, auxiliando diretamente nos trabalhos em Plenário, nas comissões temáticas e nas reuniões de líderes da Casa e do Congresso Nacional. Ouça o áudio.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/secretaria-geral-da-mesa-do-senado-completa-80-anos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Secretaria-Geral da Mesa do Senado completa 80 anos. Uma sessão especial em Plenário celebrou, nesta terça-feira (10), os 80 anos da Secretaria-Geral da Mesa do Senado. Esse órgão atua como o principal braço técnico de apoio aos senadores, auxiliando diretamente nos trabalhos em Plenário, nas comissões temáticas e nas reuniões de líderes da Casa e do Congresso Nacional. Ouça o áudio.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-55bd4e130ebcde13",
-      "automated": true,
-      "title": "Chico Rodrigues comemora aprovação da PEC da Segurança Pública",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-10T23:01:49+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Chico Rodrigues (PSB-RR), em pronunciamento no Plenário nesta terça-feira (10), comemorou a aprovação da Proposta de Emenda à Constituição (PEC) 18/2025, que trata da segurança pública. Segundo o parlamentar, a matéria amplia a cooperação entre União, estados e municípios e fortalece a atuação integrada das instituições responsáveis pelo combate à criminalidade. — Não podemos enfrentar um crime que atua nacionalmente com uma segurança pública que ainda encontra dificuldades para agir de maneira integrada. É justamente neste ponto que a PEC aprovada representa um avanço — declarou. Chico Rodrigues afirmou que a incorporação do Sistema Único de Segurança Pública (Susp) à Constituição deve favorecer o compartilhamento de informações e as operações conjuntas. O senador também apoiou a criação de um Ministério da Segurança Pública se",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/10/chico-rodrigues-comemora-aprovacao-da-pec-da-seguranca-publica",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Chico Rodrigues comemora aprovação da PEC da Segurança Pública. O senador Chico Rodrigues (PSB-RR), em pronunciamento no Plenário nesta terça-feira (10), comemorou a aprovação da Proposta de Emenda à Constituição (PEC) 18/2025, que trata da segurança pública. Segundo o parlamentar, a matéria amplia a cooperação entre União, estados e municípios e fortalece a atuação integrada das instituições responsáveis pelo combate à criminalidade. — Não podemos enfrentar um crime que atua nacionalmente com uma segurança pública que ainda encontra dificuldades para agir de maneira integrada. É justamente neste ponto que a PEC aprovada representa um avanço — declarou. Chico Rodrigues afirmou que a incorporação do Sistema Único de Segurança Pública (Susp) à Constituição deve favorecer o compartilhamento de informações e as operações conjuntas. O senador também apoiou a criação de um Ministério da Segurança Pública se",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-001ba0547409322d",
-      "automated": true,
-      "title": "Áudio: Selo Rosa e Estatuto do Aprendiz são destaques da pauta do Plenário",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-10",
-      "addedAt": "2026-11-10T12:06:44+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado tem sessões deliberativas agendadas para terça (10) e quarta-feira (11). Na pauta, destacam-se o projeto de lei (PL 5.608/2023), que cria o Programa Empresa Rosa para incentivar a inclusão profissional de mulheres com câncer de mama, a ser votado nesta terça, e o (PL 6.461/2019), que cria o Estatuto do Aprendiz. Também está na pauta o projeto de lei complementar que permite à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acessar dados fiscais de empresas do setor de combustíveis (PLP 109/2025).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/selo-rosa-e-estatuto-do-aprendiz-sao-destaques-da-pauta-do-plenario",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Selo Rosa e Estatuto do Aprendiz são destaques da pauta do Plenário. O Plenário do Senado tem sessões deliberativas agendadas para terça (10) e quarta-feira (11). Na pauta, destacam-se o projeto de lei (PL 5.608/2023), que cria o Programa Empresa Rosa para incentivar a inclusão profissional de mulheres com câncer de mama, a ser votado nesta terça, e o (PL 6.461/2019), que cria o Estatuto do Aprendiz. Também está na pauta o projeto de lei complementar que permite à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acessar dados fiscais de empresas do setor de combustíveis (PLP 109/2025).",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-3943310b8dd2227a",
-      "automated": true,
-      "title": "STJ e CJF assinam contratos com Banco do Brasil e Caixa para cessão da folha de pagamento",
-      "date": "2026-11-09",
-      "published": "2026-11-09",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-09T20:13:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ e CJF assinam contratos com Banco do Brasil e Caixa para cessão da folha de pagamento",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-e-CJF-assinam-contratos-com-Banco-do-Brasil-e-Caixa-para-cessao-da-folha-de-pagamento.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-09.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ e CJF assinam contratos com Banco do Brasil e Caixa para cessão da folha de pagamento. STJ e CJF assinam contratos com Banco do Brasil e Caixa para cessão da folha de pagamento",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-09",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-f609a7e4c37aaa5f",
-      "automated": true,
-      "title": "STJ e PNUD lançam espaço multimídia Cabine Pontes durante Enajun no RJ",
-      "date": "2026-11-09",
-      "published": "2026-11-09",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-09T16:26:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ e PNUD lançam espaço multimídia Cabine Pontes durante Enajun no RJ",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-e-PNUD-lancam-espaco-multimidia-Cabine-Pontes-durante-Enajun-no-RJ.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-09.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ e PNUD lançam espaço multimídia Cabine Pontes durante Enajun no RJ. STJ e PNUD lançam espaço multimídia Cabine Pontes durante Enajun no RJ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-09",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-4ff095ef184c6b37",
-      "automated": true,
-      "title": "Conheça o novo portal de precedentes qualificados do STJ",
-      "date": "2026-11-09",
-      "published": "2026-11-09",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-09T07:15:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Conheça o novo portal de precedentes qualificados do STJ",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-Conheca-o-novo-portal-de-precedentes-qualificados-do-STJ.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-09.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Conheça o novo portal de precedentes qualificados do STJ. Conheça o novo portal de precedentes qualificados do STJ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-09",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-aa11b4172d189593",
-      "automated": true,
-      "title": "Primeira Seção reconhece relevância e suspende processos sobre revogação antecipada do benefício fiscal do Perse",
-      "date": "2026-11-09",
-      "published": "2026-11-09",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-09T07:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Primeira Seção reconhece relevância e suspende processos sobre revogação antecipada do benefício fiscal do Perse",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-Primeira-Secao-reconhece-relevancia-e-suspende-processos-sobre-revogacao-antecipada-do-beneficio-fiscal-do-Perse-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-09.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Primeira Seção reconhece relevância e suspende processos sobre revogação antecipada do benefício fiscal do Perse. Primeira Seção reconhece relevância e suspende processos sobre revogação antecipada do benefício fiscal do Perse",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-09",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
