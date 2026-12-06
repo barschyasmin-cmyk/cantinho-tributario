@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-05T12:19:41+00:00",
-  "lastSuccessfulRun": "2026-12-05T12:19:41+00:00",
+  "checkedAt": "2026-12-06T19:26:36+00:00",
+  "lastSuccessfulRun": "2026-12-06T19:26:36+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -10,8 +10,8 @@
     },
     {
       "org": "STJ",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "items": 62
     },
     {
       "org": "STJ · Informativo",
@@ -31,7 +31,7 @@
       "title": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T20:46:15+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -75,7 +75,7 @@
       "title": "Áudio: Mês de abril pode ser dedicado à prevenção da cegueira, segundo projeto",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T20:34:32+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -119,7 +119,7 @@
       "title": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T20:05:20+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -163,7 +163,7 @@
       "title": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T19:59:59+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -207,7 +207,7 @@
       "title": "Áudio: Regulamentação da profissão de operador de telemarketing segue para o Plenário",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T19:48:17+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -251,7 +251,7 @@
       "title": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T19:45:25+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -295,7 +295,7 @@
       "title": "Vídeo: Senado Aprova: Estatuto do Aprendiz",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T19:22:52+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -339,7 +339,7 @@
       "title": "Áudio: CE aprova tradições culturais de Roraima e do Rio Grande do Sul",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T16:07:45+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -383,7 +383,7 @@
       "title": "Áudio: Lei amplia número de servidores com direito a adicional de fronteira",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T15:31:29+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -427,7 +427,7 @@
       "title": "Áudio: Proposta amplia atendimento especializado para jovens com deficiência",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T15:01:21+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -471,7 +471,7 @@
       "title": "Áudio: Comissão mantém texto original da Política Nacional de Economia Circular",
       "date": "2026-12-04",
       "published": "2026-12-04",
-      "checked": "2026-12-05",
+      "checked": "2026-12-06",
       "addedAt": "2026-12-04T14:20:48+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -1522,6 +1522,138 @@
       ]
     },
     {
+      "id": "auto-e609f95bd456a6cb",
+      "automated": true,
+      "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-30T18:03:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ alerta para golpe com falso atendimento judicial pelo WhatsApp. STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-de0569a3edb32b87",
+      "automated": true,
+      "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-30T11:11:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Enfam-completa-20-anos-de-contribuicao-a-formacao-da-magistratura-brasileira.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Enfam completa 20 anos de contribuição à formação da magistratura brasileira. Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-5a560a654917d9fb",
+      "automated": true,
+      "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-30T07:10:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Não incide ICMS no fornecimento de smart cards às instituições financeiras. Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
       "id": "auto-602814d95c2d38a6",
       "automated": true,
       "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
@@ -1824,6 +1956,138 @@
       "timeline": [
         [
           "2026-11-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-7ab8a48d93e79d29",
+      "automated": true,
+      "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
+      "date": "2026-11-27",
+      "published": "2026-11-27",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-27T07:45:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-No-Seu-Dia-discute-nepotismo-e-exigencia-de-dolo-para-caracterizacao-de-improbidade.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-27.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade. STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-27",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e65693139822c9cc",
+      "automated": true,
+      "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+      "date": "2026-11-27",
+      "published": "2026-11-27",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-27T07:00:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-27.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27). Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-27",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f9934bbde651634e",
+      "automated": true,
+      "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
+      "date": "2026-11-27",
+      "published": "2026-11-27",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-27T06:50:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Relator, ministro Marco Aurélio Bellizze, explicou que o prazo de prescrição em ações de desapropriação indireta começa com a posse efetiva do imóvel pelo poder público e quando o proprietário tem conhecimento da lesão ao seu direito.",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-27.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy. Relator, ministro Marco Aurélio Bellizze, explicou que o prazo de prescrição em ações de desapropriação indireta começa com a posse efetiva do imóvel pelo poder público e quando o proprietário tem conhecimento da lesão ao seu direito.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-27",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
@@ -2622,6 +2886,182 @@
       ]
     },
     {
+      "id": "auto-926ab03829fea212",
+      "automated": true,
+      "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-26T20:03:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-instala-Observatorio-da-Reforma-Tributaria-sobre-o-Consumo.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-26.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ instala Observatório da Reforma Tributária sobre o Consumo. STJ instala Observatório da Reforma Tributária sobre o Consumo",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-26",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-acbb4498e60cf144",
+      "automated": true,
+      "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-26T19:19:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-II-Jornada-pela-Equidade-Racial-do-STJ-retoma-debate-sobre-racismo-institucional-e-o-Sistema-de-Justica.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-26.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça. II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-26",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-3d4ce5dd49b85314",
+      "automated": true,
+      "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-26T07:00:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-realiza--nesta-sexta-feira--27---audiencia-publica-sobre-cartao-de-credito-consignado.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-26.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado. STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-26",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-789c61e3cf95671c",
+      "automated": true,
+      "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-26T06:50:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Primeira Turma considerou que a busca e o arresto de bens do devedor é uma medida para garantir o pagamento da dívida e estimular o comparecimento do executado ao processo. Citação por edital pode ser realizada em momento posterior.",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Arresto-de-ativos-via-Sisbajud-pode-anteceder-citacao-por-edital-em-execucao-fiscal.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-26.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal. Primeira Turma considerou que a busca e o arresto de bens do devedor é uma medida para garantir o pagamento da dívida e estimular o comparecimento do executado ao processo. Citação por edital pode ser realizada em momento posterior.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-26",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
       "id": "auto-d98290c20b3c354a",
       "automated": true,
       "title": "Davi deseja “pleno êxito” a Luiz Carlos Trabuco no Ministério da Fazenda",
@@ -3106,6 +3546,182 @@
       ]
     },
     {
+      "id": "auto-2dc33321a537d2d2",
+      "automated": true,
+      "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
+      "date": "2026-11-25",
+      "published": "2026-11-25",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-25T18:59:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-STJ-adere-a-campanha-UNA-SE-pelo-Fim-da-Violencia-contra-Mulheres-e-Meninas.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-25.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas. STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-25",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-842c2c670db8c532",
+      "automated": true,
+      "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
+      "date": "2026-11-25",
+      "published": "2026-11-25",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-25T08:25:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-STJ-No-Seu-Dia-aborda-importunacao-sexual-praticada-por-meios-digitais.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-25.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: STJ No Seu Dia aborda importunação sexual praticada por meios digitais. STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-25",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-ae51b8523aea8a43",
+      "automated": true,
+      "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
+      "date": "2026-11-25",
+      "published": "2026-11-25",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-25T07:50:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Novas-custas-no-STJ-comecam-a-valer-em-2027--entenda-as-novas-regras.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-25.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Novas custas no STJ começam a valer em 2027; entenda as novas regras. Novas custas no STJ começam a valer em 2027; entenda as novas regras",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-25",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-40962ad62ca69ed5",
+      "automated": true,
+      "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
+      "date": "2026-11-25",
+      "published": "2026-11-25",
+      "checked": "2026-12-06",
+      "addedAt": "2026-11-25T07:15:00+00:00",
+      "org": "STJ",
+      "trib": "A identificar",
+      "category": "Jurisprudência",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
+      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cessao-de-precatorios-previdenciarios-promovida-nesta-quarta.aspx",
+      "sourceName": "STJ · publicação oficial",
+      "topics": [
+        "STJ"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-11-25.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "STJ publicou: Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25). Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-11-25",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
       "id": "auto-b737714d42c6de19",
       "automated": true,
       "title": "Relatório destaca importância da educação superior católica para a Amazônia",
@@ -3546,138 +4162,6 @@
       ]
     },
     {
-      "id": "auto-842c2c670db8c532",
-      "automated": true,
-      "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-25T08:25:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-STJ-No-Seu-Dia-aborda-importunacao-sexual-praticada-por-meios-digitais.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ No Seu Dia aborda importunação sexual praticada por meios digitais. STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ae51b8523aea8a43",
-      "automated": true,
-      "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-25T07:50:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Novas-custas-no-STJ-comecam-a-valer-em-2027--entenda-as-novas-regras.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Novas custas no STJ começam a valer em 2027; entenda as novas regras. Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-40962ad62ca69ed5",
-      "automated": true,
-      "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-25T07:15:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cessao-de-precatorios-previdenciarios-promovida-nesta-quarta.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25). Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
       "id": "auto-8b2bb2d7a285bce1",
       "automated": true,
       "title": "Áudio: Plano Nacional de Cultura para a próxima década é aprovado pelo Senado",
@@ -3947,7 +4431,7 @@
       "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-24T12:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3991,7 +4475,7 @@
       "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-24T09:21:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4035,7 +4519,7 @@
       "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-24T09:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4079,7 +4563,7 @@
       "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-24T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4123,7 +4607,7 @@
       "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-24T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4563,7 +5047,7 @@
       "title": "STJ participa da 25ª Conferência Nacional da Advocacia Brasileira, na Bahia",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-23T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4607,7 +5091,7 @@
       "title": "STJ promove II Jornada pela Equidade Racial nos dias 26 e 27",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-23T15:41:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5135,7 +5619,7 @@
       "title": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-22T08:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5179,7 +5663,7 @@
       "title": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-22T06:55:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5223,7 +5707,7 @@
       "title": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-19T17:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5267,7 +5751,7 @@
       "title": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-19T12:31:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5311,7 +5795,7 @@
       "title": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-19T12:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5355,7 +5839,7 @@
       "title": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-19T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5399,7 +5883,7 @@
       "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-19T07:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6103,7 +6587,7 @@
       "title": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T18:32:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6147,7 +6631,7 @@
       "title": "Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T09:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6191,7 +6675,7 @@
       "title": "Entender Direito aborda evolução da jurisprudência do STJ sobre agravo de instrumento",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T08:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6235,7 +6719,7 @@
       "title": "STJ avança na aplicação do Protocolo para Julgamento com Perspectiva de Gênero",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T08:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6279,7 +6763,7 @@
       "title": "Nesta quarta-feira (18), STJ sedia lançamento de livro em homenagem ao ministro Benedito Gonçalves",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6323,7 +6807,7 @@
       "title": "Presidente do STJ e do CJF lamenta morte e destaca legado de Paulo Gallotti",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T07:49:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6367,7 +6851,7 @@
       "title": "STJ promove, nesta quinta-feira (19), audiência pública sobre prescrição em ações envolvendo pessoas com deficiência",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6411,7 +6895,7 @@
       "title": "Relevância: STJ não é competente para julgar controvérsia sobre comprovação de escolaridade em concurso da PMRN",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-18T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7071,7 +7555,7 @@
       "title": "Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-17T19:08:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7115,7 +7599,7 @@
       "title": "STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-17T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7159,7 +7643,7 @@
       "title": "Poupança usada como conta-corrente não afasta impenhorabilidade, define Corte Especial em repetitivo",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-17T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7863,7 +8347,7 @@
       "title": "Missões da Justiça e Cidadania chega ao interior do RS nesta terça-feira (17)",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-16T19:22:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7907,7 +8391,7 @@
       "title": "Calendário 2027 do STJ e CJF destaca decisões marcantes que mudaram a vida de brasileiros",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-16T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7951,7 +8435,7 @@
       "title": "Em repetitivo, STJ afasta restituição de PIS e Cofins a varejistas de cigarros e cigarrilhas",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-16T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8523,7 +9007,7 @@
       "title": "Da redação ao STJ: reportagem especial relembra trajetória do ministro Og Fernandes",
       "date": "2026-11-13",
       "published": "2026-11-13",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-13T19:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8567,7 +9051,7 @@
       "title": "STJ participa de fórum da Ajufe sobre Reforma Tributária e a Justiça Federal",
       "date": "2026-11-13",
       "published": "2026-11-13",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-13T10:34:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8611,7 +9095,7 @@
       "title": "Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
       "date": "2026-11-13",
       "published": "2026-11-13",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-13T08:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8655,7 +9139,7 @@
       "title": "Corte Especial zera pauta acumulada e acelera julgamento de repetitivos",
       "date": "2026-11-13",
       "published": "2026-11-13",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-13T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8699,7 +9183,7 @@
       "title": "CPRB compõe a base de cálculo do PIS/Pasep e da Cofins, define STJ em tese vinculante",
       "date": "2026-11-13",
       "published": "2026-11-13",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-13T07:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9403,7 +9887,7 @@
       "title": "STJ lança Programa Confiança Digital para unir segurança da informação e governança de tecnologia",
       "date": "2026-11-12",
       "published": "2026-11-12",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-12T15:29:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9447,7 +9931,7 @@
       "title": "Livro Liber Amicorum homenageia 18 anos do ministro Benedito Gonçalves no STJ",
       "date": "2026-11-12",
       "published": "2026-11-12",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-12T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10195,7 +10679,7 @@
       "title": "STJ e PNUD lançam vídeo sobre diversidade e importância da ampliação do acesso à magistratura",
       "date": "2026-11-11",
       "published": "2026-11-11",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-11T20:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10239,7 +10723,7 @@
       "title": "STJ lança, nesta quarta-feira (11), obra sobre transformação digital",
       "date": "2026-11-11",
       "published": "2026-11-11",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-11T08:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10283,7 +10767,7 @@
       "title": "Podcast STJ No Seu Dia debate direitos difusos e indenização por venda irregular de agrotóxicos",
       "date": "2026-11-11",
       "published": "2026-11-11",
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "addedAt": "2026-11-11T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10536,490 +11020,6 @@
       "timeline": [
         [
           "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-079f5d8d44407047",
-      "automated": true,
-      "title": "Vídeo: Davi afirma que senadores do governo devem apresentar ajuste fiscal",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:51:31+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou na terça-feira (10) que uma proposta de ajuste fiscal deve ser apresentada por senadores da base governista nos próximos dias. Segundo Davi, o teor da proposta ainda está em discussão.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/davi-afirma-que-senadores-do-governo-devem-apresentar-ajuste-fiscal",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Davi afirma que senadores do governo devem apresentar ajuste fiscal. O presidente do Senado, Davi Alcolumbre (União-AP), afirmou na terça-feira (10) que uma proposta de ajuste fiscal deve ser apresentada por senadores da base governista nos próximos dias. Segundo Davi, o teor da proposta ainda está em discussão.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-1cc28ea6aabd981d",
-      "automated": true,
-      "title": "Vídeo: Comissão amplia beneficiários da MP de renegociação de dívidas rurais",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:47:24+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A comissão mista da medida provisória de renegociação das dívidas rurais aprovou na terça-feira (10) a ampliação dos beneficiários e a redução das exigências burocráticas para o acesso ao benefício. A iniciativa atende produtores afetados por eventos climáticos extremos. Após a aprovação do relatório na comissão especial, a MP 1.376/2026 será votada nos Plenários da Câmara e do Senado.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/comissao-amplia-beneficiarios-da-mp-de-renegociacao-de-dividas-rurais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Comissão amplia beneficiários da MP de renegociação de dívidas rurais. A comissão mista da medida provisória de renegociação das dívidas rurais aprovou na terça-feira (10) a ampliação dos beneficiários e a redução das exigências burocráticas para o acesso ao benefício. A iniciativa atende produtores afetados por eventos climáticos extremos. Após a aprovação do relatório na comissão especial, a MP 1.376/2026 será votada nos Plenários da Câmara e do Senado.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-4f828e83b80ae389",
-      "automated": true,
-      "title": "Áudio: Assistência federal para municípios atualizarem plano diretor está na pauta da CDR",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:39:04+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Desenvolvimento Regional e Turismo (CDR) analisa o Projeto de Lei (PL) 3.020/2024, do senador Alessandro Vieira (MDB-SE), que prevê assistência técnica e financeira da União a municípios sem condições de elaborar ou atualizar seus planos diretores. A proposta, já aprovada pela Comissão de Assuntos Econômicos (CAE), trata do apoio a cidades com menor capacidade técnica e financeira para fazer o planejamento urbano. O texto aguarda votação na Comissão de Desenvolvimento Regional (CDR).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/assistencia-federal-para-municipios-atualizarem-plano-diretor-esta-na-pauta-da-cdr",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Assistência federal para municípios atualizarem plano diretor está na pauta da CDR. A Comissão de Desenvolvimento Regional e Turismo (CDR) analisa o Projeto de Lei (PL) 3.020/2024, do senador Alessandro Vieira (MDB-SE), que prevê assistência técnica e financeira da União a municípios sem condições de elaborar ou atualizar seus planos diretores. A proposta, já aprovada pela Comissão de Assuntos Econômicos (CAE), trata do apoio a cidades com menor capacidade técnica e financeira para fazer o planejamento urbano. O texto aguarda votação na Comissão de Desenvolvimento Regional (CDR).",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-6839104653ab4695",
-      "automated": true,
-      "title": "Áudio: Senado aprova projeto que permite à ANP acessar dados de notas fiscais",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:37:45+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado aprovou na terça-feira (10) projeto de lei complementar que permite à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acessar dados fiscais de empresas do setor de combustíveis. Os dados serão protegidos por sigilo fiscal e poderão ser usados pela ANP em estudos técnicos e na regulação do setor. O PLP 109/2025 segue para sanção.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-aprova-projeto-que-permite-a-anp-acessar-dados-de-notas-fiscais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado aprova projeto que permite à ANP acessar dados de notas fiscais. O Plenário do Senado aprovou na terça-feira (10) projeto de lei complementar que permite à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acessar dados fiscais de empresas do setor de combustíveis. Os dados serão protegidos por sigilo fiscal e poderão ser usados pela ANP em estudos técnicos e na regulação do setor. O PLP 109/2025 segue para sanção.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-e0f0eb9bfeceaac8",
-      "automated": true,
-      "title": "Áudio: Cientistas apresentam iniciativas contra efeitos das mudanças climáticas",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:35:04+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) debateu nesta terça-feira (10) os efeitos das mudanças climáticas sobre as pessoas que moram em áreas vulneráveis. Representantes do poder público defenderam iniciativas para diminuir e prevenir esses impactos. Uma delas foi o Programa de Inteligência Térmica e Vigilância Ambiental em Periferias Brasileiras, da Universidade Federal do Paraná (UFPR), que monitora o calor extremo nos territórios mais vulneráveis.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cientistas-apresentam-iniciativas-contra-efeitos-das-mudancas-climaticas",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Cientistas apresentam iniciativas contra efeitos das mudanças climáticas. A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) debateu nesta terça-feira (10) os efeitos das mudanças climáticas sobre as pessoas que moram em áreas vulneráveis. Representantes do poder público defenderam iniciativas para diminuir e prevenir esses impactos. Uma delas foi o Programa de Inteligência Térmica e Vigilância Ambiental em Periferias Brasileiras, da Universidade Federal do Paraná (UFPR), que monitora o calor extremo nos territórios mais vulneráveis.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-26087c2e62ce7477",
-      "automated": true,
-      "title": "Áudio: Medida provisória prorroga programa Gás do Povo até 2031",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T11:32:14+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Uma medida provisória publicada na sexta-feira (6) prorroga até novembro de 2031 o programa Gás do Povo, que garante recargas gratuitas de botijões para famílias de baixa renda inscritas no Cadastro Único. O programa terminaria neste mês. Para 2027, a proposta de Orçamento prevê R$ 7,6 bilhões para o benefício. A MP 1.400/2026 será analisada por uma comissão mista de deputados e senadores e, depois, pelos plenários da Câmara e do Senado.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/medida-provisoria-prorroga-programa-gas-do-povo-ate-2031",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Medida provisória prorroga programa Gás do Povo até 2031. Uma medida provisória publicada na sexta-feira (6) prorroga até novembro de 2031 o programa Gás do Povo, que garante recargas gratuitas de botijões para famílias de baixa renda inscritas no Cadastro Único. O programa terminaria neste mês. Para 2027, a proposta de Orçamento prevê R$ 7,6 bilhões para o benefício. A MP 1.400/2026 será analisada por uma comissão mista de deputados e senadores e, depois, pelos plenários da Câmara e do Senado.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-9b6798bdfed78321",
-      "automated": true,
-      "title": "Senadores negociam projeto de ajuste fiscal com Poder Executivo, diz Davi",
-      "date": "2026-11-11",
-      "published": "2026-11-11",
-      "checked": "2026-11-11",
-      "addedAt": "2026-11-11T01:17:24+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O presidente do Senado, Davi Alcolumbre, confirmou na noite desta terça-feira (10) que parlamentares aliados ao governo devem apresentar um projeto de lei complementar (PLP) para promover uma redução nas despesas do Poder Executivo. O texto está sendo negociado com os ministros da Fazenda, Dario Durigan, e do Planejamento, Bruno Moretti. Segundo Alcolumbre, participam da discussão sobre o ajuste fiscal os senadores Jaques Wagner (PT-BA), Eduardo Braga (MDB-AM) e Teresa Leitão (PT-PE), que é líder do Governo na Casa. O presidente do Senado confirmou que conversou com Dario Durigan sobre o tema nesta semana, mas disse não conhecer o teor da proposição. — Estou apenas sendo informado das tratativas em relação à possibilidade da votação ou da apresentação desse projeto de lei complementar. Conversei com ele (Durigan) sobre muitos assuntos de ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/10/senadores-negociam-projeto-de-ajuste-fiscal-com-poder-executivo-diz-davi",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-11.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senadores negociam projeto de ajuste fiscal com Poder Executivo, diz Davi. O presidente do Senado, Davi Alcolumbre, confirmou na noite desta terça-feira (10) que parlamentares aliados ao governo devem apresentar um projeto de lei complementar (PLP) para promover uma redução nas despesas do Poder Executivo. O texto está sendo negociado com os ministros da Fazenda, Dario Durigan, e do Planejamento, Bruno Moretti. Segundo Alcolumbre, participam da discussão sobre o ajuste fiscal os senadores Jaques Wagner (PT-BA), Eduardo Braga (MDB-AM) e Teresa Leitão (PT-PE), que é líder do Governo na Casa. O presidente do Senado confirmou que conversou com Dario Durigan sobre o tema nesta semana, mas disse não conhecer o teor da proposição. — Estou apenas sendo informado das tratativas em relação à possibilidade da votação ou da apresentação desse projeto de lei complementar. Conversei com ele (Durigan) sobre muitos assuntos de ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-11",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-333e3ada3547066a",
-      "automated": true,
-      "title": "Sexta Turma aumenta pena dos sócios pela tragédia da Boate Kiss",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-10T20:14:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Colegiado fixou penas dos empresários Elissandro Callegaro Spohr e Mauro Londero Hoffmann em 14 anos e quatro meses de prisão e 13 anos e dois meses de prisão, respectivamente, ambas em regime inicial fechado.",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10112026-Sexta-Turma-aumenta-pena-dos-socios-pela-tragedia-da-Boate-Kiss.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Sexta Turma aumenta pena dos sócios pela tragédia da Boate Kiss. Colegiado fixou penas dos empresários Elissandro Callegaro Spohr e Mauro Londero Hoffmann em 14 anos e quatro meses de prisão e 13 anos e dois meses de prisão, respectivamente, ambas em regime inicial fechado.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8c188d28a4d9a436",
-      "automated": true,
-      "title": "Ministros representam Enfam e STJ em conferência sobre formação de juízes na França",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-10T13:40:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Ministros representam Enfam e STJ em conferência sobre formação de juízes na França",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10112026-Ministros-representam-Enfam-e-STJ-em-conferencia-sobre-formacao-de-juizes-na-Franca-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Ministros representam Enfam e STJ em conferência sobre formação de juízes na França. Ministros representam Enfam e STJ em conferência sobre formação de juízes na França",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-874854b523a75774",
-      "automated": true,
-      "title": "STJ Notícias destaca decisão sobre moradia dos filhos após a separação dos pais",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-10T08:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ Notícias destaca decisão sobre moradia dos filhos após a separação dos pais",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10112026-STJ-Noticias-destaca-decisao-sobre-moradia-dos-filhos-apos-a-separacao-dos-pais.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ Notícias destaca decisão sobre moradia dos filhos após a separação dos pais. STJ Notícias destaca decisão sobre moradia dos filhos após a separação dos pais",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ee8f0fa92f4da3b0",
-      "automated": true,
-      "title": "STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10)",
-      "date": "2026-11-10",
-      "published": "2026-11-10",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-10T08:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10)",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-sedia-lancamento-do-livro-do-ministro-Og-Fernandes-sobre-a-historia-do-STF-nesta-terca--10-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-10.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10). STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10)",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-10",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
