@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-10T01:38:31+00:00",
-  "lastSuccessfulRun": "2026-12-10T01:38:31+00:00",
+  "checkedAt": "2026-12-11T04:33:59+00:00",
+  "lastSuccessfulRun": "2026-12-11T04:33:59+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 57
+      "items": 52
     },
     {
       "org": "STJ · Informativo",
@@ -21,10 +21,582 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 11
+      "items": 13
     }
   ],
   "entries": [
+    {
+      "id": "auto-eb969d028b3c438e",
+      "automated": true,
+      "title": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T22:36:17+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente do Senado, Davi Alcolumbre, participou da cerimônia de diplomação do presidente da República, Luiz Inácio Lula da Silva, e do vice-presidente, Geraldo Alckmin, nesta quinta-feira (10) no Tribunal Superior Eleitoral (TSE). A diplomação é o fechamento do processo eleitoral e reconhece oficialmente que ambos foram reeleitos nas Eleições de 2026 e estão aptos a ser empossados pelo Congresso Nacional em 5 de janeiro de 2027. A sessão de diplomação foi conduzida pelo presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques. Em seu discurso, após receber o diploma das mãos do presidente do TSE, Lula relembrou sua migração de Pernambuco a São Paulo, seus primeiros empregos, a trajetória no sindicalismo, as greves, a entrada na política e a fundação do Partido dos Trabalhadores (PT). Registrou também que disputou",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-tse",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Davi participa da diplomação eleitoral de Lula e Alckmin no TSE. O presidente do Senado, Davi Alcolumbre, participou da cerimônia de diplomação do presidente da República, Luiz Inácio Lula da Silva, e do vice-presidente, Geraldo Alckmin, nesta quinta-feira (10) no Tribunal Superior Eleitoral (TSE). A diplomação é o fechamento do processo eleitoral e reconhece oficialmente que ambos foram reeleitos nas Eleições de 2026 e estão aptos a ser empossados pelo Congresso Nacional em 5 de janeiro de 2027. A sessão de diplomação foi conduzida pelo presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques. Em seu discurso, após receber o diploma das mãos do presidente do TSE, Lula relembrou sua migração de Pernambuco a São Paulo, seus primeiros empregos, a trajetória no sindicalismo, as greves, a entrada na política e a fundação do Partido dos Trabalhadores (PT). Registrou também que disputou",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-4411d915137e197f",
+      "automated": true,
+      "title": "Izalci exalta trabalho dos auditores independentes em sessão especial",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T22:30:47+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Os desafios da contabilidade diante da inteligência artificial, da transformação digital, das exigências de sustentabilidade e da reforma tributária marcaram a sessão especial do Senado desta quinta-feira (10), que celebrou os 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon) e os 80 anos do Conselho Federal de Contabilidade (CFC). Os participantes ressaltaram o papel da atividade na transparência das informações financeiras, na governança das empresas e na segurança de investidores e da sociedade. Autor do requerimento e presidente da sessão, o senador Izalci Lucas (PL-DF), que é contador, afirmou que o trabalho dos auditores independentes permite que bancos, investidores e fornecedores decidam com base em informações confiáveis. Ele lembrou que o CFC acompanhou a profissão dos antigos livros contábeis à inteligência art",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Izalci exalta trabalho dos auditores independentes em sessão especial. Os desafios da contabilidade diante da inteligência artificial, da transformação digital, das exigências de sustentabilidade e da reforma tributária marcaram a sessão especial do Senado desta quinta-feira (10), que celebrou os 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon) e os 80 anos do Conselho Federal de Contabilidade (CFC). Os participantes ressaltaram o papel da atividade na transparência das informações financeiras, na governança das empresas e na segurança de investidores e da sociedade. Autor do requerimento e presidente da sessão, o senador Izalci Lucas (PL-DF), que é contador, afirmou que o trabalho dos auditores independentes permite que bancos, investidores e fornecedores decidam com base em informações confiáveis. Ele lembrou que o CFC acompanhou a profissão dos antigos livros contábeis à inteligência art",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e2ca1369feba530b",
+      "automated": true,
+      "title": "Marco legal das finanças abertas avança no Senado",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T21:48:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Ciência e Tecnologia do Senado (CCT) aprovou na quarta-feira (9) o projeto que estabelece o marco legal das finanças abertas (Open Finance). O projeto (PLP 207/2023) regula o compartilhamento de dados e serviços financeiros com o objetivo de estimular a concorrência. Também disciplina a inovação e a oferta de produtos e serviços adequados ao perfil dos consumidores. A proposta, de autoria da senadora Soraya Thronicke (PSB-MS), passou por alterações e foi aprovada na forma de um substitutivo apresentado pelo relator da matéria, senador Alessandro Vieira (MDB-SE). Agora o texto segue para análise na Comissão de Assuntos Econômicos do Senado (CAE). O sistema O sistema de finanças abertas permite que clientes compartilhem suas informações entre bancos, seguradoras e instituições de investimento (para, por exemplo, obter melhores",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/marco-legal-das-financas-abertas-avanca-no-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Marco legal das finanças abertas avança no Senado. A Comissão de Ciência e Tecnologia do Senado (CCT) aprovou na quarta-feira (9) o projeto que estabelece o marco legal das finanças abertas (Open Finance). O projeto (PLP 207/2023) regula o compartilhamento de dados e serviços financeiros com o objetivo de estimular a concorrência. Também disciplina a inovação e a oferta de produtos e serviços adequados ao perfil dos consumidores. A proposta, de autoria da senadora Soraya Thronicke (PSB-MS), passou por alterações e foi aprovada na forma de um substitutivo apresentado pelo relator da matéria, senador Alessandro Vieira (MDB-SE). Agora o texto segue para análise na Comissão de Assuntos Econômicos do Senado (CAE). O sistema O sistema de finanças abertas permite que clientes compartilhem suas informações entre bancos, seguradoras e instituições de investimento (para, por exemplo, obter melhores",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-7e71696000982e28",
+      "automated": true,
+      "title": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T21:30:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no Plenário. O PL 2.298/2024, do deputado Sérgio Souza (MDB-PR), recebeu parecer favorável do senador Zequinha Marinho (Pode-PA). A proposta reconhece a participação do município na produção de proteínas animais. Toledo já tem o título de Capital Paranaense do Agronegócio. Segundo dados apresentados pelo relator, o município alcançou mais de R$ 5 bilhões em valor bruto da produção agropecuária em 2025 e liderou o ranking estadual pelo 13º ano consecutivo. A suinocultura e a avicultura responderam juntas por 71,29% do faturamento rural local. Em 2024, Toledo registrou o",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR). O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no Plenário. O PL 2.298/2024, do deputado Sérgio Souza (MDB-PR), recebeu parecer favorável do senador Zequinha Marinho (Pode-PA). A proposta reconhece a participação do município na produção de proteínas animais. Toledo já tem o título de Capital Paranaense do Agronegócio. Segundo dados apresentados pelo relator, o município alcançou mais de R$ 5 bilhões em valor bruto da produção agropecuária em 2025 e liderou o ranking estadual pelo 13º ano consecutivo. A suinocultura e a avicultura responderam juntas por 71,29% do faturamento rural local. Em 2024, Toledo registrou o",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-d2089752b832fbc8",
+      "automated": true,
+      "title": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T21:24:24+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das contas públicas. Foram 47 votos favoráveis e 25 contrários. Como foi modificado no Senado, o texto retorna para nova análise da Câmara dos Deputados. A proposta cria a Cide-Digital, com alíquota de 5% sobre a receita bruta das grandes empresas de tecnologia da informação (big techs) no Brasil. Também aumenta a Contribuição Social dobre Lucro Líquido (CSLL) de bancos de 20% para 25% a partir de abril de 2027, quando a Cide-Digital deverá começar a vigorar. Apresentada pelo deputado Paulo Pimenta (PT-RS), a matéria foi relatada pelo senador Renan Filho (MDB-AL). Conforme o relator, o pr",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara. O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das contas públicas. Foram 47 votos favoráveis e 25 contrários. Como foi modificado no Senado, o texto retorna para nova análise da Câmara dos Deputados. A proposta cria a Cide-Digital, com alíquota de 5% sobre a receita bruta das grandes empresas de tecnologia da informação (big techs) no Brasil. Também aumenta a Contribuição Social dobre Lucro Líquido (CSLL) de bancos de 20% para 25% a partir de abril de 2027, quando a Cide-Digital deverá começar a vigorar. Apresentada pelo deputado Paulo Pimenta (PT-RS), a matéria foi relatada pelo senador Renan Filho (MDB-AL). Conforme o relator, o pr",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f3d00265294356e1",
+      "automated": true,
+      "title": "Política nacional de incentivo à fruticultura segue para o Plenário",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T21:16:25+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Produtores de frutas poderão contar com crédito rural favorecido, assistência técnica e apoio à exportação. É o que prevê a Política Nacional de Incentivo à Produção de Frutas (PNIPF), criada por projeto aprovado nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado. A comissão aprovou requerimento de urgência para que a proposta seja analisada pelo Plenário. O PL 5.531/2025, do deputado Evair de Melo (Republicanos-ES), recebeu parecer favorável do senador Zequinha Marinho (Pode-PA). A política pretende fortalecer as cadeias produtivas de frutas in natura e de produtos derivados, da produção à comercialização. Entre as diretrizes estão o aumento da produção e do consumo interno, o incentivo às exportações e a redução de perdas. O projeto prevê estímulo à agricultura familiar, à produção de frutas nativas e ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/politica-nacional-de-incentivo-a-fruticultura-segue-para-o-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Política nacional de incentivo à fruticultura segue para o Plenário. Produtores de frutas poderão contar com crédito rural favorecido, assistência técnica e apoio à exportação. É o que prevê a Política Nacional de Incentivo à Produção de Frutas (PNIPF), criada por projeto aprovado nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado. A comissão aprovou requerimento de urgência para que a proposta seja analisada pelo Plenário. O PL 5.531/2025, do deputado Evair de Melo (Republicanos-ES), recebeu parecer favorável do senador Zequinha Marinho (Pode-PA). A política pretende fortalecer as cadeias produtivas de frutas in natura e de produtos derivados, da produção à comercialização. Entre as diretrizes estão o aumento da produção e do consumo interno, o incentivo às exportações e a redução de perdas. O projeto prevê estímulo à agricultura familiar, à produção de frutas nativas e ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-7b364fa6604c9de7",
+      "automated": true,
+      "title": "Áudio: Incentivo à produção de frutas avança na Comissão de Agricultura do Senado",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T21:02:56+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Agricultura e Reforma Agrária (CRA) aprovou um projeto da Câmara que cria a Política Nacional de Incentivo à Produção de Frutas (PNIPF) (PL 5.531/2025). A proposta prevê ações governamentais e privadas voltadas ao cultivo, à industrialização e à comercialização de frutas e derivados nos mercados interno e externo. O objetivo é incentivar a diversificação da produção nacional e preparar o mercado para a exportação. O texto segue para votação no Plenário do Senado.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/incentivo-a-producao-de-frutas-avanca-na-comissao-de-agricultura-do-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Incentivo à produção de frutas avança na Comissão de Agricultura do Senado. A Comissão de Agricultura e Reforma Agrária (CRA) aprovou um projeto da Câmara que cria a Política Nacional de Incentivo à Produção de Frutas (PNIPF) (PL 5.531/2025). A proposta prevê ações governamentais e privadas voltadas ao cultivo, à industrialização e à comercialização de frutas e derivados nos mercados interno e externo. O objetivo é incentivar a diversificação da produção nacional e preparar o mercado para a exportação. O texto segue para votação no Plenário do Senado.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-8c19f08a785fd50a",
+      "automated": true,
+      "title": "Comissão aprova uso de crédito rural para pequenas usinas de energia solar",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T20:55:13+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Cooperativas formadas por agricultores familiares atendidos pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) poderão usar crédito rural para financiar a construção de pequenas usinas de energia solar. É o que estabelece o texto alternativo ao PL 1.707/2024, aprovado nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado. A comissão aprovou um requerimento de urgência, a ser apresentado ao Plenário. O projeto, do deputado Pedro Uczai (PT-SC), foi relatado pelo senador Sérgio Petecão (PSD-AC). O texto alternativo torna as cooperativas aptas a receber garantias do Fundo Garantidor de Operações (FGO) e prevê a possibilidade de destinar até R$ 400 milhões para garantir empréstimos às que pretendem construir usinas. O uso dos recursos vai depender da disponibilidade financeira do fundo e d",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/comissao-aprova-uso-de-credito-rural-para-pequenas-usinas-de-energia-solar",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Comissão aprova uso de crédito rural para pequenas usinas de energia solar. Cooperativas formadas por agricultores familiares atendidos pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) poderão usar crédito rural para financiar a construção de pequenas usinas de energia solar. É o que estabelece o texto alternativo ao PL 1.707/2024, aprovado nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado. A comissão aprovou um requerimento de urgência, a ser apresentado ao Plenário. O projeto, do deputado Pedro Uczai (PT-SC), foi relatado pelo senador Sérgio Petecão (PSD-AC). O texto alternativo torna as cooperativas aptas a receber garantias do Fundo Garantidor de Operações (FGO) e prevê a possibilidade de destinar até R$ 400 milhões para garantir empréstimos às que pretendem construir usinas. O uso dos recursos vai depender da disponibilidade financeira do fundo e d",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-192e66ea5c67fc13",
+      "automated": true,
+      "title": "Termos como 'leite' e 'iogurte' podem ficar restritos a produtos lácteos, decide CRA",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T20:43:57+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Alimentos de origem vegetal poderão ser proibidos de usar nomes associados a produtos lácteos, como “leite”, “manteiga” e “iogurte”. O projeto com essa regra foi aprovado na quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado, que aprovou também um requerimento de urgência para que a matéria seja analisada pelo Plenário. O PL 1.030/2026 foi apresentado na Câmara dos Deputados pela senadora Tereza Cristina (PP-MS), quando ainda era deputada. O texto recebeu parecer favorável na forma de substitutivo do relator, senador Jaime Bagattoli (PL-RO). Para evitar complexidade regulatória e insegurança jurídica, Bagattoli restringiu o alcance da proposta aos produtos lácteos e similares. O texto aprovado pela Câmara abrangia carnes e mel. Pelo substitutivo, expressões como “leite”, “manteiga”, “requeijão”, “creme de leit",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/termos-como-leite-e-iogurte-podem-ficar-restritos-a-produtos-lacteos-decide-cra",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Termos como 'leite' e 'iogurte' podem ficar restritos a produtos lácteos, decide CRA. Alimentos de origem vegetal poderão ser proibidos de usar nomes associados a produtos lácteos, como “leite”, “manteiga” e “iogurte”. O projeto com essa regra foi aprovado na quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado, que aprovou também um requerimento de urgência para que a matéria seja analisada pelo Plenário. O PL 1.030/2026 foi apresentado na Câmara dos Deputados pela senadora Tereza Cristina (PP-MS), quando ainda era deputada. O texto recebeu parecer favorável na forma de substitutivo do relator, senador Jaime Bagattoli (PL-RO). Para evitar complexidade regulatória e insegurança jurídica, Bagattoli restringiu o alcance da proposta aos produtos lácteos e similares. O texto aprovado pela Câmara abrangia carnes e mel. Pelo substitutivo, expressões como “leite”, “manteiga”, “requeijão”, “creme de leit",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-07d366c6429f2615",
+      "automated": true,
+      "title": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T20:28:13+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Agricultura do Senado (CRA) aprovou na quarta-feira (9) um projeto de lei que reduz a fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados — o equivalente a meio hectare. O projeto (PL 6.088/2023) é de autoria do deputado federal Zé Trovão (PL-SC). Agora o texto segue para votação no Plenário do Senado, junto com um requerimento de urgência (REQ 23/2026 - CRA). A fração mínima de parcelamento é a menor área permitida para o desmembramento de um imóvel rural. Atualmente, essa fração varia de dois a cinco hectares, conforme o município. Para reduzir a fração para 5 mil metros quadrados (meio hectare), a proposta altera a Lei 5.868, de 1972. Emenda O relator da matéria, senador Wellington Fagundes (PL-MT), apresentou uma emenda de redação para condicionar a divisão das propriedades à existência de infraes",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: CRA aprova redução da fração mínima de parcelamento de imóveis rurais. A Comissão de Agricultura do Senado (CRA) aprovou na quarta-feira (9) um projeto de lei que reduz a fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados — o equivalente a meio hectare. O projeto (PL 6.088/2023) é de autoria do deputado federal Zé Trovão (PL-SC). Agora o texto segue para votação no Plenário do Senado, junto com um requerimento de urgência (REQ 23/2026 - CRA). A fração mínima de parcelamento é a menor área permitida para o desmembramento de um imóvel rural. Atualmente, essa fração varia de dois a cinco hectares, conforme o município. Para reduzir a fração para 5 mil metros quadrados (meio hectare), a proposta altera a Lei 5.868, de 1972. Emenda O relator da matéria, senador Wellington Fagundes (PL-MT), apresentou uma emenda de redação para condicionar a divisão das propriedades à existência de infraes",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-bb55d899103d8e5e",
+      "automated": true,
+      "title": "Áudio: Reabilitação remota para pessoas com deficiência segue para o Plenário",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T20:19:36+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Pessoas com deficiência poderão ter acesso a serviços de reabilitação a distância, por meio de tecnologias de comunicação. A previsão está em projeto que altera a Lei Brasileira de Inclusão, aprovado na quarta-feira (9) pela Comissão de Assuntos Sociais (CAS) do Senado. O texto segue para o Plenário. O PL 1.557/2023, do deputado Dr. Daniel Soranz (PSD-RJ), foi relatado pela senadora Mara Gabrilli (PSD-SP). O atendimento remoto seguirá as regras da telessaúde (Lei 14.510, de 2022) e deverá estar disponível para pessoas com qualquer tipo de deficiência. Para a relatora, a medida vai ampliar a oferta de tratamentos e garantir sua continuidade.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/reabilitacao-remota-para-pessoas-com-deficiencia-segue-para-o-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Reabilitação remota para pessoas com deficiência segue para o Plenário. Pessoas com deficiência poderão ter acesso a serviços de reabilitação a distância, por meio de tecnologias de comunicação. A previsão está em projeto que altera a Lei Brasileira de Inclusão, aprovado na quarta-feira (9) pela Comissão de Assuntos Sociais (CAS) do Senado. O texto segue para o Plenário. O PL 1.557/2023, do deputado Dr. Daniel Soranz (PSD-RJ), foi relatado pela senadora Mara Gabrilli (PSD-SP). O atendimento remoto seguirá as regras da telessaúde (Lei 14.510, de 2022) e deverá estar disponível para pessoas com qualquer tipo de deficiência. Para a relatora, a medida vai ampliar a oferta de tratamentos e garantir sua continuidade.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-b661c2bf2b3d69be",
+      "automated": true,
+      "title": "Leila Barros e atletas olímpicos recebem homenagem no Senado",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T19:23:04+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Esportistas de diferentes gerações e modalidades foram homenageados no Senado na quarta-feira (9), em sessão especial em alusão ao Dia do Atleta, celebrado anualmente em 21 de dezembro. A senadora licenciada e medalhista olímpica do vôlei Leila Barros (PDT-DF) foi a principal homenageada da sessão, que reuniu atletas, ex-atletas, atletas paralímpicos e dirigentes esportivos. A sessão também homenageou a medalhista olímpica de judô e presidente da Comissão Nacional de Atletas do Ministério do Esporte, Ketleyn Quadros; a duas vezes medalhista olímpica de vôlei Virna Dias; o ex-atleta olímpico de basquetebol e diretor financeiro do Comitê Olímpico Brasileiro, Marcelo Vido; o medalhista olímpico de vôlei de quadra, Rui Campos; e o medalhista olímpico na modalidade marcha atlética Caio Bonfim, além do paratleta Estevão Lopes e do ex-atleta e a",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/leila-barros-e-atletas-olimpicos-recebem-homenagem-no-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Leila Barros e atletas olímpicos recebem homenagem no Senado. Esportistas de diferentes gerações e modalidades foram homenageados no Senado na quarta-feira (9), em sessão especial em alusão ao Dia do Atleta, celebrado anualmente em 21 de dezembro. A senadora licenciada e medalhista olímpica do vôlei Leila Barros (PDT-DF) foi a principal homenageada da sessão, que reuniu atletas, ex-atletas, atletas paralímpicos e dirigentes esportivos. A sessão também homenageou a medalhista olímpica de judô e presidente da Comissão Nacional de Atletas do Ministério do Esporte, Ketleyn Quadros; a duas vezes medalhista olímpica de vôlei Virna Dias; o ex-atleta olímpico de basquetebol e diretor financeiro do Comitê Olímpico Brasileiro, Marcelo Vido; o medalhista olímpico de vôlei de quadra, Rui Campos; e o medalhista olímpico na modalidade marcha atlética Caio Bonfim, além do paratleta Estevão Lopes e do ex-atleta e a",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-979a518b4bf49bc6",
+      "automated": true,
+      "title": "Uso de cães farejadores na fiscalização agropecuária segue para o Plenário",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "checked": "2026-12-11",
+      "addedAt": "2026-12-10T18:55:06+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O uso de cães farejadores pode se tornar obrigatório nas ações de vigilância agropecuária em portos, aeroportos e postos de fronteira internacional. O objetivo é reforçar a fiscalização sobre a entrada de produtos de interesse agropecuário de uso proibido, restrito ou controlado, ou que possam oferecer riscos sanitários à produção brasileira. O Projeto de Lei (PL) 6.028/2019 foi aprovado na quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para o Plenário. Pelo texto, os cães farejadores serão utilizados nas ações de vigilância e defesa sanitária do Sistema Unificado de Atenção à Sanidade Agropecuária (Suasa). De autoria do então deputado Neri Geller, o projeto recebeu parecer favorável do senador Chico Rodrigues (PSB-RR), com emendas. O relatório retirou o trecho que previa punição a viajantes vindos",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-10.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Uso de cães farejadores na fiscalização agropecuária segue para o Plenário. O uso de cães farejadores pode se tornar obrigatório nas ações de vigilância agropecuária em portos, aeroportos e postos de fronteira internacional. O objetivo é reforçar a fiscalização sobre a entrada de produtos de interesse agropecuário de uso proibido, restrito ou controlado, ou que possam oferecer riscos sanitários à produção brasileira. O Projeto de Lei (PL) 6.028/2019 foi aprovado na quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para o Plenário. Pelo texto, os cães farejadores serão utilizados nas ações de vigilância e defesa sanitária do Sistema Unificado de Atenção à Sanidade Agropecuária (Suasa). De autoria do então deputado Neri Geller, o projeto recebeu parecer favorável do senador Chico Rodrigues (PSB-RR), com emendas. O relatório retirou o trecho que previa punição a viajantes vindos",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-10",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-8f01537cfceb8a56",
       "automated": true,
@@ -3023,7 +3595,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3067,7 +3639,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3111,7 +3683,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3463,7 +4035,7 @@
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-27T07:45:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3507,7 +4079,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-27T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -3551,7 +4123,7 @@
       "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-27T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4387,7 +4959,7 @@
       "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-26T20:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4431,7 +5003,7 @@
       "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-26T19:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4475,7 +5047,7 @@
       "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-26T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4519,7 +5091,7 @@
       "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-26T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5047,7 +5619,7 @@
       "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-25T18:59:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5091,7 +5663,7 @@
       "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-25T08:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5135,7 +5707,7 @@
       "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-25T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5179,7 +5751,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-25T07:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5927,7 +6499,7 @@
       "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-24T12:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5971,7 +6543,7 @@
       "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-24T09:21:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6015,7 +6587,7 @@
       "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-24T09:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6059,7 +6631,7 @@
       "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-24T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6103,7 +6675,7 @@
       "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-24T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6543,7 +7115,7 @@
       "title": "STJ participa da 25ª Conferência Nacional da Advocacia Brasileira, na Bahia",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-23T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6587,7 +7159,7 @@
       "title": "STJ promove II Jornada pela Equidade Racial nos dias 26 e 27",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-23T15:41:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7115,7 +7687,7 @@
       "title": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-22T08:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7159,7 +7731,7 @@
       "title": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-22T06:55:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7203,7 +7775,7 @@
       "title": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-19T17:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7247,7 +7819,7 @@
       "title": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-19T12:31:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7291,7 +7863,7 @@
       "title": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-19T12:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7335,7 +7907,7 @@
       "title": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-19T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7379,7 +7951,7 @@
       "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-19T07:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8083,7 +8655,7 @@
       "title": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T18:32:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8127,7 +8699,7 @@
       "title": "Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T09:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8171,7 +8743,7 @@
       "title": "Entender Direito aborda evolução da jurisprudência do STJ sobre agravo de instrumento",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T08:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8215,7 +8787,7 @@
       "title": "STJ avança na aplicação do Protocolo para Julgamento com Perspectiva de Gênero",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T08:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8259,7 +8831,7 @@
       "title": "Nesta quarta-feira (18), STJ sedia lançamento de livro em homenagem ao ministro Benedito Gonçalves",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8303,7 +8875,7 @@
       "title": "Presidente do STJ e do CJF lamenta morte e destaca legado de Paulo Gallotti",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T07:49:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8347,7 +8919,7 @@
       "title": "STJ promove, nesta quinta-feira (19), audiência pública sobre prescrição em ações envolvendo pessoas com deficiência",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8391,7 +8963,7 @@
       "title": "Relevância: STJ não é competente para julgar controvérsia sobre comprovação de escolaridade em concurso da PMRN",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-18T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9051,7 +9623,7 @@
       "title": "Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-17T19:08:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9095,7 +9667,7 @@
       "title": "STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-17T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9139,7 +9711,7 @@
       "title": "Poupança usada como conta-corrente não afasta impenhorabilidade, define Corte Especial em repetitivo",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-17T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9843,7 +10415,7 @@
       "title": "Missões da Justiça e Cidadania chega ao interior do RS nesta terça-feira (17)",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-16T19:22:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9887,7 +10459,7 @@
       "title": "Calendário 2027 do STJ e CJF destaca decisões marcantes que mudaram a vida de brasileiros",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-16T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9931,7 +10503,7 @@
       "title": "Em repetitivo, STJ afasta restituição de PIS e Cofins a varejistas de cigarros e cigarrilhas",
       "date": "2026-11-16",
       "published": "2026-11-16",
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "addedAt": "2026-11-16T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10448,578 +11020,6 @@
       "timeline": [
         [
           "2026-11-16",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8ab35025f8118388",
-      "automated": true,
-      "title": "Áudio: CRA aprova selo para cafés artesanais",
-      "date": "2026-11-16",
-      "published": "2026-11-16",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-16T11:16:43+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Agricultura (CRA) aprovou na quarta-feira (11), com alterações, projeto que cria o selo Arte Café para os grãos produzidos de modo artesanal. Relatado pela senadora Tereza Cristina (PP-MS), o PL 1.454/2023 busca valorizar o café artesanal produzido e processado por nano, micro e pequenas indústrias. O projeto agora aguarda análise do Plenário.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cra-aprova-selo-para-cafes-artesanais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-16.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CRA aprova selo para cafés artesanais. A Comissão de Agricultura (CRA) aprovou na quarta-feira (11), com alterações, projeto que cria o selo Arte Café para os grãos produzidos de modo artesanal. Relatado pela senadora Tereza Cristina (PP-MS), o PL 1.454/2023 busca valorizar o café artesanal produzido e processado por nano, micro e pequenas indústrias. O projeto agora aguarda análise do Plenário.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-16",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-307cfc4f96fc8046",
-      "automated": true,
-      "title": "Da redação ao STJ: reportagem especial relembra trajetória do ministro Og Fernandes",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-12-10",
-      "addedAt": "2026-11-13T19:15:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Da redação ao STJ: reportagem especial relembra trajetória do ministro Og Fernandes",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Da-redacao-ao-STJ-reportagem-especial-relembra-trajetoria-do-ministro-Og-Fernandes.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Da redação ao STJ: reportagem especial relembra trajetória do ministro Og Fernandes. Da redação ao STJ: reportagem especial relembra trajetória do ministro Og Fernandes",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-c2a59ff5b68d6187",
-      "automated": true,
-      "title": "STJ participa de fórum da Ajufe sobre Reforma Tributária e a Justiça Federal",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-12-10",
-      "addedAt": "2026-11-13T10:34:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ participa de fórum da Ajufe sobre Reforma Tributária e a Justiça Federal",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-STJ-participa-de-forum-da-Ajufe-sobre-Reforma-Tributaria-e-a-Justica-Federal.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ participa de fórum da Ajufe sobre Reforma Tributária e a Justiça Federal. STJ participa de fórum da Ajufe sobre Reforma Tributária e a Justiça Federal",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-98daad7ec243c076",
-      "automated": true,
-      "title": "Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-12-10",
-      "addedAt": "2026-11-13T08:40:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Podcast-STJ-No-Seu-Dia-aborda-pensao-alimenticia-em-casos-de-desemprego-ou-trabalho-informal.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal. Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-753e1d6dacbc4943",
-      "automated": true,
-      "title": "Corte Especial zera pauta acumulada e acelera julgamento de repetitivos",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-12-10",
-      "addedAt": "2026-11-13T08:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Corte Especial zera pauta acumulada e acelera julgamento de repetitivos",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Corte-Especial-zera-pauta-acumulada-e-acelera-julgamento-de-repetitivos.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Corte Especial zera pauta acumulada e acelera julgamento de repetitivos. Corte Especial zera pauta acumulada e acelera julgamento de repetitivos",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-4847fe1ce412fa3d",
-      "automated": true,
-      "title": "CPRB compõe a base de cálculo do PIS/Pasep e da Cofins, define STJ em tese vinculante",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-12-10",
-      "addedAt": "2026-11-13T07:20:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "CPRB compõe a base de cálculo do PIS/Pasep e da Cofins, define STJ em tese vinculante",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-CPRB-compoe-a-base-de-calculo-do-PISPasep-e-da-Cofins--define-STJ-em-tese-vinculante.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: CPRB compõe a base de cálculo do PIS/Pasep e da Cofins, define STJ em tese vinculante. CPRB compõe a base de cálculo do PIS/Pasep e da Cofins, define STJ em tese vinculante",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-c79f6805e1afa8a9",
-      "automated": true,
-      "title": "Senadoras acompanham investigação de crianças desaparecidas no Maranhão",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T21:17:31+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Três senadoras — Damares Alves (Republicanos-DF), Eliziane Gama (PT-MA) e Roberta Accioly (Republicanos-RR) — estão no Maranhão para acompanhar a investigação sobre crianças desaparecidas no povoado de São Sebastião dos Pretos, comunidade quilombola na zona rural da cidade de Bacabal. As parlamentares, que chegaram ao estado nesta sexta (13), fazem parte de uma diligência da Comissão de Direitos Humanos do Senado (CDH). O desaparecimento dos irmãos Ágata Isabele e Allan Michel, que aconteceu no início de janeiro, ainda não foi solucionado. Em entrevista à TV Senado, Damares Alves, que é a presidente da CDH, explicou que a ideia da diligência partiu da colega Eliziane Gama, que acompanha o caso desde o início. Damares acrescentou que a polícia e o corpo de bombeiros do Maranhão fizeram “tudo o que estava ao alcance deles”. — Nós acompanham",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senadoras-acompanham-investigacao-sobre-criancas-desaparecidas-no-maranhao",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senadoras acompanham investigação de crianças desaparecidas no Maranhão. Três senadoras — Damares Alves (Republicanos-DF), Eliziane Gama (PT-MA) e Roberta Accioly (Republicanos-RR) — estão no Maranhão para acompanhar a investigação sobre crianças desaparecidas no povoado de São Sebastião dos Pretos, comunidade quilombola na zona rural da cidade de Bacabal. As parlamentares, que chegaram ao estado nesta sexta (13), fazem parte de uma diligência da Comissão de Direitos Humanos do Senado (CDH). O desaparecimento dos irmãos Ágata Isabele e Allan Michel, que aconteceu no início de janeiro, ainda não foi solucionado. Em entrevista à TV Senado, Damares Alves, que é a presidente da CDH, explicou que a ideia da diligência partiu da colega Eliziane Gama, que acompanha o caso desde o início. Damares acrescentou que a polícia e o corpo de bombeiros do Maranhão fizeram “tudo o que estava ao alcance deles”. — Nós acompanham",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b79baf84e4fc744b",
-      "automated": true,
-      "title": "Senado tem o maior percentual já registrado de candidatos negros eleitos",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T20:29:52+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Dos 54 candidatos e candidatas eleitos para o Senado em 2026, 16 se declararam negros (pretos ou pardos). O número equivale a 29,6% do total de eleitos para a Casa — e, de acordo com o Tribunal Superior Eleitoral (TSE), é o maior percentual desde 2014, quando o preenchimento dessas informações passou a ser exigido pela Justiça Eleitoral para o registro das candidaturas. Nas três eleições gerais anteriores, os senadores pretos e pardos eleitos representaram 18,5% (2014); 26% (2018); e 22% (2022). Como a renovação do Senado se alterna entre um terço em uma eleição (27 vagas) e dois terços na seguinte (54 vagas), a última eleição com renovação de 54 vagas aconteceu em 2018, quando 14 pessoas negras eleitas, duas a menos que a de 2026. Apesar do crescimento no percentual, os números indicam que a representatividade poderia ser maior, já que o",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-tem-o-maior-percentual-ja-registrado-de-candidatos-negros-eleitos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senado tem o maior percentual já registrado de candidatos negros eleitos. Dos 54 candidatos e candidatas eleitos para o Senado em 2026, 16 se declararam negros (pretos ou pardos). O número equivale a 29,6% do total de eleitos para a Casa — e, de acordo com o Tribunal Superior Eleitoral (TSE), é o maior percentual desde 2014, quando o preenchimento dessas informações passou a ser exigido pela Justiça Eleitoral para o registro das candidaturas. Nas três eleições gerais anteriores, os senadores pretos e pardos eleitos representaram 18,5% (2014); 26% (2018); e 22% (2022). Como a renovação do Senado se alterna entre um terço em uma eleição (27 vagas) e dois terços na seguinte (54 vagas), a última eleição com renovação de 54 vagas aconteceu em 2018, quando 14 pessoas negras eleitas, duas a menos que a de 2026. Apesar do crescimento no percentual, os números indicam que a representatividade poderia ser maior, já que o",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-3e64e8472ee7b254",
-      "automated": true,
-      "title": "Senado celebra Dia da Consciência Negra em sessão especial na segunda-feira",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T19:40:43+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Dia Nacional de Zumbi e da Consciência Negra, comemorado em 20 de novembro, será lembrado na sessão especial que o Senado promove na próxima segunda-feira (16), a partir das 10h. A homenagem foi solicitada pelo senador Paulo Paim (PT-RS) por meio de um requerimento: o RQS 48/2026. Durante a solenidade, que será realizada no Plenário do Senado, ocorrerá também a abertura da programação do Congresso Nacional para a campanha 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres. Zumbi A data em que é celebrado o Dia Nacional de Zumbi e da Consciência Negra — 20 de novembro — faz referência à data da morte de Zumbi dos Palmares, em 1695. Líder do Quilombo dos Palmares, ele se tornou símbolo da resistência à escravidão. A escolha dessa data também representa uma crítica à centralidade do dia 13 de maio, quando se comemora",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-celebra-dia-da-consciencia-negra-em-sessao-especial-na-segunda-feira",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senado celebra Dia da Consciência Negra em sessão especial na segunda-feira. O Dia Nacional de Zumbi e da Consciência Negra, comemorado em 20 de novembro, será lembrado na sessão especial que o Senado promove na próxima segunda-feira (16), a partir das 10h. A homenagem foi solicitada pelo senador Paulo Paim (PT-RS) por meio de um requerimento: o RQS 48/2026. Durante a solenidade, que será realizada no Plenário do Senado, ocorrerá também a abertura da programação do Congresso Nacional para a campanha 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres. Zumbi A data em que é celebrado o Dia Nacional de Zumbi e da Consciência Negra — 20 de novembro — faz referência à data da morte de Zumbi dos Palmares, em 1695. Líder do Quilombo dos Palmares, ele se tornou símbolo da resistência à escravidão. A escolha dessa data também representa uma crítica à centralidade do dia 13 de maio, quando se comemora",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b93f982d29082833",
-      "automated": true,
-      "title": "CAE: ministro da Fazenda debate alíquota da CBS na terça-feira",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T19:02:25+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Reforma Tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O ministro da Fazenda, Dario Durigan, participa na terça-feira (17) de audiência pública na Comissão de Assuntos Econômicos do Senado (CAE). O objetivo é discutir o cálculo da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027. O debate também contará com a participação do presidente do Tribunal de Contas da União (TCU), Vital do Rêgo Filho, e do secretário especial da Receita Federal, Robinson Barreirinhas. O início da reunião está previsto para as 10h. A audiência foi solicitada pelo senador Izalci Lucas (PL-DF) por meio de um requerimento: o REQ 107/2026 - CAE. Na última terça-feira (10), o TCU entregou ao Senado um acórdão no qual recomenda uma alíquota de referência de 11,3% para a CBS. Na ocasião, Vital do Rêgo Filho destacou que esse número foi decidido em parceria com a Receita Federal, após oito m",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/13/cae-ministro-da-fazenda-debate-aliquota-da-cbs-na-terca-feira",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: CAE: ministro da Fazenda debate alíquota da CBS na terça-feira. O ministro da Fazenda, Dario Durigan, participa na terça-feira (17) de audiência pública na Comissão de Assuntos Econômicos do Senado (CAE). O objetivo é discutir o cálculo da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027. O debate também contará com a participação do presidente do Tribunal de Contas da União (TCU), Vital do Rêgo Filho, e do secretário especial da Receita Federal, Robinson Barreirinhas. O início da reunião está previsto para as 10h. A audiência foi solicitada pelo senador Izalci Lucas (PL-DF) por meio de um requerimento: o REQ 107/2026 - CAE. Na última terça-feira (10), o TCU entregou ao Senado um acórdão no qual recomenda uma alíquota de referência de 11,3% para a CBS. Na ocasião, Vital do Rêgo Filho destacou que esse número foi decidido em parceria com a Receita Federal, após oito m",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-3b15f42bc927fc88",
-      "automated": true,
-      "title": "Áudio: Prazo de uso de verba para internet nas escolas está em pauta",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T16:46:58+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado pode votar o projeto que amplia o prazo de aplicação e de eventual restituição dos recursos repassados pela União aos estados e ao Distrito Federal para garantir acesso à internet a estabelecimentos de ensino, alunos e professores da rede pública (PL 5.756/2026). Pelo projeto, da senadora Professora Dorinha Seabra (União-TO), o prazo final vai passar de 31 de dezembro de 2026 para 31 de dezembro de 2028. A pedido do senador Flávio Arns (PSB-PR) a matèria foi incluída pelo presidente do Senado, Davi Alcolumbre, na pauta do Plenário.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/prazo-de-uso-de-verba-para-internet-nas-escolas-esta-em-pauta",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Prazo de uso de verba para internet nas escolas está em pauta. O Senado pode votar o projeto que amplia o prazo de aplicação e de eventual restituição dos recursos repassados pela União aos estados e ao Distrito Federal para garantir acesso à internet a estabelecimentos de ensino, alunos e professores da rede pública (PL 5.756/2026). Pelo projeto, da senadora Professora Dorinha Seabra (União-TO), o prazo final vai passar de 31 de dezembro de 2026 para 31 de dezembro de 2028. A pedido do senador Flávio Arns (PSB-PR) a matèria foi incluída pelo presidente do Senado, Davi Alcolumbre, na pauta do Plenário.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-97821b634609183c",
-      "automated": true,
-      "title": "Áudio: Orientação vocacional para jovens em medidas socioeducativas vai a Plenário",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-16",
-      "addedAt": "2026-11-13T16:40:12+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Constituição e Justiça (CCJ) aprovou projeto de lei que inclui a orientação vocacional obrigatória nos programas de escolarização e profissionalização de adolescentes que cumprem medidas socioeducativas (PL 2.790/2024). A proposta seguiu com pedido de urgência para votação no Plenário do Senado.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/orientacao-vocacional-para-jovens-em-medidas-socioeducativas-vai-a-plenario",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Orientação vocacional para jovens em medidas socioeducativas vai a Plenário. A Comissão de Constituição e Justiça (CCJ) aprovou projeto de lei que inclui a orientação vocacional obrigatória nos programas de escolarização e profissionalização de adolescentes que cumprem medidas socioeducativas (PL 2.790/2024). A proposta seguiu com pedido de urgência para votação no Plenário do Senado.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-1b158eb3286e1e30",
-      "automated": true,
-      "title": "Ajuste fiscal: adiamento de votação dá mais tempo para reflexão, diz Davi",
-      "date": "2026-11-13",
-      "published": "2026-11-13",
-      "checked": "2026-11-15",
-      "addedAt": "2026-11-13T14:57:48+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Adiar a votação dos pontos pendentes do ajuste fiscal do governo (PLP 299/2026) para terça-feira (17) propiciará mais condições para os senadores avaliarem suas posições. Foi o que afirmou o presidente do Senado, Davi Alcolumbre em coletiva de imprensa nesta quinta-feira (12). A declaração ocorreu após as 21h, ao fim da sessão plenária que aprovou o texto base do projeto, ocasião em que Davi anunciou o adiamento de cinco dias na votação de quatro destaques. — Foi um longo dia de muitas negociações. Transferi [a análise dos] destaques porque nós estávamos também muito cansados. Até terça-feira, todos vão poder refletir para ver se mantêm ou retiram [o apoio aos destaques], para concluirmos essa votação e encaminharmos à Câmara dos Deputados — disse o presidente. O texto principal foi aprovado por 45 votos contra 31. Trata-se de um substitu",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/13/ajuste-fiscal-adiamento-de-votacao-da-mais-tempo-para-reflexao-diz-davi",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-13.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Ajuste fiscal: adiamento de votação dá mais tempo para reflexão, diz Davi. Adiar a votação dos pontos pendentes do ajuste fiscal do governo (PLP 299/2026) para terça-feira (17) propiciará mais condições para os senadores avaliarem suas posições. Foi o que afirmou o presidente do Senado, Davi Alcolumbre em coletiva de imprensa nesta quinta-feira (12). A declaração ocorreu após as 21h, ao fim da sessão plenária que aprovou o texto base do projeto, ocasião em que Davi anunciou o adiamento de cinco dias na votação de quatro destaques. — Foi um longo dia de muitas negociações. Transferi [a análise dos] destaques porque nós estávamos também muito cansados. Até terça-feira, todos vão poder refletir para ver se mantêm ou retiram [o apoio aos destaques], para concluirmos essa votação e encaminharmos à Câmara dos Deputados — disse o presidente. O texto principal foi aprovado por 45 votos contra 31. Trata-se de um substitu",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-13",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
