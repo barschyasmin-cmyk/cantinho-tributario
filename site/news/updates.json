@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-15T08:49:49+00:00",
-  "lastSuccessfulRun": "2026-12-15T08:49:49+00:00",
+  "checkedAt": "2026-12-16T05:07:33+00:00",
+  "lastSuccessfulRun": "2026-12-16T05:07:33+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -20,11 +20,495 @@
     },
     {
       "org": "Agência Senado",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 197, column 48"
+      "ok": true,
+      "items": 11
     }
   ],
   "entries": [
+    {
+      "id": "auto-0d274097b4ebb890",
+      "automated": true,
+      "title": "Áudio: Aprovados benefícios tributários para Copa Feminina de Futebol",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:35:25+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado aprovou nesta terça-feira (15) um projeto de lei que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol, que acontecerá no Brasil em 2027. O projeto (PL 5.742/2026) segue para a sanção da Presidência da República. Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Aprovados benefícios tributários para Copa Feminina de Futebol. O Senado aprovou nesta terça-feira (15) um projeto de lei que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol, que acontecerá no Brasil em 2027. O projeto (PL 5.742/2026) segue para a sanção da Presidência da República. Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e976f1507796f303",
+      "automated": true,
+      "title": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:34:45+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo Castro (MDB-PI). — O senador Marcelo Castro está conversando com nossos colegas senadores para construir o entendimento do texto. Eu sou a favor do relatório do senador Marcelo Castro — disse Davi a jornalistas, após a ordem do dia desta terça-feira (15). A PEC 12/2022 foi aprovada pela Comissão de Constituição e Justiça (CCJ) em maio de 2025. O texto acaba com a reeleição para presidente da República, governador e prefeito e estabelece um mandato de cinco anos para esses cargos, assim como para os parlamentares. A proposta também define eleições unificadas para todos os cargos a pa",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi. O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo Castro (MDB-PI). — O senador Marcelo Castro está conversando com nossos colegas senadores para construir o entendimento do texto. Eu sou a favor do relatório do senador Marcelo Castro — disse Davi a jornalistas, após a ordem do dia desta terça-feira (15). A PEC 12/2022 foi aprovada pela Comissão de Constituição e Justiça (CCJ) em maio de 2025. O texto acaba com a reeleição para presidente da República, governador e prefeito e estabelece um mandato de cinco anos para esses cargos, assim como para os parlamentares. A proposta também define eleições unificadas para todos os cargos a pa",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-d3b773574b5cffc2",
+      "automated": true,
+      "title": "Vídeo: PEC do fim da reeleição pode ser votada ainda nesta semana pelo Plenário",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:31:24+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Pode ser votada ainda nesta semana a proposta de emenda à Constituição que põe fim à reeleição para cargos do Executivo, a PEC 12/2022. Sem acordo, os senadores adiaram a votação que estava marcada para esta terça-feira (15). De acordo com o presidente da Comissão de Constituição e Justiça, senador Otto Alencar (PSD-BA), onde a PEC já havia sido aprovada, o texto já foi debatido, analisado e está pronto para ser votado em Plenário.",
+      "source": "https://www12.senado.leg.br/noticias/videos/2026/12/pec-do-fim-da-reeleicao-pode-ser-votada-ainda-nesta-semana-pelo-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Vídeo: PEC do fim da reeleição pode ser votada ainda nesta semana pelo Plenário. Pode ser votada ainda nesta semana a proposta de emenda à Constituição que põe fim à reeleição para cargos do Executivo, a PEC 12/2022. Sem acordo, os senadores adiaram a votação que estava marcada para esta terça-feira (15). De acordo com o presidente da Comissão de Constituição e Justiça, senador Otto Alencar (PSD-BA), onde a PEC já havia sido aprovada, o texto já foi debatido, analisado e está pronto para ser votado em Plenário.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-200f383fce9fe25a",
+      "automated": true,
+      "title": "Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:27:26+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). Os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O projeto (PRS 80/2026) vai à promulgação. A relatora da matéria foi Teresa Leitão (PT-PE), líder do governo Lula no Senado. A senadora afirmou que o dinheiro vai financiar ações de modernização dos instrumentos de gestão fazendária, que incluem o aperfeiçoamento de sistemas de informação, a integração de bases de dados e a melhoria dos mecanismos de planejamento, controle e acompanhamento das finanças públicas. Ela acrescentou que o programa também contempla iniciativas de desenvolvimento institucional e de aprimoramento da ca",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-autoriza-emprestimo-de-us-278-milhoes-para-o-ministerio-da-fazenda",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda. O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). Os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O projeto (PRS 80/2026) vai à promulgação. A relatora da matéria foi Teresa Leitão (PT-PE), líder do governo Lula no Senado. A senadora afirmou que o dinheiro vai financiar ações de modernização dos instrumentos de gestão fazendária, que incluem o aperfeiçoamento de sistemas de informação, a integração de bases de dados e a melhoria dos mecanismos de planejamento, controle e acompanhamento das finanças públicas. Ela acrescentou que o programa também contempla iniciativas de desenvolvimento institucional e de aprimoramento da ca",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-8cd7606f12dc69e4",
+      "automated": true,
+      "title": "Vídeo: Setor de reciclagem: incentivo fiscal permanente está mais perto de virar lei",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:23:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O incentivo fiscal à indústria da reciclagem deve se tornar permanente. Foi o que decidiram os senadores, nesta terça (15), ao aprovar o PL 1.361/2025. Para entrar em vigor, a medida ainda precisa da sanção presidencial.",
+      "source": "https://www12.senado.leg.br/noticias/videos/2026/12/setor-de-reciclagem-incentivo-fiscal-permanente-esta-mais-perto-de-virar-lei",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Vídeo: Setor de reciclagem: incentivo fiscal permanente está mais perto de virar lei. O incentivo fiscal à indústria da reciclagem deve se tornar permanente. Foi o que decidiram os senadores, nesta terça (15), ao aprovar o PL 1.361/2025. Para entrar em vigor, a medida ainda precisa da sanção presidencial.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-349feb0892cce65d",
+      "automated": true,
+      "title": "Medidas de proteção a investidores em ativos virtuais seguem para sanção",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:15:55+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O dinheiro e os ativos virtuais que os investidores mantêm em empresas do setor ficarão separados do patrimônio dessas empresas e não poderão ser usados para pagar dívidas delas, nem em caso de falência. É o que prevê o projeto aprovado pelo Plenário do Senado nesta terça-feira (15). O PL 4.932/2023 é uma das sugestões da CPI das Pirâmides Financeiras da Câmara dos Deputados, que funcionou entre junho e outubro de 2023. Relatado pelo senador Irajá (PSD-TO), o texto segue para a sanção presidencial. — A proposição visa ao aperfeiçoamento da regulamentação da atuação das prestadoras de serviços de ativos virtuais com o objetivo de proteger o investidor contra fraudes — registrou o senador Jorge Seif (PL-SC), que leu o relatório de Irajá em Plenário. Seif disse que o projeto é um importante avanço na proteção do pequeno poupador e no combate",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Medidas de proteção a investidores em ativos virtuais seguem para sanção. O dinheiro e os ativos virtuais que os investidores mantêm em empresas do setor ficarão separados do patrimônio dessas empresas e não poderão ser usados para pagar dívidas delas, nem em caso de falência. É o que prevê o projeto aprovado pelo Plenário do Senado nesta terça-feira (15). O PL 4.932/2023 é uma das sugestões da CPI das Pirâmides Financeiras da Câmara dos Deputados, que funcionou entre junho e outubro de 2023. Relatado pelo senador Irajá (PSD-TO), o texto segue para a sanção presidencial. — A proposição visa ao aperfeiçoamento da regulamentação da atuação das prestadoras de serviços de ativos virtuais com o objetivo de proteger o investidor contra fraudes — registrou o senador Jorge Seif (PL-SC), que leu o relatório de Irajá em Plenário. Seif disse que o projeto é um importante avanço na proteção do pequeno poupador e no combate",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-1b2b0e460aea7777",
+      "automated": true,
+      "title": "Sessão especial do Senado vai homenagear trajetória de Esperidião Amin",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:14:02+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado fará uma sessão especial em homenagem à atuação parlamentar do senador Esperidião Amin (PP-SC). O requerimento do senador Jorge Seif (PL-SC) foi aprovado pelo Plenário na noite desta terça-feira (15). A data da sessão ainda não foi definida. Para Seif, Amin é respeitado por parlamentares dos diversos campos políticos e ideológicos. — Costumo dizer que Amin só não foi presidente da República. Todo o resto ele ocupou de cargos públicos. É um homem respeitadíssimo em Santa Catarina e no Brasil — declarou. O presidente do Senado, Davi Alcolumbre, elogiou Amin, a quem classificou como \"um grande brasileiro\". — É um grande homem público. Todos nós temos o privilégio de conviver com a capacidade intelectual e o conhecimento do senador Amin — afirmou. Eleito duas vezes para o Senado, em 1990 e 2018, Amin encerra o atual mandato em 31 de ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/sessao-especial-do-senado-vai-homenagear-trajetoria-de-esperidiao-amin",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Sessão especial do Senado vai homenagear trajetória de Esperidião Amin. O Senado fará uma sessão especial em homenagem à atuação parlamentar do senador Esperidião Amin (PP-SC). O requerimento do senador Jorge Seif (PL-SC) foi aprovado pelo Plenário na noite desta terça-feira (15). A data da sessão ainda não foi definida. Para Seif, Amin é respeitado por parlamentares dos diversos campos políticos e ideológicos. — Costumo dizer que Amin só não foi presidente da República. Todo o resto ele ocupou de cargos públicos. É um homem respeitadíssimo em Santa Catarina e no Brasil — declarou. O presidente do Senado, Davi Alcolumbre, elogiou Amin, a quem classificou como \"um grande brasileiro\". — É um grande homem público. Todos nós temos o privilégio de conviver com a capacidade intelectual e o conhecimento do senador Amin — afirmou. Eleito duas vezes para o Senado, em 1990 e 2018, Amin encerra o atual mandato em 31 de ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-0c9dbe0bb70efe6e",
+      "automated": true,
+      "title": "Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:12:27+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário aprovou nesta terça-feira (15) um projeto de lei que estabelece a obrigatoriedade de alerta imediato em casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Chamado Alerta Pri, o aviso deverá ser enviado de forma gratuita pelas empresas de telefonia móvel aos usuários que estiverem nas regiões onde ocorrerem os desaparecimentos. Aprovado em votação simbólica, o PL 3.543/2025 será encaminhado à sanção presidencial. A proposta, apresentada pelo deputado Delegado Francischini (Solidariedade-PR), recebeu parecer favorável do senador Eduardo Girão (Novo-CE). Como funcionará o alerta A proposta altera o Estatuto da Criança e do Adolescente (ECA), o Estatuto da Pessoa Idosa e o Estatuto da Pessoa com Deficiência para incluir a obrigatoriedade da emissão de alertas sobre desaparecimentos. O texto também",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Brasil terá alerta por celular para casos de desaparecidos, aprova Senado. O Plenário aprovou nesta terça-feira (15) um projeto de lei que estabelece a obrigatoriedade de alerta imediato em casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Chamado Alerta Pri, o aviso deverá ser enviado de forma gratuita pelas empresas de telefonia móvel aos usuários que estiverem nas regiões onde ocorrerem os desaparecimentos. Aprovado em votação simbólica, o PL 3.543/2025 será encaminhado à sanção presidencial. A proposta, apresentada pelo deputado Delegado Francischini (Solidariedade-PR), recebeu parecer favorável do senador Eduardo Girão (Novo-CE). Como funcionará o alerta A proposta altera o Estatuto da Criança e do Adolescente (ECA), o Estatuto da Pessoa Idosa e o Estatuto da Pessoa com Deficiência para incluir a obrigatoriedade da emissão de alertas sobre desaparecimentos. O texto também",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-d9743d56a7f940c9",
+      "automated": true,
+      "title": "Senado cria observatório para acompanhar PIB, IDH e metas do Plano Plurianual",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T02:05:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado terá um observatório para acompanhar, de forma permanente, indicadores como o PIB, o Índice de Desenvolvimento Humano (IDH) e as metas do Plano Plurianual (PPA), com dados do país e de cada estado e região. A criação do Observatório do Desenvolvimento Nacional foi aprovada pelo Plenário nesta terça-feira (15), em regime de urgência. O Projeto de Resolução (PRS) 56/2026 segue para promulgação. O projeto é da senadora Leany Lemos (PSB-DF). O relatório do senador Camilo Santana (PT-CE) foi lido em Plenário pelo senador Randolfe Rodrigues (PT-AP). — A gente vai poder fazer avaliação de políticas públicas em um tempo mais rápido e com mais eficiência. Esse observatório chega em um bom momento — afirmou a senadora Damares Alves (Republicanos-DF). Damares destacou a contribuição de outros órgãos do Senado, como o Observatório da Mulher ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-cria-observatorio-para-acompanhar-pib-idh-e-metas-do-plano-plurianual",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Senado cria observatório para acompanhar PIB, IDH e metas do Plano Plurianual. O Senado terá um observatório para acompanhar, de forma permanente, indicadores como o PIB, o Índice de Desenvolvimento Humano (IDH) e as metas do Plano Plurianual (PPA), com dados do país e de cada estado e região. A criação do Observatório do Desenvolvimento Nacional foi aprovada pelo Plenário nesta terça-feira (15), em regime de urgência. O Projeto de Resolução (PRS) 56/2026 segue para promulgação. O projeto é da senadora Leany Lemos (PSB-DF). O relatório do senador Camilo Santana (PT-CE) foi lido em Plenário pelo senador Randolfe Rodrigues (PT-AP). — A gente vai poder fazer avaliação de políticas públicas em um tempo mais rápido e com mais eficiência. Esse observatório chega em um bom momento — afirmou a senadora Damares Alves (Republicanos-DF). Damares destacou a contribuição de outros órgãos do Senado, como o Observatório da Mulher ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-22ff27250e852b9a",
+      "automated": true,
+      "title": "Aprovado projeto que ratifica competências da Advocacia do Senado",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T01:57:32+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado aprovou nesta terça-feira (15) um projeto de resolução que ratifica atos administrativos editados pela Comissão Diretora e pela Presidência da Casa entre 2024 e 2026. A proposta também consolida as atribuições da Advocacia do Senado Federal, órgão responsável pela consultoria jurídica e pela representação institucional da instituição. O Projeto de Resolução do Senado (PRS) 79/2026 é de autoria da Comissão Diretora. O texto ratifica 19 atos administrativos que já estão em vigor e que tratam da organização e do funcionamento do Senado. Entre os atos ratificados, estão mudanças na estrutura administrativa, nas atribuições de unidades da Casa, na gestão de pessoal e no funcionamento do Sistema Integrado de Saúde (SIS). Também estão incluídas medidas relacionadas à avaliação de desempenho dos servidores, à criação de cargos e à organi",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovado-projeto-que-ratifica-competencias-da-advocacia-do-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Aprovado projeto que ratifica competências da Advocacia do Senado. O Senado aprovou nesta terça-feira (15) um projeto de resolução que ratifica atos administrativos editados pela Comissão Diretora e pela Presidência da Casa entre 2024 e 2026. A proposta também consolida as atribuições da Advocacia do Senado Federal, órgão responsável pela consultoria jurídica e pela representação institucional da instituição. O Projeto de Resolução do Senado (PRS) 79/2026 é de autoria da Comissão Diretora. O texto ratifica 19 atos administrativos que já estão em vigor e que tratam da organização e do funcionamento do Senado. Entre os atos ratificados, estão mudanças na estrutura administrativa, nas atribuições de unidades da Casa, na gestão de pessoal e no funcionamento do Sistema Integrado de Saúde (SIS). Também estão incluídas medidas relacionadas à avaliação de desempenho dos servidores, à criação de cargos e à organi",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-644e9944c62d055b",
+      "automated": true,
+      "title": "DataSenado terá três pesquisas de opinião periódicas",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T01:56:24+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que determina a realização periódica de três pesquisas pelo Instituto DataSenado. Os estudos irão abordar a violência contras mulheres; o panorama político nacional; e a insegurança alimentar e a miséria. O projeto (PRS 67/2024) foi apresentado pela senadora Jussara Lima (PSD-PI). Outros 31 senadores também subscreveram o texto. A matéria, que recebeu parecer favorável da senadora Daniella Ribeiro (PP-PB), vai à promulgação. As pesquisas A proposta estabelece que serão obrigatórias três pesquisas específicas, com periodicidade determinada. Uma delas é a Investigação sobre a Violência Doméstica e Familiar contra a Mulher, que deverá ser realizada a cada dois anos em todas as unidades da Federação. O objetivo é subsidiar as ações do Observatório da Mulher contra a V",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/15/datasenado-tera-tres-pesquisas-de-opiniao-periodicas",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: DataSenado terá três pesquisas de opinião periódicas. O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que determina a realização periódica de três pesquisas pelo Instituto DataSenado. Os estudos irão abordar a violência contras mulheres; o panorama político nacional; e a insegurança alimentar e a miséria. O projeto (PRS 67/2024) foi apresentado pela senadora Jussara Lima (PSD-PI). Outros 31 senadores também subscreveram o texto. A matéria, que recebeu parecer favorável da senadora Daniella Ribeiro (PP-PB), vai à promulgação. As pesquisas A proposta estabelece que serão obrigatórias três pesquisas específicas, com periodicidade determinada. Uma delas é a Investigação sobre a Violência Doméstica e Familiar contra a Mulher, que deverá ser realizada a cada dois anos em todas as unidades da Federação. O objetivo é subsidiar as ações do Observatório da Mulher contra a V",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-c542258ec061e080",
       "automated": true,
@@ -4255,7 +4739,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4299,7 +4783,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4343,7 +4827,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4695,7 +5179,7 @@
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-27T07:45:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4739,7 +5223,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-27T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -4783,7 +5267,7 @@
       "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-27T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5619,7 +6103,7 @@
       "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-26T20:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5663,7 +6147,7 @@
       "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-26T19:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5707,7 +6191,7 @@
       "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-26T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5751,7 +6235,7 @@
       "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-26T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6279,7 +6763,7 @@
       "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-25T18:59:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6323,7 +6807,7 @@
       "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-25T08:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6367,7 +6851,7 @@
       "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-25T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6411,7 +6895,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-25T07:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7159,7 +7643,7 @@
       "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-24T12:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7203,7 +7687,7 @@
       "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-24T09:21:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7247,7 +7731,7 @@
       "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-24T09:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7291,7 +7775,7 @@
       "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-24T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7335,7 +7819,7 @@
       "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-24T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7775,7 +8259,7 @@
       "title": "STJ participa da 25ª Conferência Nacional da Advocacia Brasileira, na Bahia",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-23T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7819,7 +8303,7 @@
       "title": "STJ promove II Jornada pela Equidade Racial nos dias 26 e 27",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-23T15:41:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8347,7 +8831,7 @@
       "title": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-22T08:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8391,7 +8875,7 @@
       "title": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-22T06:55:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8435,7 +8919,7 @@
       "title": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-19T17:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8479,7 +8963,7 @@
       "title": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-19T12:31:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8523,7 +9007,7 @@
       "title": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-19T12:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8567,7 +9051,7 @@
       "title": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-19T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8611,7 +9095,7 @@
       "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-19T07:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9315,7 +9799,7 @@
       "title": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T18:32:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9359,7 +9843,7 @@
       "title": "Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T09:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9403,7 +9887,7 @@
       "title": "Entender Direito aborda evolução da jurisprudência do STJ sobre agravo de instrumento",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T08:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9447,7 +9931,7 @@
       "title": "STJ avança na aplicação do Protocolo para Julgamento com Perspectiva de Gênero",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T08:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9491,7 +9975,7 @@
       "title": "Nesta quarta-feira (18), STJ sedia lançamento de livro em homenagem ao ministro Benedito Gonçalves",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9535,7 +10019,7 @@
       "title": "Presidente do STJ e do CJF lamenta morte e destaca legado de Paulo Gallotti",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T07:49:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9579,7 +10063,7 @@
       "title": "STJ promove, nesta quinta-feira (19), audiência pública sobre prescrição em ações envolvendo pessoas com deficiência",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9623,7 +10107,7 @@
       "title": "Relevância: STJ não é competente para julgar controvérsia sobre comprovação de escolaridade em concurso da PMRN",
       "date": "2026-11-18",
       "published": "2026-11-18",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-18T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10283,7 +10767,7 @@
       "title": "Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-17T19:08:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10327,7 +10811,7 @@
       "title": "STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-17T08:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10371,7 +10855,7 @@
       "title": "Poupança usada como conta-corrente não afasta impenhorabilidade, define Corte Especial em repetitivo",
       "date": "2026-11-17",
       "published": "2026-11-17",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "addedAt": "2026-11-17T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10525,490 +11009,6 @@
       "watch": "Conferir íntegra, vigência e próximos eventos.",
       "sections": {
         "aconteceu": "Agência Senado publicou: Marcelo Castro defende fim da reeleição para cargos executivos. O senador Marcelo Castro (MDB-PI), em pronunciamento no Plenário nesta terça-feira (17), defendeu a aprovação da proposta de emenda à Constituição que acaba com a reeleição para presidente da República, governadores e prefeitos (PEC 12/2022). Relator da matéria, o parlamentar lembrou que o texto foi aprovado por unanimidade na Comissão de Constituição e Justiça (CCJ). A proposta também estabelece mandatos de cinco anos para os cargos eletivos e prevê a unificação das eleições a partir de 2034. — O instituto da reeleição foi um grande malefício ao país, do ponto de vista da administração pública, do ponto de vista da nossa democracia e do ponto de vista do fortalecimento das nossas instituições democráticas. Acho que já é passada a hora de a gente corrigir esse equívoco — declarou. Marcelo Castro lembrou que ainda há divergências entre os ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-9348fba2fc80c649",
-      "automated": true,
-      "title": "Áudio: Criação do Dia Nacional de Valorização do Sesc e do Senac ganha apoio em debate",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T22:25:44+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Em audiência pública da Comissão de Educação e Cultura (CE) nesta terça-feira (17), senadores e convidados falaram sobre a contribuição do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac) para a educação, a cultura e a qualificação profissional. O objetivo do debate foi avaliar um projeto de lei que cria o Dia Nacional de Valorização e Reconhecimento do Sesc e do Senac, a ser celebrado em 16 de maio (PL 1.799/2025).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/criacao-do-dia-nacional-de-valorizacao-do-sesc-e-do-senac-ganha-apoio-em-debate",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Criação do Dia Nacional de Valorização do Sesc e do Senac ganha apoio em debate. Em audiência pública da Comissão de Educação e Cultura (CE) nesta terça-feira (17), senadores e convidados falaram sobre a contribuição do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac) para a educação, a cultura e a qualificação profissional. O objetivo do debate foi avaliar um projeto de lei que cria o Dia Nacional de Valorização e Reconhecimento do Sesc e do Senac, a ser celebrado em 16 de maio (PL 1.799/2025).",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-38996424b1fbe127",
-      "automated": true,
-      "title": "Esperidião Amin homenageia sobrevivente de Hiroshima e Nagasaki",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T22:04:19+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Esperidião Amin (PP-SC), em pronunciamento no Plenário nesta terça-feira (17), homenageou Wataru Ogawa, sobrevivente dos bombardeios de Hiroshima e Nagasaki que morreu nesta terça, aos 97 anos, em Frei Rogério (SC). O parlamentar ressaltou a trajetória do imigrante japonês, que se estabeleceu em Santa Catarina após a 2ª Guerra Mundial, constituiu família e viveu no estado até sua morte. A história de Ogawa foi marcada pela resistência e defesa da paz, disse o senador: — Um exemplo de resistência e de sobrevivência, e quero fazer este registro porque essa pessoa foi acolhida no meu estado junto com aquela comunidade muito querida de Frei Rogério, que cultua a paz — afirmou, referindo-se à cidade considerada polo da cultura de paz no Brasil e que abriga um monumento em homenagem às vítimas e sobreviventes das explosões. Esperidião",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/esperidiao-amin-homenageia-sobrevivente-de-hiroshima-e-nagasaki",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Esperidião Amin homenageia sobrevivente de Hiroshima e Nagasaki. O senador Esperidião Amin (PP-SC), em pronunciamento no Plenário nesta terça-feira (17), homenageou Wataru Ogawa, sobrevivente dos bombardeios de Hiroshima e Nagasaki que morreu nesta terça, aos 97 anos, em Frei Rogério (SC). O parlamentar ressaltou a trajetória do imigrante japonês, que se estabeleceu em Santa Catarina após a 2ª Guerra Mundial, constituiu família e viveu no estado até sua morte. A história de Ogawa foi marcada pela resistência e defesa da paz, disse o senador: — Um exemplo de resistência e de sobrevivência, e quero fazer este registro porque essa pessoa foi acolhida no meu estado junto com aquela comunidade muito querida de Frei Rogério, que cultua a paz — afirmou, referindo-se à cidade considerada polo da cultura de paz no Brasil e que abriga um monumento em homenagem às vítimas e sobreviventes das explosões. Esperidião",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-0b27c1e16dd064e8",
-      "automated": true,
-      "title": "Medida que amplia crédito a exportações segue para sanção",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T21:43:20+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado aprovou nesta terça-feira (17) projeto derivado da medida provisória (MP) que ampliou em até R$ 13,5 bilhões os recursos do Plano Brasil Soberano destinados a empresas exportadoras prejudicadas pelo “tarifaço” dos Estados Unidos e pelos conflitos no Oriente Médio. A MP 1.379/2026 foi aprovada na forma de projeto de lei de conversão (PLV 15/2026) apresentado pela relatora, senadora Leany Lemos (PSB-DF), que alterou pontos do texto original do Executivo. A medida, que segue para sanção presidencial, aumentou os recursos disponíveis para financiamentos, ao somar R$ 13,5 bilhões aos R$ 15 bilhões originalmente autorizados. A proposta também permite combinar essa verba com recursos próprios do BNDES, ampliando a capacidade de financiamento, além de estabelecer uma governança interministerial para sua aplicação. A MP precis",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/medida-que-amplia-credito-a-exportacoes-segue-para-sancao",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Medida que amplia crédito a exportações segue para sanção. O Plenário do Senado aprovou nesta terça-feira (17) projeto derivado da medida provisória (MP) que ampliou em até R$ 13,5 bilhões os recursos do Plano Brasil Soberano destinados a empresas exportadoras prejudicadas pelo “tarifaço” dos Estados Unidos e pelos conflitos no Oriente Médio. A MP 1.379/2026 foi aprovada na forma de projeto de lei de conversão (PLV 15/2026) apresentado pela relatora, senadora Leany Lemos (PSB-DF), que alterou pontos do texto original do Executivo. A medida, que segue para sanção presidencial, aumentou os recursos disponíveis para financiamentos, ao somar R$ 13,5 bilhões aos R$ 15 bilhões originalmente autorizados. A proposta também permite combinar essa verba com recursos próprios do BNDES, ampliando a capacidade de financiamento, além de estabelecer uma governança interministerial para sua aplicação. A MP precis",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b7428683cabbd5b1",
-      "automated": true,
-      "title": "Áudio: CDH debate políticas de atenção a bebês prematuros no SUS",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T21:29:50+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Direitos Humanos e Legislação Participativa (CDH) promoveu audiência pública em apoio à campanha Novembro Roxo, de conscientização sobre a prematuridade. O debate abordou os avanços e desafios das políticas de atenção a mães e bebês no Sistema Único de Saúde (SUS). A senadora Damares Alves (Republicanos-DF) destacou a importância do cuidado neonatal e do suporte às famílias. Segundo dados do Ministério da Saúde, cerca de 185 mil bebês nasceram prematuros no Brasil em 2025.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cdh-debate-politicas-de-atencao-a-bebes-prematuros-no-sus",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CDH debate políticas de atenção a bebês prematuros no SUS. A Comissão de Direitos Humanos e Legislação Participativa (CDH) promoveu audiência pública em apoio à campanha Novembro Roxo, de conscientização sobre a prematuridade. O debate abordou os avanços e desafios das políticas de atenção a mães e bebês no Sistema Único de Saúde (SUS). A senadora Damares Alves (Republicanos-DF) destacou a importância do cuidado neonatal e do suporte às famílias. Segundo dados do Ministério da Saúde, cerca de 185 mil bebês nasceram prematuros no Brasil em 2025.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ece4de142c7b5345",
-      "automated": true,
-      "title": "Cid Gomes promete relatório do novo Desenrola para início de dezembro",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T21:21:48+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A comissão mista responsável por analisar a Medida Provisória (MP) 1.393/2026, que cria o Desenrola Brasil 3.0, foi instalada nesta terça-feira (17). O deputado Jonas Donizette (PSB-SP) foi eleito presidente do colegiado. Ele designou o senador Cid Gomes (PSB-CE) como relator. Durante a reunião, foi definida uma agenda para que a MP seja votada pelos plenários da Câmara dos Deputados e do Senado ainda neste ano. A antecipação busca concluir a tramitação antes do encerramento dos mandatos de alguns integrantes da comissão. Para isso, o relator se comprometeu a apresentar o parecer já no início de dezembro. A MP institui um programa emergencial para pessoas físicas inadimplentes. A iniciativa autoriza a União a comprar débitos de bancos, prestadores de serviços e estabelecimentos comerciais, com limite de R$ 15 bilhões, condicionado à dispo",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/cid-gomes-promete-relatorio-do-novo-desenrola-para-inicio-de-dezembro",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Cid Gomes promete relatório do novo Desenrola para início de dezembro. A comissão mista responsável por analisar a Medida Provisória (MP) 1.393/2026, que cria o Desenrola Brasil 3.0, foi instalada nesta terça-feira (17). O deputado Jonas Donizette (PSB-SP) foi eleito presidente do colegiado. Ele designou o senador Cid Gomes (PSB-CE) como relator. Durante a reunião, foi definida uma agenda para que a MP seja votada pelos plenários da Câmara dos Deputados e do Senado ainda neste ano. A antecipação busca concluir a tramitação antes do encerramento dos mandatos de alguns integrantes da comissão. Para isso, o relator se comprometeu a apresentar o parecer já no início de dezembro. A MP institui um programa emergencial para pessoas físicas inadimplentes. A iniciativa autoriza a União a comprar débitos de bancos, prestadores de serviços e estabelecimentos comerciais, com limite de R$ 15 bilhões, condicionado à dispo",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-3dd319b3a46cd241",
-      "automated": true,
-      "title": "Áudio: Instalada Comissão Mista da medida provisória que criou o Desenrola 3.0",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T21:06:11+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Foi instalada nesta terça-feira (17) a Comissão Mista da Medida Provisória que criou o Programa Desenrola 3.0 (MPV 1.393/2026), para facilitar a quitação de dívidas de pessoas físicas com bancos, órgãos públicos, comércios e prestadores de serviços em geral. Serão destinados R$ 15 bilhões para que a União compre dívidas com pelo menos 90% de desconto e as renegocie, repassando o desconto recebido. O deputado Jonas Donizette (PSB-SP) foi eleito presidente da comissão, e o senador Cid Gomes (PSB-CE) foi designado relator.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/instalada-comissao-mista-da-medida-provisoria-que-criou-o-desenrola-3.0",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Instalada Comissão Mista da medida provisória que criou o Desenrola 3.0. Foi instalada nesta terça-feira (17) a Comissão Mista da Medida Provisória que criou o Programa Desenrola 3.0 (MPV 1.393/2026), para facilitar a quitação de dívidas de pessoas físicas com bancos, órgãos públicos, comércios e prestadores de serviços em geral. Serão destinados R$ 15 bilhões para que a União compre dívidas com pelo menos 90% de desconto e as renegocie, repassando o desconto recebido. O deputado Jonas Donizette (PSB-SP) foi eleito presidente da comissão, e o senador Cid Gomes (PSB-CE) foi designado relator.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-793863807ed87718",
-      "automated": true,
-      "title": "Agosto será mês de combate à desigualdade e à pobreza, aprova Plenário",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T20:58:14+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Agosto poderá se tornar o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza. A medida está prevista em projeto de lei aprovado pelo Senado nesta terça-feira (17). O PL 4.035/2023 segue para sanção presidencial. O texto estabelece que, durante o mês de agosto, o Congresso Nacional deverá examinar políticas públicas do governo federal destinadas à redução das desigualdades e ao enfrentamento da pobreza. A análise vai permitir ao Legislativo fiscalizar a implementação, a consolidação e a expansão dessas políticas em caráter nacional. O projeto foi apresentado pelo deputado licenciado Guilherme Boulos (PSOL-SP), que atualmente ocupa o cargo de ministro da Secretaria-Geral da Presidência da República. O relator na Comissão de Assuntos Sociais (CAS) do Senado foi o senador Paulo Paim (PT-RS), que recomendou a aprovação ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/agosto-sera-mes-de-combate-a-desigualdade-e-a-pobreza-aprova-plenario",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Agosto será mês de combate à desigualdade e à pobreza, aprova Plenário. Agosto poderá se tornar o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza. A medida está prevista em projeto de lei aprovado pelo Senado nesta terça-feira (17). O PL 4.035/2023 segue para sanção presidencial. O texto estabelece que, durante o mês de agosto, o Congresso Nacional deverá examinar políticas públicas do governo federal destinadas à redução das desigualdades e ao enfrentamento da pobreza. A análise vai permitir ao Legislativo fiscalizar a implementação, a consolidação e a expansão dessas políticas em caráter nacional. O projeto foi apresentado pelo deputado licenciado Guilherme Boulos (PSOL-SP), que atualmente ocupa o cargo de ministro da Secretaria-Geral da Presidência da República. O relator na Comissão de Assuntos Sociais (CAS) do Senado foi o senador Paulo Paim (PT-RS), que recomendou a aprovação ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-f0af77f3057795fe",
-      "automated": true,
-      "title": "Debate na CE sugere valorização contínua do Sesc e do Senac",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T20:58:42+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Educação e Cultura (CE) promoveu nesta terça-feira (17) uma audiência pública para subsidiar a análise do projeto de lei que cria o Dia Nacional de Valorização e Reconhecimento do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac). De autoria do senador Alan Rick (Republicanos-AC), o PL 1.799/2025 fixa o dia 16 de maio para celebração anual da homenagem às instituições, que completaram 80 anos em 2026. Ainda não há data para votação do projeto na comissão. A audiência, requerida pela relatora da proposta, senadora Professora Dorinha Seabra (União-TO), foi presidida pelo senador Wellington Fagundes (PL-MT), para quem valorizar o Senac e o Senac é reconhecer o valor da educação, do trabalho e das pessoas. O parlamentar disse ainda que o reconhecimento não pode ficar só no calendário, mas ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/debate-na-ce-sugere-valorizacao-continua-do-sesc-e-do-senac",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Debate na CE sugere valorização contínua do Sesc e do Senac. A Comissão de Educação e Cultura (CE) promoveu nesta terça-feira (17) uma audiência pública para subsidiar a análise do projeto de lei que cria o Dia Nacional de Valorização e Reconhecimento do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac). De autoria do senador Alan Rick (Republicanos-AC), o PL 1.799/2025 fixa o dia 16 de maio para celebração anual da homenagem às instituições, que completaram 80 anos em 2026. Ainda não há data para votação do projeto na comissão. A audiência, requerida pela relatora da proposta, senadora Professora Dorinha Seabra (União-TO), foi presidida pelo senador Wellington Fagundes (PL-MT), para quem valorizar o Senac e o Senac é reconhecer o valor da educação, do trabalho e das pessoas. O parlamentar disse ainda que o reconhecimento não pode ficar só no calendário, mas ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b4f7cb08ed458125",
-      "automated": true,
-      "title": "Áudio: Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio vai à Câmara",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-17",
-      "addedAt": "2026-11-17T12:00:35+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Assuntos Sociais (CAS) aprovou na semana passada o projeto que cria o Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio, a ser lembrado anualmente em 4 de novembro (PL 5.772/2025). A síndrome, causada pela perda significativa de tecido intranasal em decorrência de cirurgias, é uma condição rara e crônica em que o paciente sente intensa falta de ar e sufocamento, mesmo com o interior do nariz anatomicamente livre e amplo. Da senadora Mara Gabrilli (PSD-SP), o projeto teve relatório favorável da senadora Jussara Lima (PSD-PI). Se não houver pedido para votação em Plenário, o projeto seguirá para a análise da Câmara dos Deputados.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/dia-nacional-de-conscientizacao-sobre-a-sindrome-do-nariz-vazio-vai-a-camara",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio vai à Câmara. A Comissão de Assuntos Sociais (CAS) aprovou na semana passada o projeto que cria o Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio, a ser lembrado anualmente em 4 de novembro (PL 5.772/2025). A síndrome, causada pela perda significativa de tecido intranasal em decorrência de cirurgias, é uma condição rara e crônica em que o paciente sente intensa falta de ar e sufocamento, mesmo com o interior do nariz anatomicamente livre e amplo. Da senadora Mara Gabrilli (PSD-SP), o projeto teve relatório favorável da senadora Jussara Lima (PSD-PI). Se não houver pedido para votação em Plenário, o projeto seguirá para a análise da Câmara dos Deputados.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ed012c21d2da8bea",
-      "automated": true,
-      "title": "Áudio: Cobrança pelo uso de tecnologias na soja será tema de debate no Senado",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-17",
-      "addedAt": "2026-11-17T11:52:51+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Agricultura e Reforma Agrária (CRA) aprovou pedido de realização de audiência pública para debater a cobrança de royalties sobre as tecnologias usadas na cultura da soja (REQ 19/2026). Os royalties, no agronegócio, são pagamentos que os produtores fazem às pessoas ou empresas que desenvolvem biotecnologias e que detêm direito de propriedade intelectual sobre elas. A audiência ainda não tem data marcada.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cobranca-pelo-uso-de-tecnologias-na-soja-sera-tema-de-debate-no-senado",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Cobrança pelo uso de tecnologias na soja será tema de debate no Senado. A Comissão de Agricultura e Reforma Agrária (CRA) aprovou pedido de realização de audiência pública para debater a cobrança de royalties sobre as tecnologias usadas na cultura da soja (REQ 19/2026). Os royalties, no agronegócio, são pagamentos que os produtores fazem às pessoas ou empresas que desenvolvem biotecnologias e que detêm direito de propriedade intelectual sobre elas. A audiência ainda não tem data marcada.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-4bff20e6bee5b050",
-      "automated": true,
-      "title": "Áudio: Senado discute alimentação nas escolas, tema de guia lançado pela OMS",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-17",
-      "addedAt": "2026-11-17T11:36:07+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Organização Mundial da Saúde (OMS) lançou um guia com recomendações para prevenir e tratar a obesidade em crianças e adolescentes. No Senado, um projeto em discussão propõe restringir a venda e a publicidade de alimentos ultraprocessados nas cantinas das escolas (PL 4.501/2020). A proposta do senador Jaques Wagner (PT-BA) recebeu relatório favorável da senadora Dra. Eudócia (PSDB-AL) e está pronto para votação na Comissão de Assuntos Sociais (CAS).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-discute-alimentacao-nas-escola-tema-de-guia-lancado-pela-oms",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado discute alimentação nas escolas, tema de guia lançado pela OMS. A Organização Mundial da Saúde (OMS) lançou um guia com recomendações para prevenir e tratar a obesidade em crianças e adolescentes. No Senado, um projeto em discussão propõe restringir a venda e a publicidade de alimentos ultraprocessados nas cantinas das escolas (PL 4.501/2020). A proposta do senador Jaques Wagner (PT-BA) recebeu relatório favorável da senadora Dra. Eudócia (PSDB-AL) e está pronto para votação na Comissão de Assuntos Sociais (CAS).",
         "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
         "discussao": "A controvérsia precisa de conferência na fonte integral.",
         "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
