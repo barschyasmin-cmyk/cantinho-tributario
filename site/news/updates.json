@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-16T05:07:33+00:00",
-  "lastSuccessfulRun": "2026-12-16T05:07:33+00:00",
+  "checkedAt": "2026-12-16T20:23:00+00:00",
+  "lastSuccessfulRun": "2026-12-16T20:23:00+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 42
+      "items": 40
     },
     {
       "org": "STJ · Informativo",
@@ -21,10 +21,626 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 11
+      "items": 14
     }
   ],
   "entries": [
+    {
+      "id": "auto-859d9241231aa208",
+      "automated": true,
+      "title": "Política de economia circular, que prioriza reúso e conserto, vai à sanção",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T20:14:24+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O poder público deverá priorizar o reaproveitamento, o reparo, o reúso e a remanufatura de materiais e produtos, com a criação da Política Nacional de Economia Circular. O PL 1.874/2022, que institui a política, foi aprovado novamente pelo Plenário do Senado nesta quarta-feira (16), depois de sofrer mudanças na Câmara, e segue para sanção presidencial. O projeto foi apresentado pela Comissão de Meio Ambiente (CMA) do Senado depois de uma série de debates do Fórum da Geração Ecológica, promovido pela própria comissão. Aprovado pelo Senado em março de 2024, foi alterado na Câmara. O relator, senador Jaques Wagner (PT-BA), recomendou manter praticamente todo o texto aprovado antes pelos senadores. Segundo ele, os itens incluídos pelos deputados devem seguir como projeto autônomo. — Esse projeto da política de economia circular foi elaborado ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-de-economia-circular-que-prioriza-reuso-e-conserto-vai-a-sancao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Política de economia circular, que prioriza reúso e conserto, vai à sanção. O poder público deverá priorizar o reaproveitamento, o reparo, o reúso e a remanufatura de materiais e produtos, com a criação da Política Nacional de Economia Circular. O PL 1.874/2022, que institui a política, foi aprovado novamente pelo Plenário do Senado nesta quarta-feira (16), depois de sofrer mudanças na Câmara, e segue para sanção presidencial. O projeto foi apresentado pela Comissão de Meio Ambiente (CMA) do Senado depois de uma série de debates do Fórum da Geração Ecológica, promovido pela própria comissão. Aprovado pelo Senado em março de 2024, foi alterado na Câmara. O relator, senador Jaques Wagner (PT-BA), recomendou manter praticamente todo o texto aprovado antes pelos senadores. Segundo ele, os itens incluídos pelos deputados devem seguir como projeto autônomo. — Esse projeto da política de economia circular foi elaborado ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-2dee501e1c7de44b",
+      "automated": true,
+      "title": "Girão acusa STF de perseguição política a parlamentares",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T20:12:14+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Em pronunciamento no Plenário nesta quarta-feira (16), o senador Eduardo Girão (Novo-CE) questionou a atuação do Supremo Tribunal Federal (STF) em processos envolvendo parlamentares e políticos eleitos. Girão criticou decisão do ministro Flávio Dino de suspender a diplomação do senador eleito Deltan Dallagnol (Novo-PR). Também condenou ação da Corte contra o deputado federal Marcel van Hattem (Novo-RS), eleito senador pelo Rio Grande do Sul, por declarações feitas na tribuna da Câmara dos Deputados em agosto de 2024. Na ocasião, o deputado denunciou supostas irregularidades na atuação do delegado da Polícia Federal Fábio Shor, responsável por investigações envolvendo Filipe Martins, ex-assessor do governo Jair Bolsonaro. O senador afirmou que o julgamento no Supremo ameaça a imunidade parlamentar e a liberdade de expressão dos integrantes",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/girao-acusa-stf-de-perseguicao-politica-a-parlamentares",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Girão acusa STF de perseguição política a parlamentares. Em pronunciamento no Plenário nesta quarta-feira (16), o senador Eduardo Girão (Novo-CE) questionou a atuação do Supremo Tribunal Federal (STF) em processos envolvendo parlamentares e políticos eleitos. Girão criticou decisão do ministro Flávio Dino de suspender a diplomação do senador eleito Deltan Dallagnol (Novo-PR). Também condenou ação da Corte contra o deputado federal Marcel van Hattem (Novo-RS), eleito senador pelo Rio Grande do Sul, por declarações feitas na tribuna da Câmara dos Deputados em agosto de 2024. Na ocasião, o deputado denunciou supostas irregularidades na atuação do delegado da Polícia Federal Fábio Shor, responsável por investigações envolvendo Filipe Martins, ex-assessor do governo Jair Bolsonaro. O senador afirmou que o julgamento no Supremo ameaça a imunidade parlamentar e a liberdade de expressão dos integrantes",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-4d1892ea4953bf48",
+      "automated": true,
+      "title": "Randolfe Rodrigues faz discurso de despedida após 16 anos no Senado",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T20:06:53+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O senador Randolfe Rodrigues (PT-AP) se despediu do Senado após um ciclo de 16 anos de atuação parlamentar. Em pronunciamento nesta quarta-feira (16), ele relembrou sua trajetória política, destacou realizações de seus dois mandatos e agradeceu aos colegas parlamentares, aos servidores do Senado, aos familiares e à população do Amapá. O parlamentar afirmou que, apesar de deixar a Casa, continuará atuando na defesa da democracia, no combate às desigualdades e na proteção da Amazônia. Randolfe recordou sua atuação durante a pandemia de covid-19, quando foi vice-presidente da comissão parlamentar de inquérito (CPI) sobre o tema. Também destacou sua participação na elaboração de medidas de proteção a indígenas, quilombolas e povos tradicionais durante a pandemia, além da relatoria de uma proposta relacionada à vacinação. O senador mencionou a",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/randolfe-rodrigues-faz-discurso-de-despedida-apos-16-anos-no-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Randolfe Rodrigues faz discurso de despedida após 16 anos no Senado. O senador Randolfe Rodrigues (PT-AP) se despediu do Senado após um ciclo de 16 anos de atuação parlamentar. Em pronunciamento nesta quarta-feira (16), ele relembrou sua trajetória política, destacou realizações de seus dois mandatos e agradeceu aos colegas parlamentares, aos servidores do Senado, aos familiares e à população do Amapá. O parlamentar afirmou que, apesar de deixar a Casa, continuará atuando na defesa da democracia, no combate às desigualdades e na proteção da Amazônia. Randolfe recordou sua atuação durante a pandemia de covid-19, quando foi vice-presidente da comissão parlamentar de inquérito (CPI) sobre o tema. Também destacou sua participação na elaboração de medidas de proteção a indígenas, quilombolas e povos tradicionais durante a pandemia, além da relatoria de uma proposta relacionada à vacinação. O senador mencionou a",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-3a63ff1c646604ac",
+      "automated": true,
+      "title": "Áudio: Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T20:06:06+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado aprovou na terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). De acordo com o PRS 80/2026, os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O texto vai à promulgação.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda. O Senado aprovou na terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). De acordo com o PRS 80/2026, os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O texto vai à promulgação.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-32d0ddaaa685abbf",
+      "automated": true,
+      "title": "Áudio: CTFC aprova alerta de alto potencial cancerígeno em rótulos de ultraprocessados",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T20:01:24+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC) aprovou nesta quarta-feira (16) projeto de lei que torna obrigatória a inclusão da advertência \"alto potencial cancerígeno\" nos rótulos de alimentos ultraprocessados. O PL 2.722/2025, que vai à Comissão de Assuntos Sociais (CAS), busca alertar o consumidor sobre os riscos à saúde associados ao consumo frequente desses produtos.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/ctfc-aprova-alerta-de-alto-potencial-cancerigeno-em-rotulos-de-ultraprocessados",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CTFC aprova alerta de alto potencial cancerígeno em rótulos de ultraprocessados. A Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC) aprovou nesta quarta-feira (16) projeto de lei que torna obrigatória a inclusão da advertência \"alto potencial cancerígeno\" nos rótulos de alimentos ultraprocessados. O PL 2.722/2025, que vai à Comissão de Assuntos Sociais (CAS), busca alertar o consumidor sobre os riscos à saúde associados ao consumo frequente desses produtos.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-b74af20cedeaa576",
+      "automated": true,
+      "title": "Áudio: Salas de aula podem ganhar acervos de livros infantis",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:31:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação e Cultura (CE) aprovou nesta quarta-feira (16) projeto que incentiva a criação de acervos de literatura infantil e livros paradidáticos nas salas da pré-escola ao terceiro ano do fundamental. O PL 826/2022, do senador Jader Barbalho (MDB-PA), foi aprovada com mudanças sugeridas pelo relator, senador Camilo Santana (PT-CE). Os livros disponibilizados deverão estar ligados ao trabalho das bibliotecas escolares. O texto passará por nova votação na Comissão de Educação (CE) antes de ser enviado à Câmara dos Deputados.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/salas-de-aula-podem-ganhar-acervos-de-livros-infantis",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Salas de aula podem ganhar acervos de livros infantis. A Comissão de Educação e Cultura (CE) aprovou nesta quarta-feira (16) projeto que incentiva a criação de acervos de literatura infantil e livros paradidáticos nas salas da pré-escola ao terceiro ano do fundamental. O PL 826/2022, do senador Jader Barbalho (MDB-PA), foi aprovada com mudanças sugeridas pelo relator, senador Camilo Santana (PT-CE). Os livros disponibilizados deverão estar ligados ao trabalho das bibliotecas escolares. O texto passará por nova votação na Comissão de Educação (CE) antes de ser enviado à Câmara dos Deputados.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-5d58ceac2b79627f",
+      "automated": true,
+      "title": "Ivete cita exemplo de Santa Catarina para pedir mais poder aos municípios",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:31:36+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A senadora Ivete da Silveira (MDB-SC) pediu nesta quarta-feira (16), em pronunciamento no Plenário, a descentralização da administração pública como forma de ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento regional. Segundo ela, a concentração de recursos e de poder dificulta a execução de políticas públicas adequadas às necessidades de cada localidade. — Não se trata simplesmente de distribuir estruturas administrativas pelo território, mas de compartilhar o poder de decisão, as responsabilidades e os recursos necessários à realização das políticas públicas — disse. Ivete citou a experiência de Santa Catarina nos governos de seu marido, o ex-senador Luiz Henrique da Silveira (1940–2015), quando foram criados secretarias e conselhos de desenvolvimento regional. Segundo a senadora, o modelo a",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-cita-exemplo-de-santa-catarina-para-pedir-mais-poder-aos-municipios",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Ivete cita exemplo de Santa Catarina para pedir mais poder aos municípios. A senadora Ivete da Silveira (MDB-SC) pediu nesta quarta-feira (16), em pronunciamento no Plenário, a descentralização da administração pública como forma de ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento regional. Segundo ela, a concentração de recursos e de poder dificulta a execução de políticas públicas adequadas às necessidades de cada localidade. — Não se trata simplesmente de distribuir estruturas administrativas pelo território, mas de compartilhar o poder de decisão, as responsabilidades e os recursos necessários à realização das políticas públicas — disse. Ivete citou a experiência de Santa Catarina nos governos de seu marido, o ex-senador Luiz Henrique da Silveira (1940–2015), quando foram criados secretarias e conselhos de desenvolvimento regional. Segundo a senadora, o modelo a",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-469d6bb3f9990fab",
+      "automated": true,
+      "title": "Áudio: CE aprova projeto que fortalece alimentação escolar",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:30:30+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação (CE) aprovou um projeto que organiza a Política Brasileira da Alimentação Escolar e fortalece o Programa Nacional de Alimentação Escolar. Relatado pelo senador Camilo Santana (PT-CE), o PL 3.002/2024 estabelece critérios de qualidade nutricional e respeito aos hábitos alimentares regionais. Também amplia a fiscalização dos recursos destinados à merenda. O texto segue para análise da Câmara dos Deputados.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-projeto-que-fortalece-alimentacao-escolar",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CE aprova projeto que fortalece alimentação escolar. A Comissão de Educação (CE) aprovou um projeto que organiza a Política Brasileira da Alimentação Escolar e fortalece o Programa Nacional de Alimentação Escolar. Relatado pelo senador Camilo Santana (PT-CE), o PL 3.002/2024 estabelece critérios de qualidade nutricional e respeito aos hábitos alimentares regionais. Também amplia a fiscalização dos recursos destinados à merenda. O texto segue para análise da Câmara dos Deputados.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-d7681f0eb9528fbf",
+      "automated": true,
+      "title": "CE: projeto facilita reconhecimento de diplomas estrangeiros de pós-graduação",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:28:42+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) é de autoria da senadora Leany Lemos (PSB-DF). O relator da matéria, senador Confúcio Moura (MDB-RO), apresentou parecer favorável à iniciativa, com emendas de redação. Como foi aprovada pela CE em decisão terminativa, a proposta poderá seguir diretamente para a análise da Câmara dos Deputados — a não ser que seja apresentado recurso para que haja, antes, votação no Plenário do Senado. O projeto O texto altera a Lei de Diretrizes e Bases da Educação Nacional (LDB) para beneficiar quem fez mestrado ou doutorado no exterior em instituições ou programas de pós-graduação classificados entre",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ce-projeto-facilita-reconhecimento-de-diplomas-estrangeiros-de-pos-graduacao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: CE: projeto facilita reconhecimento de diplomas estrangeiros de pós-graduação. A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) é de autoria da senadora Leany Lemos (PSB-DF). O relator da matéria, senador Confúcio Moura (MDB-RO), apresentou parecer favorável à iniciativa, com emendas de redação. Como foi aprovada pela CE em decisão terminativa, a proposta poderá seguir diretamente para a análise da Câmara dos Deputados — a não ser que seja apresentado recurso para que haja, antes, votação no Plenário do Senado. O projeto O texto altera a Lei de Diretrizes e Bases da Educação Nacional (LDB) para beneficiar quem fez mestrado ou doutorado no exterior em instituições ou programas de pós-graduação classificados entre",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-6b6928a6de0850cb",
+      "automated": true,
+      "title": "Áudio: Brasil precisa ampliar capacidade de produzir vacinas, diz Pontes",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:24:59+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O senador Astronauta Marcos Pontes (PL-SP) voltou a defender, durante audiência pública nesta quarta-feira (16), a ampliação da capacidade nacional de produzir vacinas. Ele preside uma subcomissão do Senado que trata do tema. Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/brasil-precisa-ampliar-capacidade-de-produzir-vacinas-diz-pontes",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Brasil precisa ampliar capacidade de produzir vacinas, diz Pontes. O senador Astronauta Marcos Pontes (PL-SP) voltou a defender, durante audiência pública nesta quarta-feira (16), a ampliação da capacidade nacional de produzir vacinas. Ele preside uma subcomissão do Senado que trata do tema. Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f594b597d4085eaa",
+      "automated": true,
+      "title": "Áudio: Projeto restringe participação de menores em conteúdos remunerados na internet",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:13:18+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação e Cultura do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que, entre outras medidas, exige autorização judicial para a participação profissional de crianças e adolescentes em conteúdos digitais remunerados. O projeto (PL 4.594/2025) segue para análise na Comissão de Constituição e Justiça do Senado (CCJ). Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-restringe-participacao-de-menores-em-conteudos-remunerados-na-internet",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Projeto restringe participação de menores em conteúdos remunerados na internet. A Comissão de Educação e Cultura do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que, entre outras medidas, exige autorização judicial para a participação profissional de crianças e adolescentes em conteúdos digitais remunerados. O projeto (PL 4.594/2025) segue para análise na Comissão de Constituição e Justiça do Senado (CCJ). Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-7fc80d25673d7811",
+      "automated": true,
+      "title": "Especialistas apontam dependência externa na produção de vacinas no Brasil",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:11:15+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Brasil precisa ampliar sua capacidade de desenvolver e produzir vacinas para reduzir a dependência de outros países e garantir o abastecimento do Sistema Único de Saúde (SUS), especialmente em emergências sanitárias. A necessidade de investimentos contínuos em pesquisa, infraestrutura e produção nacional foi destacada por especialistas em audiência pública nesta quarta-feira (16) na Subcomissão Permanente de Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional (CCTVACIN). Presidente da subcomissão e autor do pedido de audiência, o senador Astronauta Marcos Pontes (PL-SP) ressaltou a necessidade de preparar o país para futuras pandemias. — Você tem que pensar no próximo acidente, como a gente vai evitar aquilo ou mitigar os riscos. E a gente precisa tomar providências agora — disse. Pontes destacou ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/16/especialistas-apontam-dependencia-externa-na-producao-de-vacinas-no-brasil",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Especialistas apontam dependência externa na produção de vacinas no Brasil. O Brasil precisa ampliar sua capacidade de desenvolver e produzir vacinas para reduzir a dependência de outros países e garantir o abastecimento do Sistema Único de Saúde (SUS), especialmente em emergências sanitárias. A necessidade de investimentos contínuos em pesquisa, infraestrutura e produção nacional foi destacada por especialistas em audiência pública nesta quarta-feira (16) na Subcomissão Permanente de Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional (CCTVACIN). Presidente da subcomissão e autor do pedido de audiência, o senador Astronauta Marcos Pontes (PL-SP) ressaltou a necessidade de preparar o país para futuras pandemias. — Você tem que pensar no próximo acidente, como a gente vai evitar aquilo ou mitigar os riscos. E a gente precisa tomar providências agora — disse. Pontes destacou ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f1f8400b8833b3ab",
+      "automated": true,
+      "title": "Áudio: CTFC aprova regras para mensagens de cobrança ao consumidor",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:10:28+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC) aprovou, em decisão terminativa, projeto de lei que estabelece regras rígidas para conter o excesso de ligações e mensagens de cobrança a consumidores em atraso. O PL 3.221/2021 também cria um cadastro telefônico nacional e um selo oficial de verificação para combater golpes e fraudes por telefone e aplicativos.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/ctfc-aprova-regras-para-mensagens-de-cobranca-ao-consumidor",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CTFC aprova regras para mensagens de cobrança ao consumidor. A Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC) aprovou, em decisão terminativa, projeto de lei que estabelece regras rígidas para conter o excesso de ligações e mensagens de cobrança a consumidores em atraso. O PL 3.221/2021 também cria um cadastro telefônico nacional e um selo oficial de verificação para combater golpes e fraudes por telefone e aplicativos.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-aafc79bfb2e56775",
+      "automated": true,
+      "title": "Áudio: Subcomissão aprova plano de trabalho para acompanhar metas na educação",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "addedAt": "2026-12-16T19:08:52+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Subcomissão Permanente do Plano Nacional de Educação (PNE) aprovou um plano de trabalho para acompanhar o cumprimento das metas do ensino brasileiro até 2036. O documento, apresentado pela senadora Teresa Leitão (PT-PE), prevê audiências públicas, análise de indicadores educacionais e reuniões técnicas com o Ministério da Educação e o Inep. O PNE (Lei 15.388, de 2026) reúne 19 objetivos, 73 metas e 372 estratégias para todos os níveis de ensino, da educação infantil à pós-graduação.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/subcomissao-aprova-plano-de-trabalho-para-acompanhar-metas-na-educacao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-16.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Subcomissão aprova plano de trabalho para acompanhar metas na educação. A Subcomissão Permanente do Plano Nacional de Educação (PNE) aprovou um plano de trabalho para acompanhar o cumprimento das metas do ensino brasileiro até 2036. O documento, apresentado pela senadora Teresa Leitão (PT-PE), prevê audiências públicas, análise de indicadores educacionais e reuniões técnicas com o Ministério da Educação e o Inep. O PNE (Lei 15.388, de 2026) reúne 19 objetivos, 73 metas e 372 estratégias para todos os níveis de ensino, da educação infantil à pós-graduação.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-16",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-0d274097b4ebb890",
       "automated": true,
@@ -10404,622 +11020,6 @@
       "timeline": [
         [
           "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-a00f77854445928a",
-      "automated": true,
-      "title": "TCU identifica falhas que dificultam avaliar resultados de políticas públicas",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-18T21:53:58+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Tribunal de Contas da União (TCU) apresentou nesta quarta-feira (18) à Comissão Mista de Orçamento (CMO) o Relatório de Fiscalizações em Políticas e Programas de Governo de 2026. Segundo o documento, alguns programas analisados não têm os resultados devidamente monitorados pelos gestores. O relatório é uma exigência da Lei de Diretrizes Orçamentárias (LDO). De um total de 52 políticas, foram analisadas 7, com um orçamento estimado em R$ 45 bilhões. Segundo o auditor do órgão Fábio Granja, o TCU recomendou ao Ministério da Gestão que inclua no sistema de rastreamento Transferegov as transferências obrigatórias da União para estados e municípios. Elas somam R$ 215,6 bilhões. Atualmente, o sistema só registra R$ 58,6 bilhões referentes a transferências voluntárias, como os convênios. Confira outras conclusões do relatório apresentado pelo ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/18/tcu-identifica-falhas-que-dificultam-avaliar-resultados-de-politicas-publicas",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: TCU identifica falhas que dificultam avaliar resultados de políticas públicas. O Tribunal de Contas da União (TCU) apresentou nesta quarta-feira (18) à Comissão Mista de Orçamento (CMO) o Relatório de Fiscalizações em Políticas e Programas de Governo de 2026. Segundo o documento, alguns programas analisados não têm os resultados devidamente monitorados pelos gestores. O relatório é uma exigência da Lei de Diretrizes Orçamentárias (LDO). De um total de 52 políticas, foram analisadas 7, com um orçamento estimado em R$ 45 bilhões. Segundo o auditor do órgão Fábio Granja, o TCU recomendou ao Ministério da Gestão que inclua no sistema de rastreamento Transferegov as transferências obrigatórias da União para estados e municípios. Elas somam R$ 215,6 bilhões. Atualmente, o sistema só registra R$ 58,6 bilhões referentes a transferências voluntárias, como os convênios. Confira outras conclusões do relatório apresentado pelo ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-86c51198710eb84e",
-      "automated": true,
-      "title": "Áudio: CE aprova projeto que permite reconhecer línguas indígenas como co-oficiais",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-18T21:47:31+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Educação e Cultura (CE) aprovou projeto que permite a estados e municípios reconhecerem línguas indígenas como co-oficiais, ao lado do português (PL 3.074/2019). O relator, senador Nelsinho Trad (PSD-MS), destacou que a medida poderá ampliar o uso desses idiomas em serviços e documentos públicos. A proposta segue para a Comissão de Constituição, Justiça e Cidadania (CCJ).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/ce-aprova-projeto-que-permite-reconhecer-linguas-indigenas-como-co-oficiais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CE aprova projeto que permite reconhecer línguas indígenas como co-oficiais. A Comissão de Educação e Cultura (CE) aprovou projeto que permite a estados e municípios reconhecerem línguas indígenas como co-oficiais, ao lado do português (PL 3.074/2019). O relator, senador Nelsinho Trad (PSD-MS), destacou que a medida poderá ampliar o uso desses idiomas em serviços e documentos públicos. A proposta segue para a Comissão de Constituição, Justiça e Cidadania (CCJ).",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-cbdf894eb412d9cf",
-      "automated": true,
-      "title": "Lançado novo volume da coleção Arquivo S, com reportagens sobre história do país",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-18T21:44:38+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado lançou nesta quarta-feira (18) o 11º volume da coleção Arquivo S — O Senado na História do Brasil, produzida pela Agência Senado. Transmitido ao vivo no programa Leituras, da TV Senado, o lançamento contou com a participação do jornalista Ricardo Westin, autor e editor das reportagens, e do senador Paulo Paim (PT-RS). Publicados desde 2014, os textos do Arquivo S cobrem a trajetória do Brasil ao longo de dois séculos, tendo como protagonista o Senado Federal. De fevereiro a dezembro, uma reportagem do Arquivo S é publicada na primeira sexta-feira de cada mês no portal Senado Notícias, editado pela Agência Senado. A cada ano, os textos são reunidos em livro. A publicação lançada nesta semana traz as reportagens divulgadas ao longo de 2025 no portal. O volume reúne reportagens sobre episódios marcantes da história do país, produzid",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/18/lancado-novo-volume-da-colecao-arquivo-s-com-reportagens-sobre-historia-do-pais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Lançado novo volume da coleção Arquivo S, com reportagens sobre história do país. O Senado lançou nesta quarta-feira (18) o 11º volume da coleção Arquivo S — O Senado na História do Brasil, produzida pela Agência Senado. Transmitido ao vivo no programa Leituras, da TV Senado, o lançamento contou com a participação do jornalista Ricardo Westin, autor e editor das reportagens, e do senador Paulo Paim (PT-RS). Publicados desde 2014, os textos do Arquivo S cobrem a trajetória do Brasil ao longo de dois séculos, tendo como protagonista o Senado Federal. De fevereiro a dezembro, uma reportagem do Arquivo S é publicada na primeira sexta-feira de cada mês no portal Senado Notícias, editado pela Agência Senado. A cada ano, os textos são reunidos em livro. A publicação lançada nesta semana traz as reportagens divulgadas ao longo de 2025 no portal. O volume reúne reportagens sobre episódios marcantes da história do país, produzid",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-18e42a100d027314",
-      "automated": true,
-      "title": "Áudio: No Senado, diretor da Polícia Federal nega interferência em relatórios sobre Master",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-18T21:28:30+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O diretor-geral da Polícia Federal (PF), Andrei Rodrigues, anunciou que vai entregar ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, um HD com dados e mensagens do caso Banco Master, além de disponibilizar os relatórios originais e os refeitos. Em audiência conjunta das comissões de Constituição, Justiça e Cidadania (CCJ) e de Segurança Pública (CSP), ele negou interferência nas investigações. O senador Alessandro Vieira (MDB-SE) questionou a revisão dos relatórios pela direção da PF.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/no-senado-diretor-da-policia-federal-nega-interferencia-em-relatorios-sobre-master",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: No Senado, diretor da Polícia Federal nega interferência em relatórios sobre Master. O diretor-geral da Polícia Federal (PF), Andrei Rodrigues, anunciou que vai entregar ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, um HD com dados e mensagens do caso Banco Master, além de disponibilizar os relatórios originais e os refeitos. Em audiência conjunta das comissões de Constituição, Justiça e Cidadania (CCJ) e de Segurança Pública (CSP), ele negou interferência nas investigações. O senador Alessandro Vieira (MDB-SE) questionou a revisão dos relatórios pela direção da PF.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-6ef08fa7d49dfb4e",
-      "automated": true,
-      "title": "Áudio: Senado aprova Plano Brasil Soberano 3",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-18T12:12:14+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado aprovou medida provisória que abre crédito de até R$ 13,5 bilhões para empresas exportadoras prejudicadas pelas tarifas impostas pelo governo estadunidense e por conflitos no Oriente Médio. No âmbito do Plano Brasil Soberano 3, A MPV 1379/2026, aprovada na forma de projeto de lei de conversão, beneficia setores como agricultura, pecuária, mineração e indústria automotiva, entre outros. O texto segue para sanção presidencial.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-aprova-plano-brasil-soberano-3",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado aprova Plano Brasil Soberano 3. O Plenário do Senado aprovou medida provisória que abre crédito de até R$ 13,5 bilhões para empresas exportadoras prejudicadas pelas tarifas impostas pelo governo estadunidense e por conflitos no Oriente Médio. No âmbito do Plano Brasil Soberano 3, A MPV 1379/2026, aprovada na forma de projeto de lei de conversão, beneficia setores como agricultura, pecuária, mineração e indústria automotiva, entre outros. O texto segue para sanção presidencial.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7774c6c20b85dbdd",
-      "automated": true,
-      "title": "Áudio: Destaques ao ajuste fiscal serão votados nesta quarta",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-18T11:58:21+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado adiou para esta quarta-feira (18) a votação dos destaques ao texto-base do projeto de lei complementar do ajuste fiscal do governo (PLP 299/2026). A expectativa era que essas sugestões de mudanças, apresentadas pela oposição, fossem votadas nesta terça-feira (17), mas não houve acordo entre os senadores. O presidente do Senado, Davi Alcolumbre, atendeu ao pedido do relator da matéria, senador Eduardo Braga (MDB-AM), que pediu mais tempo para tentar um acordo com a oposição sobre os quatros pontos pendentes da votação da semana passada.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/destaques-ao-ajuste-fiscal-serao-votados-nesta-quarta",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Destaques ao ajuste fiscal serão votados nesta quarta. O Senado adiou para esta quarta-feira (18) a votação dos destaques ao texto-base do projeto de lei complementar do ajuste fiscal do governo (PLP 299/2026). A expectativa era que essas sugestões de mudanças, apresentadas pela oposição, fossem votadas nesta terça-feira (17), mas não houve acordo entre os senadores. O presidente do Senado, Davi Alcolumbre, atendeu ao pedido do relator da matéria, senador Eduardo Braga (MDB-AM), que pediu mais tempo para tentar um acordo com a oposição sobre os quatros pontos pendentes da votação da semana passada.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-6fd15a84a4df5c93",
-      "automated": true,
-      "title": "Áudio: Governo e senadores defendem início da CBS em janeiro, sem adiamento",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-18T11:53:28+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Reforma Tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Assuntos Econômicos (CAE) debateu na terça-feira (17) a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), que substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins) em 2027. O ministro da Fazenda, Dario Durigan, e o Tribunal de Contas da União (TCU) defenderam o percentual de 11,3%, calculado para preservar a arrecadação. O relator, senador Eduardo Braga (MDB-AM), cobrou transparência e indagou se há espaço para reduzir a alíquota. O senador Izalci Lucas (PL-DF) alertou para as dificuldades de adaptação das empresas. O Senado deve fixar a alíquota até 15 de dezembro.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/governo-e-senadores-defendem-inicio-da-cbs-em-janeiro-sem-adiamento",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Governo e senadores defendem início da CBS em janeiro, sem adiamento. A Comissão de Assuntos Econômicos (CAE) debateu na terça-feira (17) a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), que substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins) em 2027. O ministro da Fazenda, Dario Durigan, e o Tribunal de Contas da União (TCU) defenderam o percentual de 11,3%, calculado para preservar a arrecadação. O relator, senador Eduardo Braga (MDB-AM), cobrou transparência e indagou se há espaço para reduzir a alíquota. O senador Izalci Lucas (PL-DF) alertou para as dificuldades de adaptação das empresas. O Senado deve fixar a alíquota até 15 de dezembro.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-74ef6b306d31317f",
-      "automated": true,
-      "title": "Áudio: Furto de equipamentos de vigilância poderá ter punição maior",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-18T11:09:47+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado analisa um projeto de lei que aumenta as penas para crimes de furto, roubo de câmeras de vigilância e sistemas de monitoramento eletrônico (PL 3.033/2025). A proposta, já aprovada na Comissão de Segurança Pública (CSP), aguarda votação na Comissão de Constituição e Justiça (CCJ). O texto também pune a receptação e a interrupção de serviços de videomonitoramento remoto.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/furto-de-equipamentos-de-vigilancia-podera-ter-punicao-maior",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Furto de equipamentos de vigilância poderá ter punição maior. O Senado analisa um projeto de lei que aumenta as penas para crimes de furto, roubo de câmeras de vigilância e sistemas de monitoramento eletrônico (PL 3.033/2025). A proposta, já aprovada na Comissão de Segurança Pública (CSP), aguarda votação na Comissão de Constituição e Justiça (CCJ). O texto também pune a receptação e a interrupção de serviços de videomonitoramento remoto.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-05f1893ec69385e9",
-      "automated": true,
-      "title": "Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-12-16",
-      "addedAt": "2026-11-17T19:08:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17112026-Primeiro-dia-do-Missoes-da-Justica-e-Cidadania-leva-servicos-a-populacao-do-interior-gaucho.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho. Primeiro dia do Missões da Justiça e Cidadania leva serviços à população do interior gaúcho",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-090ab77cc511aba4",
-      "automated": true,
-      "title": "STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-12-16",
-      "addedAt": "2026-11-17T08:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17112026-STJ-Noticias-aborda-responsabilizacao-de-preso-por-trafico-de-drogas-dentro-de-presidio.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio. STJ Notícias aborda responsabilização de preso por tráfico de drogas dentro de presídio",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b4b81db2b7f12f56",
-      "automated": true,
-      "title": "Poupança usada como conta-corrente não afasta impenhorabilidade, define Corte Especial em repetitivo",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-12-16",
-      "addedAt": "2026-11-17T07:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Colegiado também confirmou impenhorabilidade de outros investimentos de até 40 salários mínimos usados para subsistência individual e da família, mas reiterou possibilidade de penhora de aplicações de alto risco.",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17112026-Poupanca-usada-como-conta-corrente-nao-afasta-impenhorabilidade--define-Corte-Especial-em-repetitivo.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Poupança usada como conta-corrente não afasta impenhorabilidade, define Corte Especial em repetitivo. Colegiado também confirmou impenhorabilidade de outros investimentos de até 40 salários mínimos usados para subsistência individual e da família, mas reiterou possibilidade de penhora de aplicações de alto risco.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-6a4af01055aaf330",
-      "automated": true,
-      "title": "Teresa Leitão defende conclusão da votação de projeto do ajuste fiscal",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T22:40:32+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A senadora Teresa Leitão (PT-PE), em pronunciamento no Plenário nesta terça-feira (17), defendeu a conclusão da votação do projeto de lei complementar que estabelece medidas para o equilíbrio das contas públicas (PLP 299/2026). O texto-base da proposta já foi aprovado pelos senadores, e destaques seriam votados nesta terça, mas a votação foi adiada para esta quarta (18). A parlamentar argumentou que as medidas previstas na matéria não transferem os custos do ajuste nem para trabalhadores, nem para beneficiários de políticas sociais. — Esse esforço pode aumentar a confiança na economia, reduzir incertezas, contribuir para a queda de juros e criar melhores condições para o crescimento e a geração de empregos — afirmou. Teresa ressaltou que a proposta mantém a política de valorização real do salário mínimo, os pisos constitucionais da saúde ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/teresa-leitao-defende-conclusao-da-votacao-de-projeto-do-ajuste-fiscal",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Teresa Leitão defende conclusão da votação de projeto do ajuste fiscal. A senadora Teresa Leitão (PT-PE), em pronunciamento no Plenário nesta terça-feira (17), defendeu a conclusão da votação do projeto de lei complementar que estabelece medidas para o equilíbrio das contas públicas (PLP 299/2026). O texto-base da proposta já foi aprovado pelos senadores, e destaques seriam votados nesta terça, mas a votação foi adiada para esta quarta (18). A parlamentar argumentou que as medidas previstas na matéria não transferem os custos do ajuste nem para trabalhadores, nem para beneficiários de políticas sociais. — Esse esforço pode aumentar a confiança na economia, reduzir incertezas, contribuir para a queda de juros e criar melhores condições para o crescimento e a geração de empregos — afirmou. Teresa ressaltou que a proposta mantém a política de valorização real do salário mínimo, os pisos constitucionais da saúde ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7b6c50f80fa4875a",
-      "automated": true,
-      "title": "Áudio: Senado aprova agosto como mês de combate à desigualdade social",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T22:39:05+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado aprovou nesta terça-feira (17) projeto de lei que define agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza no calendário oficial da União (PL 4.035/2023). Pelo texto, que segue para sanção presidencial, o Congresso Nacional deverá dedicar esse período à análise de políticas públicas da área social do Executivo federal, com o objetivo de fiscalizar sua implementação, consolidação e expansão.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-aprova-agosto-como-mes-de-combate-a-desigualdade",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado aprova agosto como mês de combate à desigualdade social. O Plenário do Senado aprovou nesta terça-feira (17) projeto de lei que define agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza no calendário oficial da União (PL 4.035/2023). Pelo texto, que segue para sanção presidencial, o Congresso Nacional deverá dedicar esse período à análise de políticas públicas da área social do Executivo federal, com o objetivo de fiscalizar sua implementação, consolidação e expansão.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8f750437d961cafe",
-      "automated": true,
-      "title": "Marcelo Castro defende fim da reeleição para cargos executivos",
-      "date": "2026-11-17",
-      "published": "2026-11-17",
-      "checked": "2026-11-18",
-      "addedAt": "2026-11-17T22:33:58+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Marcelo Castro (MDB-PI), em pronunciamento no Plenário nesta terça-feira (17), defendeu a aprovação da proposta de emenda à Constituição que acaba com a reeleição para presidente da República, governadores e prefeitos (PEC 12/2022). Relator da matéria, o parlamentar lembrou que o texto foi aprovado por unanimidade na Comissão de Constituição e Justiça (CCJ). A proposta também estabelece mandatos de cinco anos para os cargos eletivos e prevê a unificação das eleições a partir de 2034. — O instituto da reeleição foi um grande malefício ao país, do ponto de vista da administração pública, do ponto de vista da nossa democracia e do ponto de vista do fortalecimento das nossas instituições democráticas. Acho que já é passada a hora de a gente corrigir esse equívoco — declarou. Marcelo Castro lembrou que ainda há divergências entre os ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/17/marcelo-castro-defende-fim-da-reeleicao-para-cargos-executivos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-17.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Marcelo Castro defende fim da reeleição para cargos executivos. O senador Marcelo Castro (MDB-PI), em pronunciamento no Plenário nesta terça-feira (17), defendeu a aprovação da proposta de emenda à Constituição que acaba com a reeleição para presidente da República, governadores e prefeitos (PEC 12/2022). Relator da matéria, o parlamentar lembrou que o texto foi aprovado por unanimidade na Comissão de Constituição e Justiça (CCJ). A proposta também estabelece mandatos de cinco anos para os cargos eletivos e prevê a unificação das eleições a partir de 2034. — O instituto da reeleição foi um grande malefício ao país, do ponto de vista da administração pública, do ponto de vista da nossa democracia e do ponto de vista do fortalecimento das nossas instituições democráticas. Acho que já é passada a hora de a gente corrigir esse equívoco — declarou. Marcelo Castro lembrou que ainda há divergências entre os ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-17",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
