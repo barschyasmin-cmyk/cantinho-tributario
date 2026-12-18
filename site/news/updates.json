@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-17T17:17:00+00:00",
-  "lastSuccessfulRun": "2026-12-17T17:17:00+00:00",
+  "checkedAt": "2026-12-18T16:52:34+00:00",
+  "lastSuccessfulRun": "2026-12-18T16:52:34+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 37
+      "items": 29
     },
     {
       "org": "STJ · Informativo",
@@ -21,10 +21,450 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 12
+      "items": 10
     }
   ],
   "entries": [
+    {
+      "id": "auto-1d6cf6bedb188ab2",
+      "automated": true,
+      "title": "Áudio: Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação da cultural nacional",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T16:36:54+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação e Cultura do Senado (CE) aprovou neste mês o projeto de lei que reconhece a Romaria e Festa do Bom Jesus dos Navegantes, que acontece em janeiro, como manifestação cultural nacional. O projeto (PL 5.070/2026) segue para análise na Câmara dos Deputados. Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-reconhece-festa-do-bom-jesus-dos-navegantes-como-manifestacao-da-cultural-nacional",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação da cultural nacional. A Comissão de Educação e Cultura do Senado (CE) aprovou neste mês o projeto de lei que reconhece a Romaria e Festa do Bom Jesus dos Navegantes, que acontece em janeiro, como manifestação cultural nacional. O projeto (PL 5.070/2026) segue para análise na Câmara dos Deputados. Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-ae5728cdef71048b",
+      "automated": true,
+      "title": "Áudio: Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T16:29:05+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Segurança Pública aprovou nesta terça-feira (15) o projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato praticado com simulação de deficiência ou doença grave. O PL 1426/2025, que seguiu para a Comissão de Constituição e Justiça, também promove ajustes na tipificação do crime de receptação.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Penas para crimes envolvendo falsa doença podem ter penas aumentadas. A Comissão de Segurança Pública aprovou nesta terça-feira (15) o projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato praticado com simulação de deficiência ou doença grave. O PL 1426/2025, que seguiu para a Comissão de Constituição e Justiça, também promove ajustes na tipificação do crime de receptação.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-65557ce69112e97f",
+      "automated": true,
+      "title": "Uso de carros voadores no transporte urbano avança no Senado",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T16:21:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) substitutivo (texto alternativo) à proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e pouso vertical no transporte urbano. O objetivo é ampliar as alternativas de deslocamento da população, especialmente nos grandes centros urbanos e regiões metropolitanas. O PL 743/2025 incorpora à legislação o conceito de mobilidade aérea avançada, definido como o deslocamento frequente de pessoas e cargas por via aérea, de forma integrada aos demais meios de transporte urbano. Do senador Esperidião Amin (PP-SC), o projeto foi aprovado em caráter terminativo com substitutivo apresentado pelo relator, senador Jaime Bagattoli (PL-RO). Caso não seja apresentado recurso para análise em Plenário, a matéria seguirá para votação na Câmara dos Deputados. Já aprovado pela",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Uso de carros voadores no transporte urbano avança no Senado. A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) substitutivo (texto alternativo) à proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e pouso vertical no transporte urbano. O objetivo é ampliar as alternativas de deslocamento da população, especialmente nos grandes centros urbanos e regiões metropolitanas. O PL 743/2025 incorpora à legislação o conceito de mobilidade aérea avançada, definido como o deslocamento frequente de pessoas e cargas por via aérea, de forma integrada aos demais meios de transporte urbano. Do senador Esperidião Amin (PP-SC), o projeto foi aprovado em caráter terminativo com substitutivo apresentado pelo relator, senador Jaime Bagattoli (PL-RO). Caso não seja apresentado recurso para análise em Plenário, a matéria seguirá para votação na Câmara dos Deputados. Já aprovado pela",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e35e2ea64f030ea2",
+      "automated": true,
+      "title": "Áudio: Comissão recomenda medidas sobre desaparecimento de crianças no Maranhão",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T16:20:46+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Direitos Humanos (CDH) aprovou relatório da senadora Damares Alves (Republicanos-DF) sobre o desaparecimento de Ágatha Isabelly Reis Lago e Allan Michael Reis Lago, em Bacabal (MA) em janeiro deste ano. Resultado de diligência realizada em novembro de 2026, o documento recomenda a continuidade das buscas e investigações, o reforço da proteção à família, a ampliação da cooperação policial nacional e internacional e o aperfeiçoamento dos protocolos de busca de crianças desaparecidas.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-recomenda-medidas-sobre-desaparecimento-de-criancas-no-maranhao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Comissão recomenda medidas sobre desaparecimento de crianças no Maranhão. A Comissão de Direitos Humanos (CDH) aprovou relatório da senadora Damares Alves (Republicanos-DF) sobre o desaparecimento de Ágatha Isabelly Reis Lago e Allan Michael Reis Lago, em Bacabal (MA) em janeiro deste ano. Resultado de diligência realizada em novembro de 2026, o documento recomenda a continuidade das buscas e investigações, o reforço da proteção à família, a ampliação da cooperação policial nacional e internacional e o aperfeiçoamento dos protocolos de busca de crianças desaparecidas.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-6def77f5a0639c27",
+      "automated": true,
+      "title": "Áudio: Relatório aponta caminhos para viabilizar memorial dos Lanceiros Negros",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T16:08:59+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Direitos Humanos (CDH) aprovou relatório do senador Paulo Paim (PT-RS) com sugestões para viabilizar o Memorial dos Lanceiros Negros, em Pinheiro Machado (RS). Paim destinou emenda de R$ 1 milhão para a construção do acesso ao local. O documento também recomenda ampliar parcerias, promover ações educativas e preservar a memória dos combatentes.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/relatorio-aponta-caminhos-para-viabilizar-memorial-dos-lanceiros-negros",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Relatório aponta caminhos para viabilizar memorial dos Lanceiros Negros. A Comissão de Direitos Humanos (CDH) aprovou relatório do senador Paulo Paim (PT-RS) com sugestões para viabilizar o Memorial dos Lanceiros Negros, em Pinheiro Machado (RS). Paim destinou emenda de R$ 1 milhão para a construção do acesso ao local. O documento também recomenda ampliar parcerias, promover ações educativas e preservar a memória dos combatentes.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-94b873df3fed3dd4",
+      "automated": true,
+      "title": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T15:42:08+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição (PEC) 1/2025, no início de dezembro, que amplia a autonomia administrativa do Distrito Federal. Ele afirmou que vai trabalhar pela aprovação da PEC na Câmara dos Deputados, onde exercerá seu próximo mandato. — Há uma distorção na Constituição que nós estamos corrigindo, porque em 1988, ano da Constituição, a gente não tinha governador eleito. Em 1990, nós tivemos uma eleição para governador e ficou essa distorção, em que o artigo 21 diz que compete à União manter e organizar a segurança; e estou, com a PEC 01, mudando isso — ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Izalci faz balanço do mandato e ressalta PEC da autonomia do DF. Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição (PEC) 1/2025, no início de dezembro, que amplia a autonomia administrativa do Distrito Federal. Ele afirmou que vai trabalhar pela aprovação da PEC na Câmara dos Deputados, onde exercerá seu próximo mandato. — Há uma distorção na Constituição que nós estamos corrigindo, porque em 1988, ano da Constituição, a gente não tinha governador eleito. Em 1990, nós tivemos uma eleição para governador e ficou essa distorção, em que o artigo 21 diz que compete à União manter e organizar a segurança; e estou, com a PEC 01, mudando isso — ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-4e87644c9d55f392",
+      "automated": true,
+      "title": "CI aprova regras para reaproveitar plataformas de petróleo",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T14:21:28+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) proposta do senador Davi Alcolumbre (União-AP), presidente do Senado, que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da desativação dessas estruturas. Uma plataforma que deixou de produzir petróleo, por exemplo, poderá ser transformada em subestação elétrica para parques eólicos em alto-mar, centro de pesquisa ou base para armazenamento de carbono no subsolo. O texto recebeu parecer favorável, com emendas, do senador Rogério Carvalho (PT-SE) e segue agora para a Câmara dos Deputados, caso não seja apresentado recurso para votação no Plenário do Senado. O PL 5.028/2026 altera a Lei do Petróleo para permitir a transferência das instalações a terceiros interessados em utilizá-las em outr",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: CI aprova regras para reaproveitar plataformas de petróleo. A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) proposta do senador Davi Alcolumbre (União-AP), presidente do Senado, que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da desativação dessas estruturas. Uma plataforma que deixou de produzir petróleo, por exemplo, poderá ser transformada em subestação elétrica para parques eólicos em alto-mar, centro de pesquisa ou base para armazenamento de carbono no subsolo. O texto recebeu parecer favorável, com emendas, do senador Rogério Carvalho (PT-SE) e segue agora para a Câmara dos Deputados, caso não seja apresentado recurso para votação no Plenário do Senado. O PL 5.028/2026 altera a Lei do Petróleo para permitir a transferência das instalações a terceiros interessados em utilizá-las em outr",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-8b000509692630fd",
+      "automated": true,
+      "title": "Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T13:49:12+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública, como epidemias, desastres, acidentes com múltiplas vítimas e desassistência, passa a ter respaldo legal. O programa de cooperação busca apoiar estados e municípios quando suas capacidades de resposta forem insuficientes. A medida está prevista em lei publicada no Diário Oficial da União nesta sexta-feira (18). A Lei 15.589, de 2026, do deputado licenciado e atual ministro da Saúde, Alexandre Padilha (PT-SP), prevê uma equipe de resposta rápida, formada por profissionais treinados para atuar em emergências. A norma consolida a estrutura que já funciona desde 2011 com base em decreto presidencial. A mobilização poderá contar com instalações, recursos humanos, transporte, apoio logístico e treinamento disponibilizados",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências. A Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública, como epidemias, desastres, acidentes com múltiplas vítimas e desassistência, passa a ter respaldo legal. O programa de cooperação busca apoiar estados e municípios quando suas capacidades de resposta forem insuficientes. A medida está prevista em lei publicada no Diário Oficial da União nesta sexta-feira (18). A Lei 15.589, de 2026, do deputado licenciado e atual ministro da Saúde, Alexandre Padilha (PT-SP), prevê uma equipe de resposta rápida, formada por profissionais treinados para atuar em emergências. A norma consolida a estrutura que já funciona desde 2011 com base em decreto presidencial. A mobilização poderá contar com instalações, recursos humanos, transporte, apoio logístico e treinamento disponibilizados",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-7c9adb120f4baf13",
+      "automated": true,
+      "title": "Vídeo: Reajustes de servidores e primeiro emprego marcam sessão do Congresso",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T12:06:18+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Nesta quinta (17), o Congresso Nacional derrubou onze vetos integrais e seis parciais, entre eles os que tratam de reajuste de servidores do Judiciário federal, do Ministério Público da União, do Tribunal de Contas da União e do Senado. Foi também derrubado o veto à Lei do Primeiro Emprego, que prevê incentivos para a contratação de jovens de 18 a 29 anos sem experiência formal em troca da redução de encargos trabalhistas. Durante a sessão, os congressistas aprovaram a liberação de créditos para para quatro ministérios, para o poder Judiciário e para investimentos da União. Aprovaram ainda a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética e defenderam a continuidade dos trabalhos da Comissão Mista Permanente de Combate à Violência contra a Mulher. Confira mais detalhes na report",
+      "source": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Vídeo: Reajustes de servidores e primeiro emprego marcam sessão do Congresso. Nesta quinta (17), o Congresso Nacional derrubou onze vetos integrais e seis parciais, entre eles os que tratam de reajuste de servidores do Judiciário federal, do Ministério Público da União, do Tribunal de Contas da União e do Senado. Foi também derrubado o veto à Lei do Primeiro Emprego, que prevê incentivos para a contratação de jovens de 18 a 29 anos sem experiência formal em troca da redução de encargos trabalhistas. Durante a sessão, os congressistas aprovaram a liberação de créditos para para quatro ministérios, para o poder Judiciário e para investimentos da União. Aprovaram ainda a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética e defenderam a continuidade dos trabalhos da Comissão Mista Permanente de Combate à Violência contra a Mulher. Confira mais detalhes na report",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-2b91946dd2a6d41d",
+      "automated": true,
+      "title": "Série 'Orçamento Fácil' retorna com vídeo que explica créditos adicionais",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "checked": "2026-12-18",
+      "addedAt": "2026-12-18T11:35:08+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Agência Senado publica nesta sexta-feira (18) um novo vídeo da série Orçamento Fácil, que explica conceitos do Orçamento federal. A nova edição fala sobre os créditos adicionais, que permitem ao Executivo manobrar o Orçamento na direção das necessidades que surgem de última hora. Os créditos adicionais se dividem em três tipos: Suplementar: reforça uma despesa que já estava prevista na Lei Orçamentária Anual (LOA). Depende de autorização prévia em lei; Especial: inclui na Lei Orçamentária Anual (LOA) uma nova despesa, que não estava prevista originalmente. Depende da aprovação do Congresso Nacional; Extraordinário: atende despesas consideradas imprevisíveis e urgentes. Vem em medida provisória (MP), com validade imediata, e precisa ser referendado pelo Congresso Nacional. A série Orçamento Fácil é uma produção da Agência Senado em parce",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/18/serie-orcamento-facil-retorna-com-video-que-explica-creditos-adicionais",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-18.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Série 'Orçamento Fácil' retorna com vídeo que explica créditos adicionais. A Agência Senado publica nesta sexta-feira (18) um novo vídeo da série Orçamento Fácil, que explica conceitos do Orçamento federal. A nova edição fala sobre os créditos adicionais, que permitem ao Executivo manobrar o Orçamento na direção das necessidades que surgem de última hora. Os créditos adicionais se dividem em três tipos: Suplementar: reforça uma despesa que já estava prevista na Lei Orçamentária Anual (LOA). Depende de autorização prévia em lei; Especial: inclui na Lei Orçamentária Anual (LOA) uma nova despesa, que não estava prevista originalmente. Depende da aprovação do Congresso Nacional; Extraordinário: atende despesas consideradas imprevisíveis e urgentes. Vem em medida provisória (MP), com validade imediata, e precisa ser referendado pelo Congresso Nacional. A série Orçamento Fácil é uma produção da Agência Senado em parce",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-18",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-06aa44cff1d4d1bd",
       "automated": true,
@@ -5883,7 +6323,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5927,7 +6367,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -5971,7 +6411,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6323,7 +6763,7 @@
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-27T07:45:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6367,7 +6807,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-27T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6411,7 +6851,7 @@
       "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-27T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7247,7 +7687,7 @@
       "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-26T20:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7291,7 +7731,7 @@
       "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-26T19:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7335,7 +7775,7 @@
       "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-26T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7379,7 +7819,7 @@
       "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-26T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7907,7 +8347,7 @@
       "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-25T18:59:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7951,7 +8391,7 @@
       "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-25T08:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7995,7 +8435,7 @@
       "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-25T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8039,7 +8479,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-25T07:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8787,7 +9227,7 @@
       "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-24T12:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8831,7 +9271,7 @@
       "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-24T09:21:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8875,7 +9315,7 @@
       "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-24T09:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8919,7 +9359,7 @@
       "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-24T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8963,7 +9403,7 @@
       "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-24T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9403,7 +9843,7 @@
       "title": "STJ participa da 25ª Conferência Nacional da Advocacia Brasileira, na Bahia",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-23T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9447,7 +9887,7 @@
       "title": "STJ promove II Jornada pela Equidade Racial nos dias 26 e 27",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-23T15:41:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9975,7 +10415,7 @@
       "title": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-22T08:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10019,7 +10459,7 @@
       "title": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
       "date": "2026-11-22",
       "published": "2026-11-22",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-22T06:55:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10063,7 +10503,7 @@
       "title": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-19T17:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10107,7 +10547,7 @@
       "title": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-19T12:31:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10151,7 +10591,7 @@
       "title": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-19T12:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10195,7 +10635,7 @@
       "title": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-19T07:40:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10239,7 +10679,7 @@
       "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
       "date": "2026-11-19",
       "published": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "addedAt": "2026-11-19T07:05:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10580,446 +11020,6 @@
       "timeline": [
         [
           "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2fbe02d6ed4f69e3",
-      "automated": true,
-      "title": "Vídeo: Senado Aprova: Ajuste fiscal para 2027",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-19T20:36:55+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado completou, nesta quarta-feira (18), a votação do projeto do ajuste fiscal (PLP 299/2026). O texto principal já havia sido aprovado na última quinta-feira (12). A matéria, aprovada em turno suplementar com 69 votos a favor e dois contrários, segue agora para a análise da Câmara dos Deputados. Foram apresentadas 15 emendas, das quais o relator, Eduardo Braga (MDB-AM), acatou duas integralmente e uma parcialmente. Os senadores também aprovaram projeto de lei da Câmara dos Deputados que fixa em 20 anos o prazo para recorrer à Justiça para pedir reparação civil por crimes sexuais sofridos na infância ou adolescência. Aprovado em votação simbólica, o PL 4.186/2021 recebeu parecer favorável da senadora Professora Dorinha Seabra (União-TO) e segue agora para sanção presidencial.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/senado-aprova-ajuste-fiscal-para-2027",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Senado Aprova: Ajuste fiscal para 2027. O Senado completou, nesta quarta-feira (18), a votação do projeto do ajuste fiscal (PLP 299/2026). O texto principal já havia sido aprovado na última quinta-feira (12). A matéria, aprovada em turno suplementar com 69 votos a favor e dois contrários, segue agora para a análise da Câmara dos Deputados. Foram apresentadas 15 emendas, das quais o relator, Eduardo Braga (MDB-AM), acatou duas integralmente e uma parcialmente. Os senadores também aprovaram projeto de lei da Câmara dos Deputados que fixa em 20 anos o prazo para recorrer à Justiça para pedir reparação civil por crimes sexuais sofridos na infância ou adolescência. Aprovado em votação simbólica, o PL 4.186/2021 recebeu parecer favorável da senadora Professora Dorinha Seabra (União-TO) e segue agora para sanção presidencial.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8fa3e880b6ff11d4",
-      "automated": true,
-      "title": "Agora é lei: mudanças no Orçamento incluem Copa Feminina e nomeações",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-19T20:10:59+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Três leis que alteram regras do Orçamento da União de 2026 foram publicadas no Diário Oficial da União nesta quinta-feira (19). As medidas ampliam as possibilidades de remanejamento de recursos pelo governo federal, flexibilizam exigências orçamentárias para a realização da Copa do Mundo Feminina de 2027 e autorizam nomeações de servidores e o provimento de cargos e funções de confiança no Poder Executivo. As mudanças buscam adequar a execução do orçamento às necessidades identificadas pelo governo ao longo do ano, sem necessariamente ampliar as despesas totais previstas. As três normas tiveram origem em projetos apresentados pelo Poder Executivo e aprovados pelo Congresso Nacional. Remanejamento de recursos O governo federal terá mais liberdade para reforçar e redistribuir recursos previstos no Orçamento de 2026 sem precisar de nova auto",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/19/agora-e-lei-mudancas-no-orcamento-incluem-copa-feminina-e-nomeacoes",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Agora é lei: mudanças no Orçamento incluem Copa Feminina e nomeações. Três leis que alteram regras do Orçamento da União de 2026 foram publicadas no Diário Oficial da União nesta quinta-feira (19). As medidas ampliam as possibilidades de remanejamento de recursos pelo governo federal, flexibilizam exigências orçamentárias para a realização da Copa do Mundo Feminina de 2027 e autorizam nomeações de servidores e o provimento de cargos e funções de confiança no Poder Executivo. As mudanças buscam adequar a execução do orçamento às necessidades identificadas pelo governo ao longo do ano, sem necessariamente ampliar as despesas totais previstas. As três normas tiveram origem em projetos apresentados pelo Poder Executivo e aprovados pelo Congresso Nacional. Remanejamento de recursos O governo federal terá mais liberdade para reforçar e redistribuir recursos previstos no Orçamento de 2026 sem precisar de nova auto",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-c82b98d406724c83",
-      "automated": true,
-      "title": "Obras em presídios e combate ao crime na Amazônia terão mais recursos",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-19T19:49:25+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Presidência da República sancionou nesta quinta-feira (19) três leis que destinam cerca de R$ 141,6 milhões em recursos para as áreas de segurança, educação, transportes e desenvolvimento econômico. As leis foram publicadas no Diário Oficial da União e decorrem de projetos de lei do Congresso Nacional (PLNs) que abrem créditos especiais no Orçamento da União, a pedido do governo federal. É o caso da Lei 15.535, que libera R$ 11,5 milhões em favor dos Ministérios da Educação; do Desenvolvimento, Indústria, Comércio e Serviços; da Justiça e Segurança Pública; e do Planejamento. A maior parte dos recursos vai para o Fundo Nacional de Segurança Pública implementar ações do Plano Amazônia: Segurança e Soberania (Plano Amas), que combate crimes ambientais e crime organizado na Amazônia Legal. Entre as ações, está a construção e adequação de b",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/19/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Obras em presídios e combate ao crime na Amazônia terão mais recursos. A Presidência da República sancionou nesta quinta-feira (19) três leis que destinam cerca de R$ 141,6 milhões em recursos para as áreas de segurança, educação, transportes e desenvolvimento econômico. As leis foram publicadas no Diário Oficial da União e decorrem de projetos de lei do Congresso Nacional (PLNs) que abrem créditos especiais no Orçamento da União, a pedido do governo federal. É o caso da Lei 15.535, que libera R$ 11,5 milhões em favor dos Ministérios da Educação; do Desenvolvimento, Indústria, Comércio e Serviços; da Justiça e Segurança Pública; e do Planejamento. A maior parte dos recursos vai para o Fundo Nacional de Segurança Pública implementar ações do Plano Amazônia: Segurança e Soberania (Plano Amas), que combate crimes ambientais e crime organizado na Amazônia Legal. Entre as ações, está a construção e adequação de b",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-0601ea2a8b904a23",
-      "automated": true,
-      "title": "Senadores comemoram assinatura de decreto que regulamenta escala 5x2",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-22",
-      "addedAt": "2026-11-19T19:26:43+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O governo federal publicou nesta quinta-feira (19) decreto do presidente Luiz Inácio Lula da Silva que regulamenta o fim da escala de trabalho 6x1, extinta pela Emenda Constitucional 141, promulgada pelo Congresso no mês passado. A mudança vai beneficiar empregados urbanos, rurais, domésticos e, em alguns casos, trabalhadores avulsos. Os senadores Teresa Leitão (PT-PE), Randolfe Rodrigues (PT-AP), Paulo Paim (PT-RS) e Eliziane Gama (PSD-MA) participaram da solenidade de assinatura do decreto no Palácio do Planalto. Eliziane afirmou nas redes sociais que se trata de “mais uma vitória dos trabalhadores brasileiros”. Paim escreveu que “valeu a pena lutar” e disse que a vitória é do povo brasileiro. Humberto Costa (PT-PE) e Jaques Wagner (PT-BA) comemoraram o maior tempo de descanso para os trabalhadores. Fabiano Contarato (PT-ES) disse que a",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/19/senadores-comemoram-assinatura-de-decreto-que-regulamenta-escala-5x2",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senadores comemoram assinatura de decreto que regulamenta escala 5x2. O governo federal publicou nesta quinta-feira (19) decreto do presidente Luiz Inácio Lula da Silva que regulamenta o fim da escala de trabalho 6x1, extinta pela Emenda Constitucional 141, promulgada pelo Congresso no mês passado. A mudança vai beneficiar empregados urbanos, rurais, domésticos e, em alguns casos, trabalhadores avulsos. Os senadores Teresa Leitão (PT-PE), Randolfe Rodrigues (PT-AP), Paulo Paim (PT-RS) e Eliziane Gama (PSD-MA) participaram da solenidade de assinatura do decreto no Palácio do Planalto. Eliziane afirmou nas redes sociais que se trata de “mais uma vitória dos trabalhadores brasileiros”. Paim escreveu que “valeu a pena lutar” e disse que a vitória é do povo brasileiro. Humberto Costa (PT-PE) e Jaques Wagner (PT-BA) comemoraram o maior tempo de descanso para os trabalhadores. Fabiano Contarato (PT-ES) disse que a",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8aa8fbcd84291897",
-      "automated": true,
-      "title": "Leis destinam R$ 522 milhões para gestão fiscal e encargos de fundos internacionais",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-22",
-      "addedAt": "2026-11-19T18:59:36+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O presidente Luiz Inácio Lula da Silva sancionou duas leis que destinam R$ 522,1 milhões à implantação de soluções tecnológicas para a reforma tributária e à participação do Brasil no capital de instituições financeiras internacionais. As medidas estão previstas nas Leis 15.532 e 15.538, publicadas nesta quinta-feira (19) no Diário Oficial da União. Os recursos serão obtidos por meio do remanejamento de verbas já previstas no Orçamento de 2026. A Lei 15.532 destina R$ 34 milhões ao Ministério da Fazenda para o aprimoramento de sistemas necessários à entrada em vigor da reforma tributária sobre o consumo. Os recursos serão aplicados no âmbito do Programa de Modernização da Gestão Fiscal (Profisco III), que prevê financiamento do Banco Interamericano de Desenvolvimento (BID) para melhorar a administração das receitas e a gestão fiscal. A le",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/19/leis-destinam-r-522-milhoes-para-gestao-fiscal-e-encargos-de-fundos-internacionais",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Leis destinam R$ 522 milhões para gestão fiscal e encargos de fundos internacionais. O presidente Luiz Inácio Lula da Silva sancionou duas leis que destinam R$ 522,1 milhões à implantação de soluções tecnológicas para a reforma tributária e à participação do Brasil no capital de instituições financeiras internacionais. As medidas estão previstas nas Leis 15.532 e 15.538, publicadas nesta quinta-feira (19) no Diário Oficial da União. Os recursos serão obtidos por meio do remanejamento de verbas já previstas no Orçamento de 2026. A Lei 15.532 destina R$ 34 milhões ao Ministério da Fazenda para o aprimoramento de sistemas necessários à entrada em vigor da reforma tributária sobre o consumo. Os recursos serão aplicados no âmbito do Programa de Modernização da Gestão Fiscal (Profisco III), que prevê financiamento do Banco Interamericano de Desenvolvimento (BID) para melhorar a administração das receitas e a gestão fiscal. A le",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-56e8c27dc03e7e6f",
-      "automated": true,
-      "title": "Vídeo: Ajuste fiscal: Davi destaca importância da medida e acordo com estados",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-19T12:08:53+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Após o fim da votação, o presidente do Senado, Davi Alcolumbre (União-AP), fez um balanço sobre a sessão desta quarta (18), que aprovou o projeto do ajuste fiscal (PLP 299/2026). Em entrevista, ele destacou a importância da matéria para o país e elogiou a busca de consenso e o acordo construído pelo relator, senador Eduardo Braga (MDB-AM), com a oposição.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/ajuste-fiscal-davi-destaca-importancia-da-medida-e-acordo-com-estados",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Ajuste fiscal: Davi destaca importância da medida e acordo com estados. Após o fim da votação, o presidente do Senado, Davi Alcolumbre (União-AP), fez um balanço sobre a sessão desta quarta (18), que aprovou o projeto do ajuste fiscal (PLP 299/2026). Em entrevista, ele destacou a importância da matéria para o país e elogiou a busca de consenso e o acordo construído pelo relator, senador Eduardo Braga (MDB-AM), com a oposição.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-1115deca42afb54a",
-      "automated": true,
-      "title": "Áudio: Senado conclui votação do ajuste fiscal",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-19T11:39:53+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado rejeitou nesta quarta-feira (18) três destaques ao projeto de lei complementar com as primeiras medidas de ajuste fiscal do governo Lula (PLP 299/2026). O texto-base foi aprovado na semana passada, com impacto estimado entre R$ 45,1 bilhões e R$ 56,1 bilhões no Orçamento de 2027. Quanto aos repasses a estados e municípios ligados à Lei Kandir, foi feito um acordo para reduzir o valor anual de repasse de R$ 4 bilhões para R$ 2 bilhões entre 2027 e 2030 e parcelar o saldo remanescente de 2028 a 2030. O texto seguiu para análise da Câmara dos Deputados.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-conclui-votacao-do-ajuste-fiscal",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado conclui votação do ajuste fiscal. O Senado rejeitou nesta quarta-feira (18) três destaques ao projeto de lei complementar com as primeiras medidas de ajuste fiscal do governo Lula (PLP 299/2026). O texto-base foi aprovado na semana passada, com impacto estimado entre R$ 45,1 bilhões e R$ 56,1 bilhões no Orçamento de 2027. Quanto aos repasses a estados e municípios ligados à Lei Kandir, foi feito um acordo para reduzir o valor anual de repasse de R$ 4 bilhões para R$ 2 bilhões entre 2027 e 2030 e parcelar o saldo remanescente de 2028 a 2030. O texto seguiu para análise da Câmara dos Deputados.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-5927551927aa2daa",
-      "automated": true,
-      "title": "Áudio: Aprovado projeto que regula compartilhamento de postes",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-19",
-      "addedAt": "2026-11-19T11:19:28+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Plenário do Senado aprovou na quarta-feira (18) um projeto que estabelece regras para o compartilhamento de postes e outras estruturas semelhantes de distribuição de energia elétrica com empresas de telecomunicações. O PL 3220/2019 define parâmetros para que as empresas recebam das companhias de energia elétrica o direito de usar os postes, fixa preços para a ocupação e estabelece critérios de fiscalização das ocupações irregulares pelas agências reguladoras. O texto segue para sanção presidencial.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/aprovado-projeto-que-regula-compartilhamento-de-postes",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Aprovado projeto que regula compartilhamento de postes. O Plenário do Senado aprovou na quarta-feira (18) um projeto que estabelece regras para o compartilhamento de postes e outras estruturas semelhantes de distribuição de energia elétrica com empresas de telecomunicações. O PL 3220/2019 define parâmetros para que as empresas recebam das companhias de energia elétrica o direito de usar os postes, fixa preços para a ocupação e estabelece critérios de fiscalização das ocupações irregulares pelas agências reguladoras. O texto segue para sanção presidencial.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ffeb6aabd466feac",
-      "automated": true,
-      "title": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-12-17",
-      "addedAt": "2026-11-18T18:32:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18112026-STJ-recebe-reconhecimento-do-CNJ-pelo-incentivo-ao-uso-da-linguagem-simples.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples. STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-21c998bb83711dad",
-      "automated": true,
-      "title": "Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
-      "date": "2026-11-18",
-      "published": "2026-11-18",
-      "checked": "2026-12-17",
-      "addedAt": "2026-11-18T09:20:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18112026-Podcast-STJ-No-Seu-Dia-discute-importacao-de-animais-mortos-sem-licenca-ambiental.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-18.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental. Podcast STJ No Seu Dia discute importação de animais mortos sem licença ambiental",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-18",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
