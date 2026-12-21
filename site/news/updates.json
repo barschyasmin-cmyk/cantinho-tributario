@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-20T16:16:03+00:00",
-  "lastSuccessfulRun": "2026-12-20T16:16:03+00:00",
+  "checkedAt": "2026-12-21T20:22:25+00:00",
+  "lastSuccessfulRun": "2026-12-21T20:22:25+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -21,17 +21,501 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 13
+      "items": 12
     }
   ],
   "entries": [
+    {
+      "id": "auto-21e1b048010ec677",
+      "automated": true,
+      "title": "Jorge Seif destaca projetos nas áreas de saúde e segurança pública",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T19:49:26+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O senador Jorge Seif (PL-SC) apresentou nesta segunda-feira (21) um balanço da primeira metade de seu mandato no Senado. Em pronunciamento no Plenário, ele citou propostas nas áreas de saúde, segurança pública, proteção às famílias, pesca, aquicultura e turismo, além de cobrar investimentos federais nas rodovias de Santa Catarina. Na saúde, Seif lembrou o projeto de lei (PL) 3.539/2024, de sua autoria, que prevê validade de até 180 dias para pedidos de exames apresentados aos planos de saúde. Ele também destacou ter promovido, na Comissão de Direitos Humanos (CDH) do Senado, audiência pública sobre as restrições da Agência Nacional de Vigilância Sanitária (Anvisa) à importação de insumos usados na produção de medicamentos injetáveis para emagrecimento. De acordo com Seif, o objetivo foi cobrar critérios técnicos para as decisões da agênci",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/jorge-seif-destaca-projetos-nas-areas-de-saude-e-seguranca-publica",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Jorge Seif destaca projetos nas áreas de saúde e segurança pública. O senador Jorge Seif (PL-SC) apresentou nesta segunda-feira (21) um balanço da primeira metade de seu mandato no Senado. Em pronunciamento no Plenário, ele citou propostas nas áreas de saúde, segurança pública, proteção às famílias, pesca, aquicultura e turismo, além de cobrar investimentos federais nas rodovias de Santa Catarina. Na saúde, Seif lembrou o projeto de lei (PL) 3.539/2024, de sua autoria, que prevê validade de até 180 dias para pedidos de exames apresentados aos planos de saúde. Ele também destacou ter promovido, na Comissão de Direitos Humanos (CDH) do Senado, audiência pública sobre as restrições da Agência Nacional de Vigilância Sanitária (Anvisa) à importação de insumos usados na produção de medicamentos injetáveis para emagrecimento. De acordo com Seif, o objetivo foi cobrar critérios técnicos para as decisões da agênci",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-1d82ae34573d45c2",
+      "automated": true,
+      "title": "Mourão alerta para cenário difícil em 2027",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T19:16:59+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O senador Hamilton Mourão (Republicanos-RS) alertou para um cenário difícil para o Brasil em 2027, com riscos relacionados à conjuntura internacional, à situação fiscal, à inflação e à segurança pública. Mourão fez o alerta nesta segunda-feira (21) durante pronunciamento em Plenário. Ao abordar o cenário internacional, Mourão mencionou a disputa entre Estados Unidos e China, a guerra entre Rússia e Ucrânia e os conflitos no Oriente Médio. Para ele, as tensões podem afetar o comércio, os preços do petróleo e os custos de transporte. O senador disse que o Brasil deve adotar uma posição pragmática nas relações internacionais, sem alinhamento automático a nenhuma das potências. — O mundo é um campo de batalha hoje, e o Brasil tem de compreender que nós somos cardápio nesse campo de batalha — declarou. Na avaliação do senador, a situação fisca",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/mourao-alerta-para-cenario-dificil-em-2027",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Mourão alerta para cenário difícil em 2027. O senador Hamilton Mourão (Republicanos-RS) alertou para um cenário difícil para o Brasil em 2027, com riscos relacionados à conjuntura internacional, à situação fiscal, à inflação e à segurança pública. Mourão fez o alerta nesta segunda-feira (21) durante pronunciamento em Plenário. Ao abordar o cenário internacional, Mourão mencionou a disputa entre Estados Unidos e China, a guerra entre Rússia e Ucrânia e os conflitos no Oriente Médio. Para ele, as tensões podem afetar o comércio, os preços do petróleo e os custos de transporte. O senador disse que o Brasil deve adotar uma posição pragmática nas relações internacionais, sem alinhamento automático a nenhuma das potências. — O mundo é um campo de batalha hoje, e o Brasil tem de compreender que nós somos cardápio nesse campo de batalha — declarou. Na avaliação do senador, a situação fisca",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-70e5623e77734573",
+      "automated": true,
+      "title": "Zenaide alerta para riscos dos agrotóxicos e cobra mais fiscalização",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T19:02:41+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A senadora Zenaide Maia (PSD-RN), em pronunciamento no Plenário nesta segunda-feira (21), alertou para os riscos dos agrotóxicos à saúde da população e defendeu o reforço da fiscalização sobre o uso desses produtos. A parlamentar citou dados do Ministério da Saúde que apontam 142,8 mil notificações de intoxicação por agrotóxicos entre 2015 e 2024, das quais 87,6 mil foram confirmadas. — Na medicina, a prevenção vale muito mais do que o remédio, e a saúde começa muito antes da porta do hospital: começa na água que se bebe, no ar que se respira, na comida que chega à mesa e nas condições de trabalho de quem produz — afirmou. Zenaide também criticou os benefícios fiscais concedidos ao setor de agrotóxicos e questionou o impacto dos incentivos sobre as contas públicas, diante dos gastos do Sistema Único de Saúde (SUS) com o tratamento de doen",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/zenaide-alerta-para-riscos-dos-agrotoxicos-e-cobra-mais-fiscalizacao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Zenaide alerta para riscos dos agrotóxicos e cobra mais fiscalização. A senadora Zenaide Maia (PSD-RN), em pronunciamento no Plenário nesta segunda-feira (21), alertou para os riscos dos agrotóxicos à saúde da população e defendeu o reforço da fiscalização sobre o uso desses produtos. A parlamentar citou dados do Ministério da Saúde que apontam 142,8 mil notificações de intoxicação por agrotóxicos entre 2015 e 2024, das quais 87,6 mil foram confirmadas. — Na medicina, a prevenção vale muito mais do que o remédio, e a saúde começa muito antes da porta do hospital: começa na água que se bebe, no ar que se respira, na comida que chega à mesa e nas condições de trabalho de quem produz — afirmou. Zenaide também criticou os benefícios fiscais concedidos ao setor de agrotóxicos e questionou o impacto dos incentivos sobre as contas públicas, diante dos gastos do Sistema Único de Saúde (SUS) com o tratamento de doen",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e94523fea00c11da",
+      "automated": true,
+      "title": "Confira os destaques do Senado na área da saúde em 2026",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T18:17:49+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Um dos destaques da atuação do Senado na área da saúde, neste ano, foi a aprovação da aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias. A Casa também aprovou propostas sobre tratamento contra o câncer, saúde da mulher, vacinação, urgências cardiovasculares, farmácias e supermercados, formação dos médicos e direitos dos pacientes, entre outras. Veja a seguir: Agentes de saúde A Proposta de Emenda à Constituição 14/2021 deu origem à Emenda Constitucional 140, que garante regras diferenciadas de aposentadoria para agentes comunitários de saúde e agentes de combate às endemias. A iniciativa recebeu parecer favorável do senador Irajá (PSD-TO). Promulgada em 16 de outubro deste ano, a emenda estabelece requisitos próprios de idade e tempo de contribuição. Também determina a regularização dos vínculo",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Confira os destaques do Senado na área da saúde em 2026. Um dos destaques da atuação do Senado na área da saúde, neste ano, foi a aprovação da aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias. A Casa também aprovou propostas sobre tratamento contra o câncer, saúde da mulher, vacinação, urgências cardiovasculares, farmácias e supermercados, formação dos médicos e direitos dos pacientes, entre outras. Veja a seguir: Agentes de saúde A Proposta de Emenda à Constituição 14/2021 deu origem à Emenda Constitucional 140, que garante regras diferenciadas de aposentadoria para agentes comunitários de saúde e agentes de combate às endemias. A iniciativa recebeu parecer favorável do senador Irajá (PSD-TO). Promulgada em 16 de outubro deste ano, a emenda estabelece requisitos próprios de idade e tempo de contribuição. Também determina a regularização dos vínculo",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-1b067d10b02b1f78",
+      "automated": true,
+      "title": "Áudio: Projeto fixa cota para pessoas com deficiência em publicidade do governo",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T17:26:00+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Na semana passada, a Comissão de Ciência e Tecnologia do Senado (CCT) deu parecer favorável a um projeto que prevê a presença de pessoas com deficiência em propagandas do governo. O projeto (PL 5.333/2023) exige a contratação de menos 5% dessas pessoas em campanhas publicitárias de órgãos da administração pública direta e indireta. O texto segue para votação no Plenário do Senado. Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-fixa-cota-para-pessoas-com-deficiencia-em-publicidade-do-governo",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Projeto fixa cota para pessoas com deficiência em publicidade do governo. Na semana passada, a Comissão de Ciência e Tecnologia do Senado (CCT) deu parecer favorável a um projeto que prevê a presença de pessoas com deficiência em propagandas do governo. O projeto (PL 5.333/2023) exige a contratação de menos 5% dessas pessoas em campanhas publicitárias de órgãos da administração pública direta e indireta. O texto segue para votação no Plenário do Senado. Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f4ce9a8895eec5bd",
+      "automated": true,
+      "title": "Áudio: Projeto aumenta penas para crimes cometidos com drones",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T16:25:46+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Na semana passada, a Comissão de Segurança Pública do Senado (CSP) deu parecer favorável a um projeto de lei que aumenta as penas para crimes cometidos com o uso de drones. O projeto (PL 4.597/2025) segue para análise na Comissão de Constituição e Justiça do Senado (CCJ). Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-penas-para-crimes-cometidos-com-drones",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Projeto aumenta penas para crimes cometidos com drones. Na semana passada, a Comissão de Segurança Pública do Senado (CSP) deu parecer favorável a um projeto de lei que aumenta as penas para crimes cometidos com o uso de drones. O projeto (PL 4.597/2025) segue para análise na Comissão de Constituição e Justiça do Senado (CCJ). Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-87f6bb51ace68540",
+      "automated": true,
+      "title": "Áudio: CE aprova títulos de capitais nacionais para três cidades do Ceará",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T15:55:53+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Educação e Cultura (CE) aprovou três projetos do senador Eduardo Girão (Novo-CE) que homenageiam municípios cearenses. Limoeiro do Norte pode receber o título de Capital Nacional do Repente (PL 5.391/2025); Juazeiro do Norte, de Capital Nacional das Romarias (PL 4.194/2025); e Santana do Cariri, de Capital Nacional da Paleontologia (PL 4.064/2025). As propostas seguem para análise da Câmara dos Deputados.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-titulos-de-capitais-nacionais-para-tres-cidades-do-ceara",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CE aprova títulos de capitais nacionais para três cidades do Ceará. A Comissão de Educação e Cultura (CE) aprovou três projetos do senador Eduardo Girão (Novo-CE) que homenageiam municípios cearenses. Limoeiro do Norte pode receber o título de Capital Nacional do Repente (PL 5.391/2025); Juazeiro do Norte, de Capital Nacional das Romarias (PL 4.194/2025); e Santana do Cariri, de Capital Nacional da Paleontologia (PL 4.064/2025). As propostas seguem para análise da Câmara dos Deputados.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-25a39f26576724dd",
+      "automated": true,
+      "title": "Áudio: Lei cria Força Nacional do SUS para atuar em emergências",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T15:49:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A lei que torna permanente a Força Nacional do Sistema Único de Saúde foi sancionada na quinta-feira (17) pelo presidente Lula. A Lei 15.589, de 2026, do deputado licenciado e atual ministro da Saúde, Alexandre Padilha (PT-SP), teve origem no Projeto de Lei (PL) 351/2019, aprovado pelo Plenário do Senado em novembro, com parecer favorável do senador Confúcio Moura (MDB-RO). A FN-SUS atua de forma integrada em situações de emergência em saúde pública, desastres ou falta de assistência à população. O programa contará com profissionais de saúde de diferentes áreas e poderá atuar em missões humanitárias, inclusive em outros países.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-forca-nacional-do-sus-para-atuar-em-emergencias",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Lei cria Força Nacional do SUS para atuar em emergências. A lei que torna permanente a Força Nacional do Sistema Único de Saúde foi sancionada na quinta-feira (17) pelo presidente Lula. A Lei 15.589, de 2026, do deputado licenciado e atual ministro da Saúde, Alexandre Padilha (PT-SP), teve origem no Projeto de Lei (PL) 351/2019, aprovado pelo Plenário do Senado em novembro, com parecer favorável do senador Confúcio Moura (MDB-RO). A FN-SUS atua de forma integrada em situações de emergência em saúde pública, desastres ou falta de assistência à população. O programa contará com profissionais de saúde de diferentes áreas e poderá atuar em missões humanitárias, inclusive em outros países.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-86810c0fff0f1b32",
+      "automated": true,
+      "title": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T15:16:47+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido (CSLL). As mudanças estão previstas na Lei Complementar 242, de 2026, sancionada pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) na sexta-feira (18). A norma também exclui esses recursos do cálculo da receita bruta para fins do Simples Nacional. O benefício se estende aos rendimentos de aplicações financeiras integralmente destinados à execução dos projetos. A remuneração dos responsáveis pelas atividades, no entanto, continua ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Sancionada lei que altera tributação de passagens aéreas e projetos culturais. Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido (CSLL). As mudanças estão previstas na Lei Complementar 242, de 2026, sancionada pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) na sexta-feira (18). A norma também exclui esses recursos do cálculo da receita bruta para fins do Simples Nacional. O benefício se estende aos rendimentos de aplicações financeiras integralmente destinados à execução dos projetos. A remuneração dos responsáveis pelas atividades, no entanto, continua ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-94be7f0ff44e765d",
+      "automated": true,
+      "title": "Áudio: Senadores criticam suspensão de insumos importados para canetas emagrecedoras",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T11:42:26+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Direitos Humanos e Legislação Participativa (CDH) debateu, nesta sexta-feira (18), a decisão da Agência Nacional de Vigilância Sanitária (Anvisa) de suspender a importação de insumos usados na manipulação de medicamentos análogos ao GLP-1, conhecidos como canetas emagrecedoras. Senadores e especialistas questionaram a medida, aprovada em 16 de dezembro, e alertaram para o risco da falta desses medicamentos para quem depende da versão manipulada.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Senadores criticam suspensão de insumos importados para canetas emagrecedoras. A Comissão de Direitos Humanos e Legislação Participativa (CDH) debateu, nesta sexta-feira (18), a decisão da Agência Nacional de Vigilância Sanitária (Anvisa) de suspender a importação de insumos usados na manipulação de medicamentos análogos ao GLP-1, conhecidos como canetas emagrecedoras. Senadores e especialistas questionaram a medida, aprovada em 16 de dezembro, e alertaram para o risco da falta desses medicamentos para quem depende da versão manipulada.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-9f54edbfc1a56a2e",
+      "automated": true,
+      "title": "Girão defende retomada da PEC do fim da reeleição",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "checked": "2026-12-21",
+      "addedAt": "2026-12-21T11:24:49+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Em pronunciamento no Plenário na sexta-feira (18), o senador Eduardo Girão (Novo-CE) defendeu a retomada da análise da Proposta de Emenda à Constituição (PEC 12/2022), que acaba com a reeleição para cargos do Executivo e estabelece mandatos de cinco anos, em vez dos atuais quatro. O parlamentar pediu a manutenção do texto aprovado pela Comissão de Constituição, Justiça e Cidadania (CCJ), que prevê mandatos de cinco anos também para deputados e senadores. Para Girão, a unificação das eleições permitiria reduzir os custos das campanhas e evitar a interrupção das atividades administrativas a cada dois anos. Ele também elogiou a retirada de pauta da proposta que poderia ampliar para dez anos o mandato dos senadores, medida que, em sua avaliação, representaria um privilégio. — Nós vamos ter um calendário único de eleições, acabar com esse negó",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-defende-retomada-da-pec-do-fim-da-reeleicao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-21.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Girão defende retomada da PEC do fim da reeleição. Em pronunciamento no Plenário na sexta-feira (18), o senador Eduardo Girão (Novo-CE) defendeu a retomada da análise da Proposta de Emenda à Constituição (PEC 12/2022), que acaba com a reeleição para cargos do Executivo e estabelece mandatos de cinco anos, em vez dos atuais quatro. O parlamentar pediu a manutenção do texto aprovado pela Comissão de Constituição, Justiça e Cidadania (CCJ), que prevê mandatos de cinco anos também para deputados e senadores. Para Girão, a unificação das eleições permitiria reduzir os custos das campanhas e evitar a interrupção das atividades administrativas a cada dois anos. Ele também elogiou a retirada de pauta da proposta que poderia ampliar para dez anos o mandato dos senadores, medida que, em sua avaliação, representaria um privilégio. — Nós vamos ter um calendário único de eleições, acabar com esse negó",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-21",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-190c81cfd000c483",
       "automated": true,
       "title": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
       "date": "2026-12-18",
       "published": "2026-12-18",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-12-18T20:27:34+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -6587,7 +7071,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6631,7 +7115,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -6675,7 +7159,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7027,7 +7511,7 @@
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-27T07:45:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7071,7 +7555,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-27T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7115,7 +7599,7 @@
       "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-27T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7951,7 +8435,7 @@
       "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-26T20:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7995,7 +8479,7 @@
       "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-26T19:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8039,7 +8523,7 @@
       "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-26T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8083,7 +8567,7 @@
       "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-26T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8611,7 +9095,7 @@
       "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-25T18:59:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8655,7 +9139,7 @@
       "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-25T08:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8699,7 +9183,7 @@
       "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-25T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8743,7 +9227,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-25T07:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9491,7 +9975,7 @@
       "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-24T12:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9535,7 +10019,7 @@
       "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-24T09:21:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9579,7 +10063,7 @@
       "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-24T09:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9623,7 +10107,7 @@
       "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-24T08:20:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9667,7 +10151,7 @@
       "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
       "date": "2026-11-24",
       "published": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-24T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10107,7 +10591,7 @@
       "title": "STJ participa da 25ª Conferência Nacional da Advocacia Brasileira, na Bahia",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-23T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10151,7 +10635,7 @@
       "title": "STJ promove II Jornada pela Equidade Racial nos dias 26 e 27",
       "date": "2026-11-23",
       "published": "2026-11-23",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "addedAt": "2026-11-23T15:41:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10536,490 +11020,6 @@
       "timeline": [
         [
           "2026-11-23",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-06870b033228c49b",
-      "automated": true,
-      "title": "Sancionadas leis que destinam R$ 42 milhões à saúde, cultura e ciência",
-      "date": "2026-11-23",
-      "published": "2026-11-23",
-      "checked": "2026-11-24",
-      "addedAt": "2026-11-23T18:46:11+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Pacientes atendidos por hospitais e ambulatórios do SUS em nove estados vão contar com um reforço temporário no custeio que mantém o atendimento funcionando. Esse é um dos principais efeitos de uma das duas leis sancionadas pelo presidente da República, que remanejam, ao todo, R$ 42 milhões do Orçamento de 2026. A Lei 15.550 redistribui R$ 39 milhões de emendas parlamentares individuais. É um crédito suplementar, que reforça ações já previstas no Orçamento. A lei teve origem no PLN 28/2026, aprovado pelo Congresso em novembro. Saúde A maior parte do dinheiro vai para a saúde. Hospitais e ambulatórios de Rondônia, Amapá, Paraíba, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul e Goiás recebem um reforço temporário de custeio. Também há recursos para estruturar unidades de atenção especializada, onde são feitos consulta",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/23/sancionadas-leis-que-destinam-r-42-milhoes-a-saude-cultura-e-ciencia",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-23.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Sancionadas leis que destinam R$ 42 milhões à saúde, cultura e ciência. Pacientes atendidos por hospitais e ambulatórios do SUS em nove estados vão contar com um reforço temporário no custeio que mantém o atendimento funcionando. Esse é um dos principais efeitos de uma das duas leis sancionadas pelo presidente da República, que remanejam, ao todo, R$ 42 milhões do Orçamento de 2026. A Lei 15.550 redistribui R$ 39 milhões de emendas parlamentares individuais. É um crédito suplementar, que reforça ações já previstas no Orçamento. A lei teve origem no PLN 28/2026, aprovado pelo Congresso em novembro. Saúde A maior parte do dinheiro vai para a saúde. Hospitais e ambulatórios de Rondônia, Amapá, Paraíba, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul e Goiás recebem um reforço temporário de custeio. Também há recursos para estruturar unidades de atenção especializada, onde são feitos consulta",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-23",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-f940a624340345c0",
-      "automated": true,
-      "title": "Vídeo: Consciência Negra: projeção no Congresso homenageou personalidades negras",
-      "date": "2026-11-23",
-      "published": "2026-11-23",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-23T12:18:06+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A fachada do Congresso Nacional recebeu no Dia Nacional de Zumbi e da Consciência Negra (20) uma projeção para celebrar a contribuição da população negra para o país. Inspirada na arte africana, a exibição destaca personalidades na luta contra o racismo e pela liberdade, como Dandara dos Palmares, Luiz Gama, Lélia Gonzalez e Abdias Nascimento. A ação integra também a campanha 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres e reafirma o compromisso do Legislativo com a memória, a diversidade e a igualdade racial.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/consciencia-negra-projecao-no-congresso-homenageou-personalidades-negras",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-23.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: Consciência Negra: projeção no Congresso homenageou personalidades negras. A fachada do Congresso Nacional recebeu no Dia Nacional de Zumbi e da Consciência Negra (20) uma projeção para celebrar a contribuição da população negra para o país. Inspirada na arte africana, a exibição destaca personalidades na luta contra o racismo e pela liberdade, como Dandara dos Palmares, Luiz Gama, Lélia Gonzalez e Abdias Nascimento. A ação integra também a campanha 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres e reafirma o compromisso do Legislativo com a memória, a diversidade e a igualdade racial.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-23",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-26cad4d16894cc2b",
-      "automated": true,
-      "title": "Áudio: CMA avalia criação da Semana de Conscientização sobre Lixo Eletrônico",
-      "date": "2026-11-23",
-      "published": "2026-11-23",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-23T11:23:52+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Está pronto para votação na Comissão de Meio Ambiente (CMA) do Senado um projeto de lei que cria a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos (PL 2.238/2021), a ser celebrada em junho. Relator da proposta, o senador Wellington Fagundes (PL-MT) defende ações educativas sobre descarte correto, reutilização e reciclagem de equipamentos. O projeto já foi aprovado pela Câmara dos Deputados e, se aprovado na CMA, seguirá para a sanção presidencial.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/cma-avalia-criacao-da-semana-de-conscientizacao-sobre-lixo-eletronico",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-23.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: CMA avalia criação da Semana de Conscientização sobre Lixo Eletrônico. Está pronto para votação na Comissão de Meio Ambiente (CMA) do Senado um projeto de lei que cria a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos (PL 2.238/2021), a ser celebrada em junho. Relator da proposta, o senador Wellington Fagundes (PL-MT) defende ações educativas sobre descarte correto, reutilização e reciclagem de equipamentos. O projeto já foi aprovado pela Câmara dos Deputados e, se aprovado na CMA, seguirá para a sanção presidencial.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-23",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7a6d062c53399479",
-      "automated": true,
-      "title": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
-      "date": "2026-11-22",
-      "published": "2026-11-22",
-      "checked": "2026-12-20",
-      "addedAt": "2026-11-22T08:05:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Daniela-Teixeira--Teodoro-Silva-Santos-e-Afranio-Vilela-completam-tres-anos-no-STJ.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-22.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ. Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-22",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-98cbd6f445d7e97e",
-      "automated": true,
-      "title": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
-      "date": "2026-11-22",
-      "published": "2026-11-22",
-      "checked": "2026-12-20",
-      "addedAt": "2026-11-22T06:55:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "No STJ, a possibilidade de atuação da DP como guardiã dos mais necessitados já foi analisada em casos como a execução de pena e a proteção de crianças e adolescentes vítimas de violência.",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22112026-Custos-vulnerabilis-a-visao-do-STJ-sobre-a-atuacao-da-Defensoria-Publica-na-defesa-dos-vulneraveis---.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-22.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis. No STJ, a possibilidade de atuação da DP como guardiã dos mais necessitados já foi analisada em casos como a execução de pena e a proteção de crianças e adolescentes vítimas de violência.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-22",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-eb7cafade5590d28",
-      "automated": true,
-      "title": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-12-19",
-      "addedAt": "2026-11-19T17:15:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Enfam celebra formatura da quinta turma do Mestrado Profissional",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Enfam-celebra-formatura-da-quinta-turma-do-Mestrado-Profissional.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Enfam celebra formatura da quinta turma do Mestrado Profissional. Enfam celebra formatura da quinta turma do Mestrado Profissional",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-351ccaedd640635c",
-      "automated": true,
-      "title": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-12-19",
-      "addedAt": "2026-11-19T12:31:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Missoes-da-Justica-e-Cidadania-reune-mais-de-40-instituicoes-para-ampliar-acesso-a-servicos-publicos-no-RS.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS. Missões da Justiça e Cidadania reúne mais de 40 instituições para ampliar acesso a serviços públicos no RS",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-93e17728ac660696",
-      "automated": true,
-      "title": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-12-19",
-      "addedAt": "2026-11-19T12:25:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Dia-da-Consciencia-Negra-o-que-o-STJ-tem-feito-para-transformar-a-pauta-racial-em-pratica-diaria-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária. Dia da Consciência Negra: o que o STJ tem feito para transformar a pauta racial em prática diária",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2b0613d14b992618",
-      "automated": true,
-      "title": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-12-18",
-      "addedAt": "2026-11-19T07:40:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Radio-Decidendi-precedente-sobre-tributacao-de-beneficios-fiscais-de-ICMS-e-tema-do-podcast.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast. Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-7ed7b48864193b2f",
-      "automated": true,
-      "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-12-18",
-      "addedAt": "2026-11-19T07:05:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Para o colegiado, a falta de inventário e partilha de bens de um casamento anterior, quando o viúvo ou a viúva tem filhos do cônjuge falecido, justifica a aplicação à nova união do regime da separação obrigatória de bens enquanto essa situação persistir",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF. Para o colegiado, a falta de inventário e partilha de bens de um casamento anterior, quando o viúvo ou a viúva tem filhos do cônjuge falecido, justifica a aplicação à nova união do regime da separação obrigatória de bens enquanto essa situação persistir",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-29adb81da5931237",
-      "automated": true,
-      "title": "Desenvolvimento regional, cultura e cidadania contam com novos recursos",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "checked": "2026-11-23",
-      "addedAt": "2026-11-19T21:35:11+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Duas leis sancionadas pelo presidente Luiz Inácio Lula da Silva asseguram recursos complementares do Orçamento para ações de desenvolvimento regional, cultura e cidadania. As Leis 15.543 e 15.537 foram publicadas no Diário Oficial da União (DOU) nesta quinta-feira (19) e já estão em vigor. As duas normas tiveram origem em projetos do Executivo aprovados pelo Congresso Nacional neste mês. A Lei 15.543 destina R$ 520,5 milhões do Orçamento a projetos no âmbito dos fundos de desenvolvimento do Nordeste e do Centro-Oeste e para o pagamento de despesas de quatro ministérios. A norma teve origem no PLN 20/2026, da Presidência da República, relatado pelo deputado AJ Albuquerque (PP-CE). A maior parte dos recursos (97,5%) destina-se ao financiamento de projetos do setor produtivo sob supervisão do Fundo de Desenvolvimento do Nordeste (FDNE) e do ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/19/desenvolvimento-regional-cultura-e-cidadania-contam-com-novos-recursos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-19.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Desenvolvimento regional, cultura e cidadania contam com novos recursos. Duas leis sancionadas pelo presidente Luiz Inácio Lula da Silva asseguram recursos complementares do Orçamento para ações de desenvolvimento regional, cultura e cidadania. As Leis 15.543 e 15.537 foram publicadas no Diário Oficial da União (DOU) nesta quinta-feira (19) e já estão em vigor. As duas normas tiveram origem em projetos do Executivo aprovados pelo Congresso Nacional neste mês. A Lei 15.543 destina R$ 520,5 milhões do Orçamento a projetos no âmbito dos fundos de desenvolvimento do Nordeste e do Centro-Oeste e para o pagamento de despesas de quatro ministérios. A norma teve origem no PLN 20/2026, da Presidência da República, relatado pelo deputado AJ Albuquerque (PP-CE). A maior parte dos recursos (97,5%) destina-se ao financiamento de projetos do setor produtivo sob supervisão do Fundo de Desenvolvimento do Nordeste (FDNE) e do ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-19",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
