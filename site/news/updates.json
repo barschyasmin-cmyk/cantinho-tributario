@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-21T20:22:25+00:00",
-  "lastSuccessfulRun": "2026-12-21T20:22:25+00:00",
+  "checkedAt": "2026-12-22T18:05:56+00:00",
+  "lastSuccessfulRun": "2026-12-22T18:05:56+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -10,8 +10,8 @@
     },
     {
       "org": "STJ",
-      "ok": true,
-      "items": 23
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "org": "STJ · Informativo",
@@ -20,8 +20,8 @@
     },
     {
       "org": "Agência Senado",
-      "ok": true,
-      "items": 12
+      "ok": false,
+      "error": "<urlopen error timed out>"
     }
   ],
   "entries": [
