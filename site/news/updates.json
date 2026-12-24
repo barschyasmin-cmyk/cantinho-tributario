@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-23T18:01:45+00:00",
-  "lastSuccessfulRun": "2026-12-23T18:01:45+00:00",
+  "checkedAt": "2026-12-24T17:51:55+00:00",
+  "lastSuccessfulRun": "2026-12-24T17:51:55+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 21
+      "items": 14
     },
     {
       "org": "STJ · Informativo",
@@ -21,17 +21,149 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 10
+      "items": 9
     }
   ],
   "entries": [
+    {
+      "id": "auto-65183c518e8b56e5",
+      "automated": true,
+      "title": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "checked": "2026-12-24",
+      "addedAt": "2026-12-23T20:06:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Foi publicada nesta quarta-feira (23), no Diário oficial da União, a Lei 15.590, de 2026, que abre crédito suplementar de R$ 3,15 milhões para a Agência Nacional de Águas e Saneamento Básico (ANA). O dinheiro, arrecadado com a cobrança pelo uso da água, será repassado às agências responsáveis pela gestão dos recursos hídricos em sete bacias hidrográficas. Oriunda do PLN 5/2026, projeto de lei aprovado na quinta-feira (17), a lei altera o Orçamento de 2026 para reforçar os repasses às agências responsáveis pela gestão dos recursos hídricos nas bacias. Os valores poderão ser usados em ações como recuperação de nascentes, controle de erosão e estudos de despoluição. O dinheiro vem do cancelamento de recursos do Fundo Nacional de Desenvolvimento da Educação (FNDE) destinados para a poupança de incentivo à permanência e à conclusão do ensino m",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-23.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas. Foi publicada nesta quarta-feira (23), no Diário oficial da União, a Lei 15.590, de 2026, que abre crédito suplementar de R$ 3,15 milhões para a Agência Nacional de Águas e Saneamento Básico (ANA). O dinheiro, arrecadado com a cobrança pelo uso da água, será repassado às agências responsáveis pela gestão dos recursos hídricos em sete bacias hidrográficas. Oriunda do PLN 5/2026, projeto de lei aprovado na quinta-feira (17), a lei altera o Orçamento de 2026 para reforçar os repasses às agências responsáveis pela gestão dos recursos hídricos nas bacias. Os valores poderão ser usados em ações como recuperação de nascentes, controle de erosão e estudos de despoluição. O dinheiro vem do cancelamento de recursos do Fundo Nacional de Desenvolvimento da Educação (FNDE) destinados para a poupança de incentivo à permanência e à conclusão do ensino m",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-23",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-2b56ae63213d7f67",
+      "automated": true,
+      "title": "Lei libera R$ 2,7 milhões para quatro ministérios",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "checked": "2026-12-24",
+      "addedAt": "2026-12-23T19:20:59+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Foi publicada nesta quarta-feira (23), em edição extra do Diário Oficial da União, a lei que libera cerca de R$ 2,76 milhões neste ano para quatro ministérios (Lei 15.593). A norma teve origem no PLN 31/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Os recursos serão distribuídos entre quatro ministérios: o Ministério das Cidades vai receber R$ 1,015 milhão; esses recursos devem ser destinados à contribuição brasileira ao Programa das Nações Unidas para os Assentamentos Humanos (ONU-Habitat); o Ministério do Trabalho e Emprego vai receber R$ 1 milhão, que deverá ser utilizado na ação de Proteção, Reparação e Garantia de Direitos dos Trabalhadores; o Ministério da Agricultura e da Pecuária ficará com R$ 603 mil, que deverá ser usado para contribuir para o Fundo Mundial de Saúde e Bem-Estar da Organização Mundial d",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-libera-r-2-7-milhoes-para-quatro-ministerios",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-23.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Lei libera R$ 2,7 milhões para quatro ministérios. Foi publicada nesta quarta-feira (23), em edição extra do Diário Oficial da União, a lei que libera cerca de R$ 2,76 milhões neste ano para quatro ministérios (Lei 15.593). A norma teve origem no PLN 31/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Os recursos serão distribuídos entre quatro ministérios: o Ministério das Cidades vai receber R$ 1,015 milhão; esses recursos devem ser destinados à contribuição brasileira ao Programa das Nações Unidas para os Assentamentos Humanos (ONU-Habitat); o Ministério do Trabalho e Emprego vai receber R$ 1 milhão, que deverá ser utilizado na ação de Proteção, Reparação e Garantia de Direitos dos Trabalhadores; o Ministério da Agricultura e da Pecuária ficará com R$ 603 mil, que deverá ser usado para contribuir para o Fundo Mundial de Saúde e Bem-Estar da Organização Mundial d",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-23",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-5587e5036f2b0874",
+      "automated": true,
+      "title": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "checked": "2026-12-24",
+      "addedAt": "2026-12-23T18:50:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de outras três comissões, relacionadas aos seguintes temas: violência contra a mulher, refugiados e mudanças climáticas. As comissões mistas têm esse nome porque são formadas por senadores e deputados federais. Proteção de dados e IA A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) será responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas. A Resolução do Congresso Nacional 1/2026, que cria o colegiado",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-23.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Congresso terá comissão sobre proteção de dados e inteligência artificial. O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de outras três comissões, relacionadas aos seguintes temas: violência contra a mulher, refugiados e mudanças climáticas. As comissões mistas têm esse nome porque são formadas por senadores e deputados federais. Proteção de dados e IA A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) será responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas. A Resolução do Congresso Nacional 1/2026, que cria o colegiado",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-23",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-2df792445e1cf4f3",
       "automated": true,
       "title": "Áudio: Projeto aumenta pena para crimes cometidos com uso de máscara",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T15:17:03+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -75,7 +207,7 @@
       "title": "Áudio: Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T14:09:37+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -119,7 +251,7 @@
       "title": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T13:55:27+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -163,7 +295,7 @@
       "title": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T13:39:55+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -207,7 +339,7 @@
       "title": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T13:20:21+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -251,7 +383,7 @@
       "title": "Áudio: Criação do Dia Nacional da Previdência Complementar vai à sanção",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-12-23T12:36:02+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -7511,7 +7643,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7555,7 +7687,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7599,7 +7731,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7951,7 +8083,7 @@
       "title": "STJ No Seu Dia discute nepotismo e exigência de dolo para caracterização de improbidade",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-27T07:45:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7995,7 +8127,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-27T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8039,7 +8171,7 @@
       "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
       "date": "2026-11-27",
       "published": "2026-11-27",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-27T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8875,7 +9007,7 @@
       "title": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-26T20:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8919,7 +9051,7 @@
       "title": "II Jornada pela Equidade Racial do STJ retoma debate sobre racismo institucional e o Sistema de Justiça",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-26T19:19:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -8963,7 +9095,7 @@
       "title": "STJ realiza, nesta sexta-feira (27), audiência pública sobre cartão de crédito consignado",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-26T07:00:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9007,7 +9139,7 @@
       "title": "Arresto de ativos via Sisbajud pode anteceder citação por edital em execução fiscal",
       "date": "2026-11-26",
       "published": "2026-11-26",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-26T06:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9535,7 +9667,7 @@
       "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-25T18:59:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9579,7 +9711,7 @@
       "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-25T08:25:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9623,7 +9755,7 @@
       "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-25T07:50:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -9667,7 +9799,7 @@
       "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
       "date": "2026-11-25",
       "published": "2026-11-25",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "addedAt": "2026-11-25T07:15:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10877,138 +11009,6 @@
       "watch": "Conferir íntegra, vigência e próximos eventos.",
       "sections": {
         "aconteceu": "Agência Senado publicou: Áudio: Participantes de audiência pública pedem atenção ao ensino para quilombolas. Representantes de comunidades quilombolas cobraram em audiência pública na Comissão de Educação e Cultura (CE) nesta terça-feira (24) o fortalecimento das políticas educacionais voltadas a esse segmento da população. O debate, que foi sugerido pela senadora Teresa Leitão (PT-PE), contou com a participação de representantes do governo e de especialistas no tema.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-784f06330692ad29",
-      "automated": true,
-      "title": "Vídeo: CAE pode votar nesta quarta regras para redução do uso de plásticos descartáveis",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-24",
-      "addedAt": "2026-11-24T12:13:45+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Está na pauta da Comissão de Assuntos Econômicos do Senado (CAE), que se reúne nesta quarta-feira (23) a partir das 10h, o projeto de lei que, entre outros objetivos, institui regras para reduzir a poluição causada por plásticos descartáveis (PL 2.524/2022). Veja o vídeo.",
-      "source": "https://www12.senado.leg.br/noticias/videos/2026/11/cae-pode-votar-nesta-quarta-regras-para-reducao-do-uso-de-plasticos-descartaveis",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Vídeo: CAE pode votar nesta quarta regras para redução do uso de plásticos descartáveis. Está na pauta da Comissão de Assuntos Econômicos do Senado (CAE), que se reúne nesta quarta-feira (23) a partir das 10h, o projeto de lei que, entre outros objetivos, institui regras para reduzir a poluição causada por plásticos descartáveis (PL 2.524/2022). Veja o vídeo.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b6b4425ac55e8a6d",
-      "automated": true,
-      "title": "Áudio: Comissão pode votar alívio na contribuição previdenciária dos militares",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-24",
-      "addedAt": "2026-11-24T11:58:53+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Está pronto para votação na Comissão de Assuntos Econômicos (CAE) o relatório do senador Efraim Filho (PL-PB) ao projeto de lei do deputado Cabo Gilberto Silva (PL-PB) que isenta de contribuição previdenciária os militares aposentados e seus pensionistas que recebem até o equivalente ao teto do Regime Geral da Previdência. A cobrança seria feita apenas sobre a parcela que ultrapassar esse valor. De acordo com o senador Efraim, a proposta (PL 1.451/2023) corrige uma distorção histórica.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/comissao-pode-votar-alivio-na-contribuicao-previdenciaria-dos-militares",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Comissão pode votar alívio na contribuição previdenciária dos militares. Está pronto para votação na Comissão de Assuntos Econômicos (CAE) o relatório do senador Efraim Filho (PL-PB) ao projeto de lei do deputado Cabo Gilberto Silva (PL-PB) que isenta de contribuição previdenciária os militares aposentados e seus pensionistas que recebem até o equivalente ao teto do Regime Geral da Previdência. A cobrança seria feita apenas sobre a parcela que ultrapassar esse valor. De acordo com o senador Efraim, a proposta (PL 1.451/2023) corrige uma distorção histórica.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2292cf39c64ab24b",
-      "automated": true,
-      "title": "Áudio: Projeto estimula empresas a custearem medicamentos de funcionários",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-24",
-      "addedAt": "2026-11-24T11:22:50+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Está pronto para votação na Comissão de Assuntos Econômicos (CAE) um projeto (PL 3.079/2024) que permite que empresas ajudem funcionários e dependentes a comprar medicamentos em troca de incentivos fiscais. A proposta do senador Weverton (PDT-MA) prevê a compra de remédios com receita médica. O relator, senador Nelsinho Trad (PSD-MS), sugeriu limitar a R$ 90 mensais por empregado as despesas consideradas para dedução fiscal e destinar parte da arrecadação das apostas ao financiamento do programa.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estimula-empresas-a-custearem-medicamentos-de-funcionarios",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Projeto estimula empresas a custearem medicamentos de funcionários. Está pronto para votação na Comissão de Assuntos Econômicos (CAE) um projeto (PL 3.079/2024) que permite que empresas ajudem funcionários e dependentes a comprar medicamentos em troca de incentivos fiscais. A proposta do senador Weverton (PDT-MA) prevê a compra de remédios com receita médica. O relator, senador Nelsinho Trad (PSD-MS), sugeriu limitar a R$ 90 mensais por empregado as despesas consideradas para dedução fiscal e destinar parte da arrecadação das apostas ao financiamento do programa.",
         "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
         "discussao": "A controvérsia precisa de conferência na fonte integral.",
         "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
