@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-26T16:55:58+00:00",
-  "lastSuccessfulRun": "2026-12-26T16:55:58+00:00",
+  "checkedAt": "2026-12-27T17:28:00+00:00",
+  "lastSuccessfulRun": "2026-12-27T17:28:00+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 8
+      "items": 3
     },
     {
       "org": "STJ · Informativo",
@@ -26,12 +26,100 @@
   ],
   "entries": [
     {
+      "id": "auto-44324cd78bc861d5",
+      "automated": true,
+      "title": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+      "date": "2026-12-27",
+      "published": "2026-12-27",
+      "checked": "2026-12-27",
+      "addedAt": "2026-12-27T15:30:00+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Secretaria de Relações Públicas do Senado realizou, na manhã deste domingo (27), no Congresso Nacional, o ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. Responsável pela organização da cerimônia, a equipe simulou roteiros para dias de sol e de chuva e fez ajustes no posicionamento e na movimentação das autoridades. Pela primeira vez, a posse presidencial será realizada em 5 de janeiro. A sessão solene do Congresso está prevista para as 9h30. A expectativa da organização do evento e do governo do Distrito Federal é que entre 500 mil e 1 milhão de pessoas compareçam à Esplanada dos Ministérios para acompanhar a posse de Lula, que iniciará seu quarto mandato, além das apresentações culturais previstas ao longo do dia. A diretora-geral do Senado, Ilana Trombka, acompanhou o ensaio, qu",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-27.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula. A Secretaria de Relações Públicas do Senado realizou, na manhã deste domingo (27), no Congresso Nacional, o ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. Responsável pela organização da cerimônia, a equipe simulou roteiros para dias de sol e de chuva e fez ajustes no posicionamento e na movimentação das autoridades. Pela primeira vez, a posse presidencial será realizada em 5 de janeiro. A sessão solene do Congresso está prevista para as 9h30. A expectativa da organização do evento e do governo do Distrito Federal é que entre 500 mil e 1 milhão de pessoas compareçam à Esplanada dos Ministérios para acompanhar a posse de Lula, que iniciará seu quarto mandato, além das apresentações culturais previstas ao longo do dia. A diretora-geral do Senado, Ilana Trombka, acompanhou o ensaio, qu",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-27",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-a260a9e0f59c2ebb",
+      "automated": true,
+      "title": "Áudio: Direito a acompanhante para pessoas com deficiência em exames vai ao Plenário",
+      "date": "2026-12-27",
+      "published": "2026-12-27",
+      "checked": "2026-12-27",
+      "addedAt": "2026-12-27T10:44:47+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Plenário do Senado deve votar em regime de urgência o projeto que muda o Estatuto da Pessoa com Deficiência para garantir o direito a acompanhante à pessoa com deficiência em atendimentos, procedimentos e exames médicos. A relatora do PL 2.383/2023 na Comissão de Assuntos Sociais (CAS), senadora Mara Gabrilli (PSD-SP), citou pesquisas que apontam dificuldades de comunicação entre profissionais de saúde e pacientes com deficiência e disse que a medida proporciona mais segurança aos pacientes.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-27.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Direito a acompanhante para pessoas com deficiência em exames vai ao Plenário. O Plenário do Senado deve votar em regime de urgência o projeto que muda o Estatuto da Pessoa com Deficiência para garantir o direito a acompanhante à pessoa com deficiência em atendimentos, procedimentos e exames médicos. A relatora do PL 2.383/2023 na Comissão de Assuntos Sociais (CAS), senadora Mara Gabrilli (PSD-SP), citou pesquisas que apontam dificuldades de comunicação entre profissionais de saúde e pacientes com deficiência e disse que a medida proporciona mais segurança aos pacientes.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-27",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
       "id": "auto-65183c518e8b56e5",
       "automated": true,
       "title": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T20:06:48+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -75,7 +163,7 @@
       "title": "Lei libera R$ 2,7 milhões para quatro ministérios",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T19:20:59+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -119,7 +207,7 @@
       "title": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T18:50:20+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -163,7 +251,7 @@
       "title": "Áudio: Projeto aumenta pena para crimes cometidos com uso de máscara",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T15:17:03+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -207,7 +295,7 @@
       "title": "Áudio: Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T14:09:37+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -251,7 +339,7 @@
       "title": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T13:55:27+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -295,7 +383,7 @@
       "title": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
       "date": "2026-12-23",
       "published": "2026-12-23",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-12-23T13:39:55+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -7643,7 +7731,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7687,7 +7775,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7731,7 +7819,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10921,94 +11009,6 @@
       "watch": "Conferir íntegra, vigência e próximos eventos.",
       "sections": {
         "aconteceu": "Agência Senado publicou: Aprovado projeto que tipifica crime de tráfico de animais silvestres. O Senado aprovou nesta terça-feira (24) projeto de lei que cria um tipo de crime específico para o tráfico de animais silvestres e aumenta as penas para delitos contra a fauna. O PL 5.809/2025 altera a Lei de Crimes Ambientais e estabelece punições mais rigorosas para quem participa da captura, do transporte e da comercialização ilegal de animais. A proposta considera crime vender, oferecer à venda, trocar, exportar, importar, adquirir, guardar, manter em cativeiro ou transportar ovos, larvas e animais da fauna silvestre ou exótica, inclusive aquática, sem autorização dos órgãos competentes. A pena prevista é de dois a cinco anos de reclusão, além de multa. A punição também alcança atividades relacionadas a substâncias, princípios ativos e material genético derivados desses animais, determina o texto, que segue para sanção presidencial. A",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-14f72c023a2c8420",
-      "automated": true,
-      "title": "Aprovados pelo Senado 4 cargos de desembargador no TRT de Goiás",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T23:27:43+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado aprovou nesta terça-feira (24) o PL 4.921/2026, que amplia de 14 para 18 o número de desembargadores do Tribunal Regional do Trabalho da 18ª Região (TRT-18), com sede em Goiânia (GO). Com a aprovação pelo Senado, o projeto segue para sanção presidencial. De iniciativa do Tribunal Superior do Trabalho (TST), a proposta busca adequar a estrutura do tribunal ao crescimento da demanda por julgamentos em segunda instância. Segundo o TST, a mudança não aumenta despesas, porque o projeto transforma sete cargos de juiz do trabalho substituto, vagos desde 2018 e sem previsão de preenchimento, em quatro de desembargador O texto também prevê a criação de cinco cargos em comissão e três funções comissionadas para estruturar os novos gabinetes. A justificativa do TST aponta o crescimento expressivo do número de processos que chegam ao tribuna",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/24/aprovados-pelo-senado-4-cargos-de-desembargador-no-trt-de-goias",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Aprovados pelo Senado 4 cargos de desembargador no TRT de Goiás. O Senado aprovou nesta terça-feira (24) o PL 4.921/2026, que amplia de 14 para 18 o número de desembargadores do Tribunal Regional do Trabalho da 18ª Região (TRT-18), com sede em Goiânia (GO). Com a aprovação pelo Senado, o projeto segue para sanção presidencial. De iniciativa do Tribunal Superior do Trabalho (TST), a proposta busca adequar a estrutura do tribunal ao crescimento da demanda por julgamentos em segunda instância. Segundo o TST, a mudança não aumenta despesas, porque o projeto transforma sete cargos de juiz do trabalho substituto, vagos desde 2018 e sem previsão de preenchimento, em quatro de desembargador O texto também prevê a criação de cinco cargos em comissão e três funções comissionadas para estruturar os novos gabinetes. A justificativa do TST aponta o crescimento expressivo do número de processos que chegam ao tribuna",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-41e1d77b68bd10fb",
-      "automated": true,
-      "title": "Áudio: Participantes de audiência pública pedem atenção ao ensino para quilombolas",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T22:53:35+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Representantes de comunidades quilombolas cobraram em audiência pública na Comissão de Educação e Cultura (CE) nesta terça-feira (24) o fortalecimento das políticas educacionais voltadas a esse segmento da população. O debate, que foi sugerido pela senadora Teresa Leitão (PT-PE), contou com a participação de representantes do governo e de especialistas no tema.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/participantes-de-audiencia-publica-pedem-atencao-ao-ensino-para-quilombolas",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Participantes de audiência pública pedem atenção ao ensino para quilombolas. Representantes de comunidades quilombolas cobraram em audiência pública na Comissão de Educação e Cultura (CE) nesta terça-feira (24) o fortalecimento das políticas educacionais voltadas a esse segmento da população. O debate, que foi sugerido pela senadora Teresa Leitão (PT-PE), contou com a participação de representantes do governo e de especialistas no tema.",
         "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
         "discussao": "A controvérsia precisa de conferência na fonte integral.",
         "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
