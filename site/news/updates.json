@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-27T17:28:00+00:00",
-  "lastSuccessfulRun": "2026-12-27T17:28:00+00:00",
+  "checkedAt": "2026-12-28T21:37:22+00:00",
+  "lastSuccessfulRun": "2026-12-28T21:37:22+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -21,10 +21,450 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 9
+      "items": 10
     }
   ],
   "entries": [
+    {
+      "id": "auto-7dda05b25c901b30",
+      "automated": true,
+      "title": "Presidente da CRE prega diálogo após ataque dos EUA a Cuba",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T17:41:08+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente com o senador Chris Coons, futuro presidente da comissão de relações exteriores do Senado americano — disse Nelsinho Trad. O senador disse que buscará entender como o Congresso dos EUA atuará diante da nova crise, quais as perspectivas de contenção do conflito e os possíveis efeitos para os países da América Latina. Outros senadores reagiram pelas r",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Presidente da CRE prega diálogo após ataque dos EUA a Cuba. Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente com o senador Chris Coons, futuro presidente da comissão de relações exteriores do Senado americano — disse Nelsinho Trad. O senador disse que buscará entender como o Congresso dos EUA atuará diante da nova crise, quais as perspectivas de contenção do conflito e os possíveis efeitos para os países da América Latina. Outros senadores reagiram pelas r",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e922723ddfc94b3c",
+      "automated": true,
+      "title": "Áudio: CCT analisa projeto de combate à violência digital contra mulheres",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T17:38:05+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet (PL 2/2026). Ouça o áudio.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: CCT analisa projeto de combate à violência digital contra mulheres. Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet (PL 2/2026). Ouça o áudio.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-d1e6d4b5e6948346",
+      "automated": true,
+      "title": "Áudio: Votação de recursos da segurança pública para guardas municipais fica para 2027",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T16:29:49+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "A Comissão de Segurança Pública (CSP) adiou a votação de dois projetos de lei que buscam destinar parte dos recursos do Fundo Nacional de Segurança Pública para a criação ou reestruturação de guardas municipais (PL 2.380/2025 e PL 2.413/2025). O texto que engloba as propostas deve ser votado em 2027 e determina que a verba será voltada ao policiamento comunitário, à mediação de conflitos, à justiça restaurativa e à cultura da paz.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/votacao-de-recursos-da-seguranca-publica-para-guardas-municipais-fica-para-2027",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Votação de recursos da segurança pública para guardas municipais fica para 2027. A Comissão de Segurança Pública (CSP) adiou a votação de dois projetos de lei que buscam destinar parte dos recursos do Fundo Nacional de Segurança Pública para a criação ou reestruturação de guardas municipais (PL 2.380/2025 e PL 2.413/2025). O texto que engloba as propostas deve ser votado em 2027 e determina que a verba será voltada ao policiamento comunitário, à mediação de conflitos, à justiça restaurativa e à cultura da paz.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-9c37056160edcf30",
+      "automated": true,
+      "title": "Áudio: Congresso tem ensaio geral para posse presidencial",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T16:25:53+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O ensaio geral para a posse do presidente e do vice-presidente da República foi realizado no domingo (27), no Congresso Nacional. Servidores do Senado Federal e da Câmara dos Deputados interpretaram as autoridades que vão participar da cerimônia e simularam todas as etapas do evento, desde a chegada do presidente eleito ao Palácio do Congresso. O ensaio contou também com a participação de profissionais do Palácio do Planalto, do Itamaraty e das Forças Armadas.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-tem-ensaio-geral-para-posse-presidencial",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Congresso tem ensaio geral para posse presidencial. O ensaio geral para a posse do presidente e do vice-presidente da República foi realizado no domingo (27), no Congresso Nacional. Servidores do Senado Federal e da Câmara dos Deputados interpretaram as autoridades que vão participar da cerimônia e simularam todas as etapas do evento, desde a chegada do presidente eleito ao Palácio do Congresso. O ensaio contou também com a participação de profissionais do Palácio do Planalto, do Itamaraty e das Forças Armadas.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-659f48853b1d394b",
+      "automated": true,
+      "title": "Áudio: Presidente da CRE defende diálogo com Parlamento dos EUA após ataque a Cuba",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T15:53:19+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), disse que vai buscar informações junto a parlamentares norte-americanos sobre os desdobramentos do ataque dos Estados Unidos a Cuba, na manhã desta segunda-feira (28). O senador afirmou que recorrerá aos canais de diálogo estabelecidos com Washington durante a discussão do tarifaço. Nelsinho quer avaliar os possíveis impactos da crise sobre a América Latina.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/presidente-da-cre-defende-dialogo-com-parlamento-dos-eua-apos-ataque-a-cuba",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Presidente da CRE defende diálogo com Parlamento dos EUA após ataque a Cuba. O presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), disse que vai buscar informações junto a parlamentares norte-americanos sobre os desdobramentos do ataque dos Estados Unidos a Cuba, na manhã desta segunda-feira (28). O senador afirmou que recorrerá aos canais de diálogo estabelecidos com Washington durante a discussão do tarifaço. Nelsinho quer avaliar os possíveis impactos da crise sobre a América Latina.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-e2bbfb0b93444541",
+      "automated": true,
+      "title": "Vetada inclusão de equoterapia entre práticas terapêuticas do SUS",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T15:36:25+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). O PL 3.446/2029, aprovado no Senado em 2 de dezembro, permite que o Ministério da Saúde inclua a prática na Política Nacional de Práticas Integrativas e Complementares (PNPIC), além de estabelecer a possibilidade de parcerias com entidades públicas e privadas para oferecer o tratamento. O projeto altera a Lei 13.830, de 2019, que regulamenta a prática da equoterapia no país. Na mensagem de veto, o presidente argumentou que, ouvido o Ministério da Saúde, o posicionamento é de que a proposição legislativa contraria o interesse público. Isso porque \"ao prever a inclusão da equoterapia na Política Nacional de Práticas Integrativas e Complem",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Vetada inclusão de equoterapia entre práticas terapêuticas do SUS. O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). O PL 3.446/2029, aprovado no Senado em 2 de dezembro, permite que o Ministério da Saúde inclua a prática na Política Nacional de Práticas Integrativas e Complementares (PNPIC), além de estabelecer a possibilidade de parcerias com entidades públicas e privadas para oferecer o tratamento. O projeto altera a Lei 13.830, de 2019, que regulamenta a prática da equoterapia no país. Na mensagem de veto, o presidente argumentou que, ouvido o Ministério da Saúde, o posicionamento é de que a proposição legislativa contraria o interesse público. Isso porque \"ao prever a inclusão da equoterapia na Política Nacional de Práticas Integrativas e Complem",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-5a034a84e0fbdc52",
+      "automated": true,
+      "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T14:19:01+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua publicação. A norma determina que o símbolo deverá ficar em local visível ao público em espaços acessíveis a pessoas com deficiência e em serviços que possam ser por elas utilizados. A legislação também proíbe alterações no desenho oficial ou a inclusão de outros elementos. A lei restringe o uso do símbolo à identificação de locais e serviços habilitados ao uso por pessoas com deficiência ou à indicação de prioridade no atendimento. A medida busca padronizar a identificação dos espaços e serviços destinados a esse público. Criado em 2017 pelo Instituto Nacional da ",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular. Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua publicação. A norma determina que o símbolo deverá ficar em local visível ao público em espaços acessíveis a pessoas com deficiência e em serviços que possam ser por elas utilizados. A legislação também proíbe alterações no desenho oficial ou a inclusão de outros elementos. A lei restringe o uso do símbolo à identificação de locais e serviços habilitados ao uso por pessoas com deficiência ou à indicação de prioridade no atendimento. A medida busca padronizar a identificação dos espaços e serviços destinados a esse público. Criado em 2017 pelo Instituto Nacional da ",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-0c1382a4af4f441a",
+      "automated": true,
+      "title": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T13:04:12+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que desestabilizaram a economia mundial, do tarifaço dos Estados Unidos, das eleições gerais e de um dos maiores juros do planeta, o Senado respondeu com a aprovação de matérias estruturais e emergenciais para a economia do país. Ao longo do ano, os senadores aprovaram matérias de incentivo à produção e à inovação, de apoio aos pequenos negócios e de proteção do poder de compra das famílias de baixa renda. O microempreendedor individual (MEI) ganhou um novo teto de faturamento, a chamada taxa das blusinhas foi zerada e os datacenters nacionais ganharam incentivos. Contas públicas No fim do ano, o Orçamento de 2027 foi aprovado junto com medidas de ajuste fiscal, de con",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Em ano de eleições e tarifaço, Senado vota medidas para a economia. O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que desestabilizaram a economia mundial, do tarifaço dos Estados Unidos, das eleições gerais e de um dos maiores juros do planeta, o Senado respondeu com a aprovação de matérias estruturais e emergenciais para a economia do país. Ao longo do ano, os senadores aprovaram matérias de incentivo à produção e à inovação, de apoio aos pequenos negócios e de proteção do poder de compra das famílias de baixa renda. O microempreendedor individual (MEI) ganhou um novo teto de faturamento, a chamada taxa das blusinhas foi zerada e os datacenters nacionais ganharam incentivos. Contas públicas No fim do ano, o Orçamento de 2027 foi aprovado junto com medidas de ajuste fiscal, de con",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f728cb2141c0be19",
+      "automated": true,
+      "title": "Áudio: Integração de prontuários das redes pública e privada vai à sanção",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T12:29:57+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Seguiu para sanção presidencial o projeto aprovado pelo Senado que regulamenta a chamada Rede Nacional de Dados em Saúde e unifica, de forma gradual, prontuários das redes pública e privada nas plataformas SUS Digital (PL 6.285/2026 – substitutivo da Câmara dos Deputados). O objetivo da integração é evitar que o paciente tenha problemas ao perder exames ou precise repetir o histórico médico a cada consulta. Isso possibilitará aos médicos e demais profissionais de saúde dar continuidade ao tratamento de seus pacientes sem perda de tempo, de recursos e, muitas vezes, de oportunidades terapêuticas.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Integração de prontuários das redes pública e privada vai à sanção. Seguiu para sanção presidencial o projeto aprovado pelo Senado que regulamenta a chamada Rede Nacional de Dados em Saúde e unifica, de forma gradual, prontuários das redes pública e privada nas plataformas SUS Digital (PL 6.285/2026 – substitutivo da Câmara dos Deputados). O objetivo da integração é evitar que o paciente tenha problemas ao perder exames ou precise repetir o histórico médico a cada consulta. Isso possibilitará aos médicos e demais profissionais de saúde dar continuidade ao tratamento de seus pacientes sem perda de tempo, de recursos e, muitas vezes, de oportunidades terapêuticas.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-f3a08424b61448ec",
+      "automated": true,
+      "title": "Áudio: Derrubada de vetos garante recursos do Fust para inclusão digital",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "checked": "2026-12-28",
+      "addedAt": "2026-12-28T12:14:44+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão ser bloqueados para atender a emergências financeiras. Com a derrubada dos vetos da Presidência da República ao PLP 230/2025, o Congresso Nacional garantiu que esses recursos sejam usados para melhorar o acesso à internet nas escolas públicas, especialmente em áreas rurais e periferias. Volta a valer, também, a prorrogação até 2031 da redução em até 50% da contribuição ao Fust pelas operadoras que investirem recursos próprios em programas do fundo.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-28.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Derrubada de vetos garante recursos do Fust para inclusão digital. Os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão ser bloqueados para atender a emergências financeiras. Com a derrubada dos vetos da Presidência da República ao PLP 230/2025, o Congresso Nacional garantiu que esses recursos sejam usados para melhorar o acesso à internet nas escolas públicas, especialmente em áreas rurais e periferias. Volta a valer, também, a prorrogação até 2031 da redução em até 50% da contribuição ao Fust pelas operadoras que investirem recursos próprios em programas do fundo.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-28",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-44324cd78bc861d5",
       "automated": true,
@@ -7731,7 +8171,7 @@
       "title": "STJ alerta para golpe com falso atendimento judicial pelo WhatsApp",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "addedAt": "2026-11-30T18:03:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7775,7 +8215,7 @@
       "title": "Enfam completa 20 anos de contribuição à formação da magistratura brasileira",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "addedAt": "2026-11-30T11:11:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -7819,7 +8259,7 @@
       "title": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
       "date": "2026-11-30",
       "published": "2026-11-30",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "addedAt": "2026-11-30T07:10:00+00:00",
       "org": "STJ",
       "trib": "A identificar",
@@ -10580,446 +11020,6 @@
       "timeline": [
         [
           "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-352113ea12d4ff1c",
-      "automated": true,
-      "title": "Áudio: Senado analisa regras para uso da inteligência artificial na saúde",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-25T11:26:21+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Está pronto para votação na Comissão de Assuntos Sociais (CAS) um projeto (PL 931/2026) que estabelece princípios éticos, requisitos de transparência e mecanismos de controle para a utilização da inteligência artificial na saúde. De autoria da senadora Dra. Eudócia (PSDB-AL), a proposta recebeu relatório favorável da senadora Damares Alves (Republicanos-DF).",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-analisa-regras-para-uso-da-inteligencia-artificial-na-saude",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Senado analisa regras para uso da inteligência artificial na saúde. Está pronto para votação na Comissão de Assuntos Sociais (CAS) um projeto (PL 931/2026) que estabelece princípios éticos, requisitos de transparência e mecanismos de controle para a utilização da inteligência artificial na saúde. De autoria da senadora Dra. Eudócia (PSDB-AL), a proposta recebeu relatório favorável da senadora Damares Alves (Republicanos-DF).",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-15eae879a0f0178c",
-      "automated": true,
-      "title": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-12-23",
-      "addedAt": "2026-11-24T12:19:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-abre-inscricoes-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial. STJ abre inscrições para o seminário internacional sobre crédito público e crise empresarial",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-8a868fd8e5cd8a42",
-      "automated": true,
-      "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-12-23",
-      "addedAt": "2026-11-24T09:21:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Presidente-do-STJ-e-do-CJF-lamenta-partida-do-jurista-Fabio-Konder-Comparato.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato. Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-3c69fea4aca347a3",
-      "automated": true,
-      "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-12-23",
-      "addedAt": "2026-11-24T09:00:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-realiza--nesta-quarta-feira--25---audiencia-publica-sobre-cessao-de-precatorios-previdenciarios.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários. STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-4f02ea31ac125b27",
-      "automated": true,
-      "title": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-12-23",
-      "addedAt": "2026-11-24T08:20:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-Noticias-destaca-decisao-sobre-a-exigencia-de-presenca-obrigatoria-de-farmaceutico-em-farmacias-.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias. STJ Notícias destaca decisão sobre a exigência de presença obrigatória de farmacêutico em farmácias",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-612494448fca92d1",
-      "automated": true,
-      "title": "STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-12-23",
-      "addedAt": "2026-11-24T06:50:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Colegiado tornou desembargadora ré após analisar denúncia sobre o recebimento de vantagem indevida para favorecer empresa agrícola. O caso envolve uma ação judicial com valores de aproximadamente R$ 10 milhões.",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-recebe-nova-denuncia-contra-desembargadora-do-TJBA-no-ambito-da-Operacao-Faroeste.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ recebe nova denúncia contra desembargadora do TJBA no âmbito da Operação Faroeste. Colegiado tornou desembargadora ré após analisar denúncia sobre o recebimento de vantagem indevida para favorecer empresa agrícola. O caso envolve uma ação judicial com valores de aproximadamente R$ 10 milhões.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b2f7d48af375a71a",
-      "automated": true,
-      "title": "Senado aprova Plano Nacional de Cultura para os próximos 10 anos",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T23:56:23+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Após dois anos sem plano em vigor, o Brasil terá um novo Plano Nacional de Cultura (PNC), que vai orientar as políticas culturais do país nos próximos dez anos. O Plenário do Senado aprovou nesta terça-feira (24) o PL 5.894/2025, que segue para sanção presidencial. A proposta foi apresentada pela Presidência da República e aprovada pela Câmara no começo de setembro. O texto traz princípios, diretrizes e objetivos para a cultura, com metas, ações, indicadores e mecanismos de participação social e de acompanhamento dos resultados. A partir de 2028, estados e municípios só receberão recursos da Política Nacional Aldir Blanc de Fomento à Cultura se tiverem aderido ao Sistema Nacional de Cultura (SNC). A ministra da Cultura, Margareth Menezes, acompanhou a discussão e a votação no Plenário. Princípios O plano servirá para incentivar o desenvol",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/24/senado-aprova-plano-nacional-de-cultura-para-os-proximos-10-anos",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senado aprova Plano Nacional de Cultura para os próximos 10 anos. Após dois anos sem plano em vigor, o Brasil terá um novo Plano Nacional de Cultura (PNC), que vai orientar as políticas culturais do país nos próximos dez anos. O Plenário do Senado aprovou nesta terça-feira (24) o PL 5.894/2025, que segue para sanção presidencial. A proposta foi apresentada pela Presidência da República e aprovada pela Câmara no começo de setembro. O texto traz princípios, diretrizes e objetivos para a cultura, com metas, ações, indicadores e mecanismos de participação social e de acompanhamento dos resultados. A partir de 2028, estados e municípios só receberão recursos da Política Nacional Aldir Blanc de Fomento à Cultura se tiverem aderido ao Sistema Nacional de Cultura (SNC). A ministra da Cultura, Margareth Menezes, acompanhou a discussão e a votação no Plenário. Princípios O plano servirá para incentivar o desenvol",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-a4782683f7da6f14",
-      "automated": true,
-      "title": "Participantes de oficina legislativa serão premiados em sessão especial",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T23:49:28+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado fará sessão especial destinada à premiação da Oficina Legislativa 2026, iniciativa promovida pelo Senado Federal por meio do Programa e-Cidadania. O requerimento para a sessão (RQS 750/2026) foi aprovado pelo Plenário nesta terça-feira (24). Criada em 2020, a Oficina Legislativa tem o objetivo de aproximar estudantes do processo legislativo brasileiro, promovendo a educação política, o pensamento crítico e a participação democrática. A iniciativa contempla estudantes da educação básica, do ensino técnico e do ensino superior, bem como diferentes modalidades de ensino. As atividades proporcionam uma experiência prática sobre o funcionamento do Poder Legislativo e permitem que os participantes compreendam as etapas de elaboração das leis. Em 2026, foi lançada a primeira edição da Premiação da Oficina Legislativa destinada a estudan",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/24/participantes-de-oficina-legislativa-serao-premiados-em-sessao-especial",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Participantes de oficina legislativa serão premiados em sessão especial. O Senado fará sessão especial destinada à premiação da Oficina Legislativa 2026, iniciativa promovida pelo Senado Federal por meio do Programa e-Cidadania. O requerimento para a sessão (RQS 750/2026) foi aprovado pelo Plenário nesta terça-feira (24). Criada em 2020, a Oficina Legislativa tem o objetivo de aproximar estudantes do processo legislativo brasileiro, promovendo a educação política, o pensamento crítico e a participação democrática. A iniciativa contempla estudantes da educação básica, do ensino técnico e do ensino superior, bem como diferentes modalidades de ensino. As atividades proporcionam uma experiência prática sobre o funcionamento do Poder Legislativo e permitem que os participantes compreendam as etapas de elaboração das leis. Em 2026, foi lançada a primeira edição da Premiação da Oficina Legislativa destinada a estudan",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-dd9027206fd622e4",
-      "automated": true,
-      "title": "Senado vai analisar uso mais amplo da linguagem braile no cotidiano",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T23:33:02+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado vai avaliar um projeto de lei que prevê o uso do braile em uma série de situações rotineiras enfrentadas pelas pessoas com deficiência visual, como nos terminais de transporte coletivo, nas ruas, nos edifícios em geral e em medicamentos (na caixa e na bula). Do deputado Guilherme Uchoa (PSB-PE), o projeto que trata do assunto (PL 272/2023) foi aprovado na Câmara dos Deputados e aguarda envio às comissões do Senado para análise. Conforme prevê a matéria, o braile também deverá ser usado, obrigatoriamente, nas certidões de registro civil, como de nascimento, e nos documentos de registro de imóveis. Será usado ainda em sentenças de separação judicial, convenções pré-nupciais e documentos de regime de partilha de bens. Os cartórios não poderão cobrar taxas adicionais pelo serviço e terão 180 dias para se adaptar às medidas. Ainda con",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/24/senado-vai-analisar-uso-mais-amplo-da-linguagem-braile-no-cotidiano",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Senado vai analisar uso mais amplo da linguagem braile no cotidiano. O Senado vai avaliar um projeto de lei que prevê o uso do braile em uma série de situações rotineiras enfrentadas pelas pessoas com deficiência visual, como nos terminais de transporte coletivo, nas ruas, nos edifícios em geral e em medicamentos (na caixa e na bula). Do deputado Guilherme Uchoa (PSB-PE), o projeto que trata do assunto (PL 272/2023) foi aprovado na Câmara dos Deputados e aguarda envio às comissões do Senado para análise. Conforme prevê a matéria, o braile também deverá ser usado, obrigatoriamente, nas certidões de registro civil, como de nascimento, e nos documentos de registro de imóveis. Será usado ainda em sentenças de separação judicial, convenções pré-nupciais e documentos de regime de partilha de bens. Os cartórios não poderão cobrar taxas adicionais pelo serviço e terão 180 dias para se adaptar às medidas. Ainda con",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-bb99e7645dacddc7",
-      "automated": true,
-      "title": "Aprovado projeto que tipifica crime de tráfico de animais silvestres",
-      "date": "2026-11-24",
-      "published": "2026-11-24",
-      "checked": "2026-11-25",
-      "addedAt": "2026-11-24T23:31:49+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O Senado aprovou nesta terça-feira (24) projeto de lei que cria um tipo de crime específico para o tráfico de animais silvestres e aumenta as penas para delitos contra a fauna. O PL 5.809/2025 altera a Lei de Crimes Ambientais e estabelece punições mais rigorosas para quem participa da captura, do transporte e da comercialização ilegal de animais. A proposta considera crime vender, oferecer à venda, trocar, exportar, importar, adquirir, guardar, manter em cativeiro ou transportar ovos, larvas e animais da fauna silvestre ou exótica, inclusive aquática, sem autorização dos órgãos competentes. A pena prevista é de dois a cinco anos de reclusão, além de multa. A punição também alcança atividades relacionadas a substâncias, princípios ativos e material genético derivados desses animais, determina o texto, que segue para sanção presidencial. A",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/24/aprovado-projeto-que-tipifica-crime-de-trafico-de-animais-silvestres",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-24.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Aprovado projeto que tipifica crime de tráfico de animais silvestres. O Senado aprovou nesta terça-feira (24) projeto de lei que cria um tipo de crime específico para o tráfico de animais silvestres e aumenta as penas para delitos contra a fauna. O PL 5.809/2025 altera a Lei de Crimes Ambientais e estabelece punições mais rigorosas para quem participa da captura, do transporte e da comercialização ilegal de animais. A proposta considera crime vender, oferecer à venda, trocar, exportar, importar, adquirir, guardar, manter em cativeiro ou transportar ovos, larvas e animais da fauna silvestre ou exótica, inclusive aquática, sem autorização dos órgãos competentes. A pena prevista é de dois a cinco anos de reclusão, além de multa. A punição também alcança atividades relacionadas a substâncias, princípios ativos e material genético derivados desses animais, determina o texto, que segue para sanção presidencial. A",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-24",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
