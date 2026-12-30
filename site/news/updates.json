@@ -1,7 +1,7 @@
 {
   "kind": "official-publication-feed",
-  "checkedAt": "2026-12-29T18:58:45+00:00",
-  "lastSuccessfulRun": "2026-12-29T18:58:45+00:00",
+  "checkedAt": "2026-12-30T23:27:32+00:00",
+  "lastSuccessfulRun": "2026-12-30T23:27:32+00:00",
   "sources": [
     {
       "org": "Receita Federal",
@@ -11,7 +11,7 @@
     {
       "org": "STJ",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "org": "STJ · Informativo",
@@ -21,17 +21,369 @@
     {
       "org": "Agência Senado",
       "ok": true,
-      "items": 12
+      "items": 11
     }
   ],
   "entries": [
+    {
+      "id": "auto-d080e9cb08cf7705",
+      "automated": true,
+      "title": "Copa Feminina de 2027 terá isenções de tributos federais",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T20:08:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil. As isenções e suspensões de tributos federais previstas são destinadas à Federação Internacional de Futebol (Fifa), a suas subsidiárias e às confederações e associações filiadas a ela; à Confederação Brasileira de Futebol (CBF); e a prestadores de serviços e empresas contratadas para o evento. Sancionada pelo presidente Luiz Inácio Lula da Silva, a lei foi publicada no Diário Oficial da União desta quarta-feira (30). Entre os tributos isentos estão: Imposto de Renda (IR), Imposto sobre Operações Financeiras (IOF), Imposto sobre Produtos Industrializados (IPI), Contribuição Social sobre o Lucro Líquido (CSLL), PIS/Pasep e Cofins. Jogadoras, árbitros, voluntários e integrantes d",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Copa Feminina de 2027 terá isenções de tributos federais. Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil. As isenções e suspensões de tributos federais previstas são destinadas à Federação Internacional de Futebol (Fifa), a suas subsidiárias e às confederações e associações filiadas a ela; à Confederação Brasileira de Futebol (CBF); e a prestadores de serviços e empresas contratadas para o evento. Sancionada pelo presidente Luiz Inácio Lula da Silva, a lei foi publicada no Diário Oficial da União desta quarta-feira (30). Entre os tributos isentos estão: Imposto de Renda (IR), Imposto sobre Operações Financeiras (IOF), Imposto sobre Produtos Industrializados (IPI), Contribuição Social sobre o Lucro Líquido (CSLL), PIS/Pasep e Cofins. Jogadoras, árbitros, voluntários e integrantes d",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-5c7049611cc30f69",
+      "automated": true,
+      "title": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T19:20:20+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Foi publicada nesta quarta-feira (30) a Lei 15.619, de 2026, que exige alerta público imediato — em celulares — nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (PcDs). Batizado de Alerta Pri, o aviso deve ser enviado de forma gratuita pelas empresas de telefonia móvel aos usuários que estiverem na região do desaparecimento. O governo deverá firmar convênios com operadoras de telefonia e provedores de aplicações de internet (especialmente no que se refere a serviços de mensagens e redes sociais) para a emissão dos alertas. A coordenação, a validação e a autorização dos avisos ficarão a cargo de autoridade designada pelo Poder Executivo. O objetivo é padronizar as informações, evitar falsas comunicações e impedir o uso indevido do sistema. Para tornar o alerta obrigatório, a nova norma altera o Estat",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs. Foi publicada nesta quarta-feira (30) a Lei 15.619, de 2026, que exige alerta público imediato — em celulares — nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (PcDs). Batizado de Alerta Pri, o aviso deve ser enviado de forma gratuita pelas empresas de telefonia móvel aos usuários que estiverem na região do desaparecimento. O governo deverá firmar convênios com operadoras de telefonia e provedores de aplicações de internet (especialmente no que se refere a serviços de mensagens e redes sociais) para a emissão dos alertas. A coordenação, a validação e a autorização dos avisos ficarão a cargo de autoridade designada pelo Poder Executivo. O objetivo é padronizar as informações, evitar falsas comunicações e impedir o uso indevido do sistema. Para tornar o alerta obrigatório, a nova norma altera o Estat",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-fe2d23b54ccd16f7",
+      "automated": true,
+      "title": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T17:59:32+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características construtivas e técnicas dos veículos, sem prejuízo das demais normas de segurança e saúde no trabalho. A Lei 15.618, de 2026, que altera o Código de Trânsito Brasileiro (CTB), foi publicada no Diário Oficial da União (DOU) desta quarta-feira (30) e já está em vigor. A norma teve origem no Projeto de Lei (PL) 1.134/2025, do deputado federal Reginaldo Lopes (PT-MG), aprovado pelo Senado em 8 de dezembro, sob a relatoria do senador Laércio Oliveira (PP-SE). Segundo o relator, a medida é especialmente relevante para o setor agro",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Novos parâmetros de segurança para motoristas profissionais entram em vigor. O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características construtivas e técnicas dos veículos, sem prejuízo das demais normas de segurança e saúde no trabalho. A Lei 15.618, de 2026, que altera o Código de Trânsito Brasileiro (CTB), foi publicada no Diário Oficial da União (DOU) desta quarta-feira (30) e já está em vigor. A norma teve origem no Projeto de Lei (PL) 1.134/2025, do deputado federal Reginaldo Lopes (PT-MG), aprovado pelo Senado em 8 de dezembro, sob a relatoria do senador Laércio Oliveira (PP-SE). Segundo o relator, a medida é especialmente relevante para o setor agro",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-0fe881ea22d7f28a",
+      "automated": true,
+      "title": "Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T14:17:48+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Em 23 reuniões ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias. Foram propostas de emenda à Constituição, projetos de lei, projetos de resolução e indicações de autoridade. Entre os destaques, a aprovação das PECs da Segurança Pública (PEC 18/2025) e do fim da jornada 6X1 (PEC 221/2019) e a rejeição da PEC da Blindagem (PEC 3/2021).",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026. Em 23 reuniões ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias. Foram propostas de emenda à Constituição, projetos de lei, projetos de resolução e indicações de autoridade. Entre os destaques, a aprovação das PECs da Segurança Pública (PEC 18/2025) e do fim da jornada 6X1 (PEC 221/2019) e a rejeição da PEC da Blindagem (PEC 3/2021).",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-6c7d80d87a57c987",
+      "automated": true,
+      "title": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T14:16:06+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) de terça-feira (29). A Lei 15.616, de 2026, entra em vigor um ano após a publicação e tem origem no projeto de lei (PL) 2.331/2022, do senador Nelsinho Trad (PSD-MS), aprovado pelo Senado em 9 de dezembro, com relatório do senador Eduardo Gomes (PL-TO). A legislação abrange serviços de vídeo sob demanda, como a Netflix, plataformas de compartilhamento de vídeos, como YouTube e TikTok, e serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham s",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Sancionada com vetos lei que regulamenta serviços de streaming no Brasil. As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) de terça-feira (29). A Lei 15.616, de 2026, entra em vigor um ano após a publicação e tem origem no projeto de lei (PL) 2.331/2022, do senador Nelsinho Trad (PSD-MS), aprovado pelo Senado em 9 de dezembro, com relatório do senador Eduardo Gomes (PL-TO). A legislação abrange serviços de vídeo sob demanda, como a Netflix, plataformas de compartilhamento de vídeos, como YouTube e TikTok, e serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham s",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-cf5f2216ea59ca99",
+      "automated": true,
+      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T12:45:14+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29). O projeto que deu origem à nova lei (PL 3402/2026) é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção. A norma altera a Lei 13.483, de 2017, para prorrogar de 2026 para 2030 o prazo de remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em lin",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Incentivo à inovação pelo BNDES é prorrogado até 2030. Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29). O projeto que deu origem à nova lei (PL 3402/2026) é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção. A norma altera a Lei 13.483, de 2017, para prorrogar de 2026 para 2030 o prazo de remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em lin",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-69d867a23423a20d",
+      "automated": true,
+      "title": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T12:06:55+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República, respectivamente, no dia 5 de janeiro de 2027. Além da nova data, serão novidades o horário da cerimônia, às 9h30, e a possibilidade de o público ver de perto a passagem em revista às tropas em frente ao Congresso Nacional. A mudança de data foi estabelecida pela Emenda Constitucional 111, promulgada pelo Congresso Nacional em 2021, com o objetivo de evitar conflitos com as comemorações de ano-novo, facilitar a presença de autoridades estrangeiras e permitir que os governadores dos estados participem da posse presidencial. Antes, o presidente da República e os governadores assumiam seus cargos no mesmo dia, 1º de janeiro, o que dificultava a presença dessas autoridades no evento em Brasília. A partir de 2027, a pos",
+      "source": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro. Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República, respectivamente, no dia 5 de janeiro de 2027. Além da nova data, serão novidades o horário da cerimônia, às 9h30, e a possibilidade de o público ver de perto a passagem em revista às tropas em frente ao Congresso Nacional. A mudança de data foi estabelecida pela Emenda Constitucional 111, promulgada pelo Congresso Nacional em 2021, com o objetivo de evitar conflitos com as comemorações de ano-novo, facilitar a presença de autoridades estrangeiras e permitir que os governadores dos estados participem da posse presidencial. Antes, o presidente da República e os governadores assumiam seus cargos no mesmo dia, 1º de janeiro, o que dificultava a presença dessas autoridades no evento em Brasília. A partir de 2027, a pos",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
+    {
+      "id": "auto-84e3cda162dfb5b7",
+      "automated": true,
+      "title": "Áudio: Novo valor do salário mínimo influenciará benefícios sociais",
+      "date": "2026-12-30",
+      "published": "2026-12-30",
+      "checked": "2026-12-30",
+      "addedAt": "2026-12-30T11:38:15+00:00",
+      "org": "Agência Senado",
+      "trib": "A identificar",
+      "category": "Atualização tributária",
+      "kind": "Notícia oficial (coleta automática)",
+      "impact": "A avaliar",
+      "status": "Efeitos jurídicos a verificar",
+      "stage": "Publicação identificada",
+      "summary": "O salário mínimo de 2027 sobe para R$ 1.743, com ganho real de 2,5%, o maior permitido pelo arcabouço fiscal. Além de elevar o valor da diária para R$ 58,10 e o da hora trabalhada para R$ 8,30, o decreto altera regras para acesso ao Benefício de Prestação Continuada (BPC), ao Cadastro Único (CadÚnico) e ao Programa Gás do Povo.",
+      "source": "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
+      "sourceName": "Agência Senado · publicação oficial",
+      "topics": [
+        "Agência Senado"
+      ],
+      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
+      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
+      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
+      "now": "Publicação oficial identificada em 2026-12-30.",
+      "watch": "Conferir íntegra, vigência e próximos eventos.",
+      "sections": {
+        "aconteceu": "Agência Senado publicou: Áudio: Novo valor do salário mínimo influenciará benefícios sociais. O salário mínimo de 2027 sobe para R$ 1.743, com ganho real de 2,5%, o maior permitido pelo arcabouço fiscal. Além de elevar o valor da diária para R$ 58,10 e o da hora trabalhada para R$ 8,30, o decreto altera regras para acesso ao Benefício de Prestação Continuada (BPC), ao Cadastro Único (CadÚnico) e ao Programa Gás do Povo.",
+        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
+        "discussao": "A controvérsia precisa de conferência na fonte integral.",
+        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
+        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
+        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
+        "aberto": "Confirmar regulamentações, recursos e pendências.",
+        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
+      },
+      "timeline": [
+        [
+          "2026-12-30",
+          "Publicação detectada",
+          "Efeitos jurídicos a conferir"
+        ]
+      ]
+    },
     {
       "id": "auto-1e4d18f01afe62d6",
       "automated": true,
       "title": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
       "date": "2026-12-29",
       "published": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "addedAt": "2026-12-29T18:37:36+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -75,7 +427,7 @@
       "title": "Áudio: Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
       "date": "2026-12-29",
       "published": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "addedAt": "2026-12-29T18:34:49+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -119,7 +471,7 @@
       "title": "Lei garante fala da defesa no julgamento de habeas corpus",
       "date": "2026-12-29",
       "published": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "addedAt": "2026-12-29T18:15:14+00:00",
       "org": "Agência Senado",
       "trib": "A identificar",
@@ -10668,358 +11020,6 @@
       "timeline": [
         [
           "2026-11-26",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-a09e3b43ba2d5b0f",
-      "automated": true,
-      "title": "Áudio: Comissão de Meio Ambiente vai analisar medidas para a governança climática",
-      "date": "2026-11-26",
-      "published": "2026-11-26",
-      "checked": "2026-11-26",
-      "addedAt": "2026-11-26T11:11:35+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Meio Ambiente (CMA) analisa o projeto que institui a Política Nacional de Governança Climática, com diretrizes e mecanismos de implementação (PL 2.761/2025). O texto prevê a criação de um Sistema Nacional de Governança Climática, com um comitê nacional e conselhos estaduais e municipais, além de um fundo nacional para financiar iniciativas como transição energética e adaptação climática. O senador Jaime Bagattoli (PL-RO) pediu um debate antes da votação.",
-      "source": "https://www12.senado.leg.br/noticias/audios/2026/11/comissao-de-meio-ambiente-vai-analisar-medidas-para-a-governanca-climatica",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-26.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Áudio: Comissão de Meio Ambiente vai analisar medidas para a governança climática. A Comissão de Meio Ambiente (CMA) analisa o projeto que institui a Política Nacional de Governança Climática, com diretrizes e mecanismos de implementação (PL 2.761/2025). O texto prevê a criação de um Sistema Nacional de Governança Climática, com um comitê nacional e conselhos estaduais e municipais, além de um fundo nacional para financiar iniciativas como transição energética e adaptação climática. O senador Jaime Bagattoli (PL-RO) pediu um debate antes da votação.",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-26",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-2dc33321a537d2d2",
-      "automated": true,
-      "title": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-12-25",
-      "addedAt": "2026-11-25T18:59:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-STJ-adere-a-campanha-UNA-SE-pelo-Fim-da-Violencia-contra-Mulheres-e-Meninas.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas. STJ adere à campanha UNA-SE pelo Fim da Violência contra Mulheres e Meninas",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-842c2c670db8c532",
-      "automated": true,
-      "title": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-12-24",
-      "addedAt": "2026-11-25T08:25:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-STJ-No-Seu-Dia-aborda-importunacao-sexual-praticada-por-meios-digitais.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: STJ No Seu Dia aborda importunação sexual praticada por meios digitais. STJ No Seu Dia aborda importunação sexual praticada por meios digitais",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-ae51b8523aea8a43",
-      "automated": true,
-      "title": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-12-24",
-      "addedAt": "2026-11-25T07:50:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Novas-custas-no-STJ-comecam-a-valer-em-2027--entenda-as-novas-regras.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Novas custas no STJ começam a valer em 2027; entenda as novas regras. Novas custas no STJ começam a valer em 2027; entenda as novas regras",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-40962ad62ca69ed5",
-      "automated": true,
-      "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-12-24",
-      "addedAt": "2026-11-25T07:15:00+00:00",
-      "org": "STJ",
-      "trib": "A identificar",
-      "category": "Jurisprudência",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-      "source": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cessao-de-precatorios-previdenciarios-promovida-nesta-quarta.aspx",
-      "sourceName": "STJ · publicação oficial",
-      "topics": [
-        "STJ"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "STJ publicou: Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25). Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-b737714d42c6de19",
-      "automated": true,
-      "title": "Relatório destaca importância da educação superior católica para a Amazônia",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-26",
-      "addedAt": "2026-11-25T22:49:29+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "A Comissão de Educação e Cultura do Senado (CE) promoveu nesta quarta-feira (25) uma audiência pública na qual se destacou a importância das instituições de educação superior católicas para a Amazônia Legal. Durante o encontro, foi apresentado um relatório sobre a atuação dessas entidades na região. O debate aconteceu a pedido da senadora Teresa Leitão (PT-PE), que presidiu a audiência. — O trabalho [o relatório] merece reconhecimento por dar visibilidade à contribuição dessas instituições e fortalecer a articulação entre elas, valorizando seu papel na construção de uma Amazônia sustentável, na proteção dos povos e territórios, no enfrentamento da crise climática e na defesa da nossa casa comum — declarou Teresa. A Amazônia Legal é composta por nove estados: Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia, Roraima, Tocantins e parte do",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/25/relatorio-destaca-importancia-da-educacao-superior-catolica-para-a-amazonia",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Relatório destaca importância da educação superior católica para a Amazônia. A Comissão de Educação e Cultura do Senado (CE) promoveu nesta quarta-feira (25) uma audiência pública na qual se destacou a importância das instituições de educação superior católicas para a Amazônia Legal. Durante o encontro, foi apresentado um relatório sobre a atuação dessas entidades na região. O debate aconteceu a pedido da senadora Teresa Leitão (PT-PE), que presidiu a audiência. — O trabalho [o relatório] merece reconhecimento por dar visibilidade à contribuição dessas instituições e fortalecer a articulação entre elas, valorizando seu papel na construção de uma Amazônia sustentável, na proteção dos povos e territórios, no enfrentamento da crise climática e na defesa da nossa casa comum — declarou Teresa. A Amazônia Legal é composta por nove estados: Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia, Roraima, Tocantins e parte do",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-c650d3b7bae1d1f9",
-      "automated": true,
-      "title": "CCT aprova 39 concessões e renovações para emissoras de rádio",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-26",
-      "addedAt": "2026-11-25T22:24:38+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "Nesta quarta-feira (25), a Comissão de Ciência e Tecnologia (CCT) aprovou 39 projetos de decreto legislativo (PDLs) que tratam da concessão e da renovação de outorgas para emissoras de rádio em 13 estados. As matérias seguem para promulgação pela Presidência do Senado. A maioria dos projetos trata de rádios comunitárias, emissoras sem fins lucrativos voltadas à informação, à cultura e à integração social de determinada comunidade. As outras propostas abrangem outorgas ou renovações de rádios FM e serviços de rádio AM adaptados para a faixa FM. As outorgas são concedidas por permissão ou concessão, modalidades que exigem licitação e têm prazo determinado. A concessão, diferentemente da permissão, só pode ser extinta nas hipóteses previstas em lei. Veja abaixo a lista dos projetos de decreto legislativo aprovados: Solicitante Local Relator ",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/25/cct-aprova-39-concessoes-e-renovacoes-para-emissoras-de-radio",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: CCT aprova 39 concessões e renovações para emissoras de rádio. Nesta quarta-feira (25), a Comissão de Ciência e Tecnologia (CCT) aprovou 39 projetos de decreto legislativo (PDLs) que tratam da concessão e da renovação de outorgas para emissoras de rádio em 13 estados. As matérias seguem para promulgação pela Presidência do Senado. A maioria dos projetos trata de rádios comunitárias, emissoras sem fins lucrativos voltadas à informação, à cultura e à integração social de determinada comunidade. As outras propostas abrangem outorgas ou renovações de rádios FM e serviços de rádio AM adaptados para a faixa FM. As outorgas são concedidas por permissão ou concessão, modalidades que exigem licitação e têm prazo determinado. A concessão, diferentemente da permissão, só pode ser extinta nas hipóteses previstas em lei. Veja abaixo a lista dos projetos de decreto legislativo aprovados: Solicitante Local Relator ",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
-          "Publicação detectada",
-          "Efeitos jurídicos a conferir"
-        ]
-      ]
-    },
-    {
-      "id": "auto-9e2a541488a47a2b",
-      "automated": true,
-      "title": "Randolfe faz balanço de gestão no Conselho Editorial do Senado",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "checked": "2026-11-26",
-      "addedAt": "2026-11-25T22:20:28+00:00",
-      "org": "Agência Senado",
-      "trib": "A identificar",
-      "category": "Atualização tributária",
-      "kind": "Notícia oficial (coleta automática)",
-      "impact": "A avaliar",
-      "status": "Efeitos jurídicos a verificar",
-      "stage": "Publicação identificada",
-      "summary": "O senador Randolfe Rodrigues (PT-AP), em pronunciamento no Plenário nesta quarta-feira (25), fez um balanço de sua gestão à frente do Conselho Editorial do Senado. O parlamentar informou que foram publicadas mais de 150 obras e que a instituição participou de mais de 30 feiras e bienais literárias em todas as regiões do país. Segundo Randolfe, o período registrou o maior número de publicações desde a criação do conselho. Entre as publicações, citou o livro Vozes do Brasil: a linguagem política na Independência, que reúne panfletos históricos da Independência recuperados por meio de uma parceria com a Universidade Católica de Washington. — Esses panfletos estão microfilmados, e essa certidão de nascimento de nosso país se encontra nos arquivos do Senado. A Casa tem hoje, na sua editora, no Conselho Editorial, uma das instituições mais resp",
-      "source": "https://www12.senado.leg.br/noticias/materias/2026/11/25/randolfe-faz-balanco-de-gestao-no-conselho-editorial-do-senado",
-      "sourceName": "Agência Senado · publicação oficial",
-      "topics": [
-        "Agência Senado"
-      ],
-      "question": "O que esta publicação informa e quais efeitos precisam de conferência?",
-      "why": "Consulte a fonte e os atos citados para verificar o alcance jurídico.",
-      "before": "Cenário anterior a verificar na legislação e jurisprudência.",
-      "now": "Publicação oficial identificada em 2026-11-25.",
-      "watch": "Conferir íntegra, vigência e próximos eventos.",
-      "sections": {
-        "aconteceu": "Agência Senado publicou: Randolfe faz balanço de gestão no Conselho Editorial do Senado. O senador Randolfe Rodrigues (PT-AP), em pronunciamento no Plenário nesta quarta-feira (25), fez um balanço de sua gestão à frente do Conselho Editorial do Senado. O parlamentar informou que foram publicadas mais de 150 obras e que a instituição participou de mais de 30 feiras e bienais literárias em todas as regiões do país. Segundo Randolfe, o período registrou o maior número de publicações desde a criação do conselho. Entre as publicações, citou o livro Vozes do Brasil: a linguagem política na Independência, que reúne panfletos históricos da Independência recuperados por meio de uma parceria com a Universidade Católica de Washington. — Esses panfletos estão microfilmados, e essa certidão de nascimento de nosso país se encontra nos arquivos do Senado. A Casa tem hoje, na sua editora, no Conselho Editorial, uma das instituições mais resp",
-        "contexto": "Os antecedentes exigem leitura dos atos relacionados.",
-        "discussao": "A controvérsia precisa de conferência na fonte integral.",
-        "decisao": "A identificação da notícia não confirma tese fixada nem julgamento concluído.",
-        "mudanca": "É necessário comparar os documentos anteriores e atuais.",
-        "impactos": "Verifique sujeitos afetados, riscos, oportunidades e efeitos processuais.",
-        "aberto": "Confirmar regulamentações, recursos e pendências.",
-        "acompanhar": "Acesse o link oficial para acompanhar os próximos eventos."
-      },
-      "timeline": [
-        [
-          "2026-11-25",
           "Publicação detectada",
           "Efeitos jurídicos a conferir"
         ]
